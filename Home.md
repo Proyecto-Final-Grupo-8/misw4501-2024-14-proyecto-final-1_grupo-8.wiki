@@ -11,6 +11,6 @@
 
 
 ## Tutor
-|Nombre|Corre|
+|Nombre|Correo|
 |------|-----|
 |Carlos Andres Acosta Castro|[ca.acosta@uniandes.edu.co](mailto:ca.acosta@uniandes.edu.co)|
