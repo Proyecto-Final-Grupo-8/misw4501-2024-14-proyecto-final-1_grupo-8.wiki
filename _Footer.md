@@ -1,6 +1,6 @@
 # Grupo 8
 
-### Integrantes 
+## Integrantes 
 
 |Nombre |Correo|
 |-------|------|
@@ -8,3 +8,9 @@
 |Daniela Báez Rincón|[d.baezr@uniandes.edu.co](mailto:d.baezr@uniandes.edu.co)|
 |Diego Alejandro Correa Díaz|[d.corread@uniandes.edu.co](mailto:d.corread@uniandes.edu.co)|
 |David Felipe Salamanca Zambrano|[d.salamancaz@uniandes.edu.co](mailto:d.salamancaz@uniandes.edu.co)|
+
+
+## Tutor
+|Nombre|Corre|
+|------|-----|
+|Carlos Andres Acosta Castro|[ca.acosta@uniandes.edu.co](mailto:ca.acosta@uniandes.edu.co)|
