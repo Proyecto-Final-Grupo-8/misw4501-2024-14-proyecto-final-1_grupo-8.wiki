@@ -4,7 +4,7 @@
   - [Épicas y Features del proyecto]()
   - [Acta de constitución del proyecto]()
   - [Tablero del proyecto]()
-  - [Tablero de actividades Jira]()
+  - [Tablero de actividades Jira](https://miso-pf2024-2-grupo8.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
 
 </details>
 
