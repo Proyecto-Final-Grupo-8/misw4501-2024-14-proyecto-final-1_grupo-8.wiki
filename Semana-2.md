@@ -46,8 +46,8 @@
 > * **Descripción:** Latencia: Las solicitudes de facturación y generación de reportes deben procesarse en menos de 2 segundos. 
 > * **Justificación:** Un rendimiento rápido es esencial para mantener la satisfacción del cliente y garantizar la eficiencia operativa
 
+### **Backlog de arquitectura**
+
 ## **Documento de estrategia de pruebas** 
 
 ## **Visión de arquitectura**
-
-## **Backlog de arquitectura**
