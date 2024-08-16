@@ -49,3 +49,5 @@
 ## **Documento de estrategia de pruebas** 
 
 ## **Visión de arquitectura**
+
+## **Backlog de arquitectura**
