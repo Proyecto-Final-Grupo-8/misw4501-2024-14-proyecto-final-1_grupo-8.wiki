@@ -45,3 +45,7 @@
 * **Requisito de Calidad 2:**
 > * **Descripción:** Latencia: Las solicitudes de facturación y generación de reportes deben procesarse en menos de 2 segundos. 
 > * **Justificación:** Un rendimiento rápido es esencial para mantener la satisfacción del cliente y garantizar la eficiencia operativa
+
+## **Documento de estrategia de pruebas** 
+
+## **Visión de arquitectura**
