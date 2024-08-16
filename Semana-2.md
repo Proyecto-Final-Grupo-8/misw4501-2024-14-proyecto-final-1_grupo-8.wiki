@@ -25,3 +25,23 @@
 * **Restricción 2:** 
 > * **Descripción:** El equipo de trabajo se limita a un máximo de 4 personas para la arquitectura y 4 personas para el desarrollo durante las fases respectivas del proyecto. 
 > * **Impacto:** La capacidad de trabajo está restringida, lo que requiere priorizar cuidadosamente las funcionalidades y asegurarse de una alta eficiencia en el uso de recursos. 
+
+### **Restricciones de tecnología** 
+
+* **Restricción 1:** 
+> * **Descripción:** La integración con sistemas de información de los clientes debe realizarse mediante APIs REST y GraphQL, garantizando un manejo adecuado de errores y la adaptación de datos necesaria. 
+> * **Impacto:** Limita las opciones tecnológicas a aquellas que soporten estas interfaces, lo cual puede restringir las opciones de tecnología para la integración. 
+
+* **Restricción 2:**
+> * **Descripción:** El sistema debe ser capaz de manejar 100 llamadas entrantes por minuto, con capacidad para escalar a 500 llamadas por minuto en situaciones de alta demanda. 
+> * **Impacto:** Se debe garantizar una infraestructura capaz de soportar esta carga, afectando decisiones sobre escalabilidad y capacidad del sistema.
+
+### **Requisitos de calidad**
+
+* **Requisito de Calidad 1:** 
+> * **Descripción:** Disponibilidad: El sistema debe ofrecer un servicio 7x24x365, garantizando la disponibilidad continua de todos los canales de comunicación para los usuarios. 
+> * **Justificación:** La disponibilidad es crítica para asegurar que los servicios de atención al cliente estén siempre accesibles, especialmente en situaciones de emergencia. 
+
+* **Requisito de Calidad 2:**
+> * **Descripción:** Latencia: Las solicitudes de facturación y generación de reportes deben procesarse en menos de 2 segundos. 
+> * **Justificación:** Un rendimiento rápido es esencial para mantener la satisfacción del cliente y garantizar la eficiencia operativa
