@@ -48,6 +48,11 @@
 
 ### **Backlog de arquitectura**
 
+* En [Jira](https://miso-pf2024-2-grupo8.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-17&atlOrigin=eyJpIjoiNzM5YzVhZjA0NzMzNGM2NTgxZThlNTc5M2NkNDFkNjUiLCJwIjoiaiJ9) dejamos detallado el backlog de la arquitectura.
+
+![image](https://github.com/user-attachments/assets/e3a7c188-20ce-4476-961b-5f50b285946c)
+
+
 ## **Documento de estrategia de pruebas** 
 
 ## **Visión de arquitectura**
