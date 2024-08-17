@@ -10,6 +10,7 @@
 
 <details>
   <summary>Semana 2</summary>
+
   - [Acta de constitución del proyecto](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
   - [Épicas y Features del proyecto](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Epicas-&-Features)
   - [Tablero del proyecto](https://github.com/users/dcorread/projects/2)
@@ -18,10 +19,10 @@
 
 <details>
   <summary>Semana 3</summary>
-  
+
 </details>
 
 <details>
   <summary>Semana 4</summary>
-  
+
 </details>
