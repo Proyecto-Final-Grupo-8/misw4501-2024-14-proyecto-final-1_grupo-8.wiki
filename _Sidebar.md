@@ -13,7 +13,7 @@
 
   - [Documento de alcance](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Semana-2#documento-del-alcance)
   - [Hoja de trabajo]()
-  - [Documento de estrategia de pruebas]()
+  - [Documento de estrategia de pruebas](https://github.com/user-attachments/files/16654875/Estrategia.de.pruebas.docx)
   - [Visión de arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Vision-de-Arquitectura)
 </details>
 
