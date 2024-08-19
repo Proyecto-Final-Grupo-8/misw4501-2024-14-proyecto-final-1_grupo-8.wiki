@@ -15,7 +15,7 @@
   - [Hoja de trabajo](https://github.com/user-attachments/files/16655065/2.Hoja.de.trabajo.docx)
   - [Documento de estrategia de pruebas](https://github.com/user-attachments/files/16655079/3.Estrategia.de.pruebas.docx)
   - [Visión de arquitectura](https://github.com/user-attachments/files/16655084/4.Vision.de.arquitectura.docx)
-  - [Diagramas de arquitectura](https://github.com/user-attachments/files/16655084/4.Vision.de.arquitectura.docx)
+  - [Diagramas de arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Diagramas-de-Arquitectura)
 
 
 </details>
