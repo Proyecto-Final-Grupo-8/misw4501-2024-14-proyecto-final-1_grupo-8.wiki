@@ -11,7 +11,7 @@
 <details>
   <summary>Semana 2</summary>
 
-  - [Documento de alcance](https://github.com/user-attachments/files/16655058/1.Documento.del.alcance.docx)
+  - [Documento de alcance](https://github.com/user-attachments/files/16655280/1.Documento.del.alcance.docx)
   - [Hoja de trabajo](https://github.com/user-attachments/files/16655065/2.Hoja.de.trabajo.docx)
   - [Documento de estrategia de pruebas](https://github.com/user-attachments/files/16655079/3.Estrategia.de.pruebas.docx)
   - [Visión de arquitectura](https://github.com/user-attachments/files/16655084/4.Vision.de.arquitectura.docx)
