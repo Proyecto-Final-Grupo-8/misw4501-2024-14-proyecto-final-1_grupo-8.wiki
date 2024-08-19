@@ -14,7 +14,7 @@
   - [Documento del alcance](https://github.com/user-attachments/files/16655352/1.Documento.del.alcance.docx)
   - [Hoja de trabajo](https://github.com/user-attachments/files/16655373/2.Hoja.de.trabajo.docx)
   - [Estrategia de pruebas](https://github.com/user-attachments/files/16655355/3.Estrategia.de.pruebas.docx)
-  - [Vision de arquitectura](https://github.com/user-attachments/files/16655356/4.Vision.de.arquitectura.docx)
+  - [Vision de arquitectura](https://github.com/user-attachments/files/16655391/4.Vision.de.arquitectura.docx)
   - [Diagramas de arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Diagramas-de-Arquitectura)
 
 </details>
