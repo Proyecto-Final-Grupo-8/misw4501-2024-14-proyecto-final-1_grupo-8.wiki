@@ -1,6 +1,7 @@
 ## **Documento del alcance**
 
 ### **EDT (Estructura de División del Trabajo) en formato árbol**
+![EDT Arbol (1)](https://github.com/user-attachments/assets/f35cb4d4-c59a-4abb-914e-7556652573c0)
 
 ### **EDT (Estructura de División del Trabajo) en formato tabular**
  
