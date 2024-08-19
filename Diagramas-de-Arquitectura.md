@@ -1,7 +1,3 @@
-## Archivo Vision de Arquitectura
-[4. Vision de arquitectura.docx](https://github.com/user-attachments/files/16655048/4.Vision.de.arquitectura.docx)
-
-
 ## Modelo de contexto
 ![Diagrama Contexto](https://github.com/user-attachments/assets/666ef4b0-c27f-4953-9be6-698e1b75136d)
 
