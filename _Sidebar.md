@@ -10,11 +10,10 @@
 
 <details>
   <summary>Semana 2</summary>
-
-  - [Documento de alcance](https://github.com/user-attachments/files/16655280/1.Documento.del.alcance.docx)
-  - [Hoja de trabajo](https://github.com/user-attachments/files/16655307/2.Hoja.de.trabajo.docx)
-  - [Documento de estrategia de pruebas](https://github.com/user-attachments/files/16655079/3.Estrategia.de.pruebas.docx)
-  - [Visión de arquitectura](https://github.com/user-attachments/files/16655084/4.Vision.de.arquitectura.docx)
+  - [Documento del alcance](https://github.com/user-attachments/files/16655352/1.Documento.del.alcance.docx)
+  - [Hoja de trabajo](https://github.com/user-attachments/files/16655354/2.Hoja.de.trabajo.docx)
+  - [Estrategia de pruebas](https://github.com/user-attachments/files/16655355/3.Estrategia.de.pruebas.docx)
+  - [Vision de arquitectura](https://github.com/user-attachments/files/16655356/4.Vision.de.arquitectura.docx)
   - [Diagramas de arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Diagramas-de-Arquitectura)
 
 
