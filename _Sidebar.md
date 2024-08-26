@@ -22,10 +22,11 @@
 <details>
   <summary>Semana 3</summary>
 
-  - [Hoja de trabajo]
-  - [Historias de usuario]
-  - [Estrategia de pruebas]
-  - [Frameworks y ambientes]
+  - [Hoja de trabajo](https://github.com/user-attachments/files/16743137/1.Hoja.de.trabajo.docx)
+  - [Historias de usuario](https://github.com/user-attachments/files/16743163/2.Historias.Usuarios.docx)
+  - [Estrategia de pruebas](https://github.com/user-attachments/files/16743166/3.Estrategia.de.pruebas.docx)
+  - [Frameworks y ambientes](https://github.com/user-attachments/files/16743186/4.Frameworks.docx)
+
 
 </details>
 
