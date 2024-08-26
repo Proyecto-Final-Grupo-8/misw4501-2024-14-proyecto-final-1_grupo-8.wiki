@@ -22,6 +22,11 @@
 <details>
   <summary>Semana 3</summary>
 
+  - [Hoja de trabajo]
+  - [Historias de usuario]
+  - [Estrategia de pruebas]
+  - [Frameworks y ambientes]
+
 </details>
 
 <details>
