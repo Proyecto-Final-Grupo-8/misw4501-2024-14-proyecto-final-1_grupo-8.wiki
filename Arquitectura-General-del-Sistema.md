@@ -33,9 +33,18 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 ![Untitled (11)](https://github.com/user-attachments/assets/b3ae52b4-2897-4942-b3ab-06bf0e764010)
 
 ### Justificación de decisiones
+* Uso de Microservicios: ABCall busca ofrecer servicios personalizados a diferentes tipos de clientes (Emprendedor, Empresario, Empresario Plus), cada uno con necesidades específicas. La arquitectura basada en microservicios permite dividir el sistema en componentes autónomos, cada uno responsable de una función particular, como gestión de incidentes, facturación, o telemercadeo. Esto facilita la personalización, escalabilidad y el manejo eficiente de las diferentes cargas de trabajo, como la gestión simultánea de llamadas entrantes, correos, y chatbots.
+
+* API Gateway: Dado que ABCall necesita integrar múltiples canales de comunicación (teléfono, correo, app móvil, chatbot), un API Gateway centraliza y unifica el acceso a los microservicios, permitiendo una gestión coherente de la autenticación, autorización, y enrutamiento de solicitudes. Esto es crucial para mantener la integridad y consistencia de las interacciones entre los clientes y el sistema, además de facilitar la integración con APIs REST y GraphQL mencionadas en el proyecto.
+
+* Desacoplamiento de Servicios: Al tener servicios desacoplados, cada microservicio puede escalar de manera independiente según la demanda específica de su funcionalidad. Esto es vital para ABCall, especialmente en situaciones de alta carga, como en la gestión de picos de llamadas o en el procesamiento de datos de incidentes en tiempo real.
+
 
 ![Untitled (15)](https://github.com/user-attachments/assets/db142a8b-09d9-4f2c-8d2d-9df0a656c9d1)
 ### Justificación de decisiones
+* Uso de Contenedores: ABCall requiere una infraestructura que soporte la escalabilidad y alta disponibilidad, dado que el sistema debe estar disponible 24/7 y manejar grandes volúmenes de datos, incluidas grabaciones de llamadas almacenadas por 10 años. Desplegar los microservicios en contenedores facilita el escalado horizontal, la portabilidad entre entornos (desarrollo, prueba, producción) y asegura que cada microservicio se ejecute en un entorno aislado, minimizando las dependencias y conflictos.
+* Despliegue en la Nube: La nube ofrece a ABCall la elasticidad necesaria para manejar fluctuaciones en la carga de trabajo, lo que es esencial dado que la empresa espera crecer un 15% anual en los próximos cinco años, especialmente en el segmento Empresario Plus. La nube también proporciona mecanismos para la alta disponibilidad y recuperación ante desastres, lo cual es crítico para mantener el servicio sin interrupciones.
+* Comunicación TCP/IP entre Contenedores: Utilizar TCP/IP para la comunicación entre contenedores asegura una interoperabilidad estándar entre servicios, lo que facilita la integración de nuevos servicios y la comunicación eficiente entre los componentes distribuidos del sistema. Esto es clave para soportar la variedad de servicios ofrecidos, desde el manejo de PQRs hasta la implementación de IA y aprendizaje automático.
 
 
 ## Vista Despliegue
