@@ -35,7 +35,7 @@
 
   - Modelos de Arquitectura, Patrones y Experimentos:
     - [Separación de Datos](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Separaci%C3%B3n-de-Datos)
-    - [Escalabilidad](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
+    - [Escalabilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Escalabilidad)
     - [Recuperación Ante Fallos](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
     - [Seguridad](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)  
 </details>
