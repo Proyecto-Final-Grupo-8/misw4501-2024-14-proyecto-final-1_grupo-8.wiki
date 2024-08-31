@@ -4,8 +4,8 @@ El estilo de arquitectura basado en microservicios ha sido elegido debido a vari
 
 * Escalabilidad:
 Cada microservicio puede ser escalado de manera independiente según la demanda. Esto es esencial en un proyecto como ABCall, donde diferentes servicios (como gestorLlamadas, gestorCorreos, gestorFacturacion) pueden tener demandas variables en función de la carga de trabajo de los clientes.
-Desarrollo y Despliegue Independiente:
 
+* Desarrollo y Despliegue Independiente:
 Los microservicios pueden ser desarrollados, desplegados y mantenidos de forma independiente, lo cual reduce el tiempo de inactividad y permite actualizaciones más ágiles. Esto es especialmente beneficioso para ABCall, donde la mejora continua y la adaptación rápida son fundamentales.
 
 * Resiliencia:
