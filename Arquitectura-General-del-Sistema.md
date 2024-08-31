@@ -29,6 +29,8 @@ Al utilizar un API Gateway, se simplifican las llamadas desde los clientes (como
 * Adaptabilidad:
 El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a diferentes necesidades de los clientes, lo que ofrece flexibilidad para manejar múltiples versiones de APIs o realizar integraciones con otros sistemas de manera eficiente.
 
+<span style="color:red">Nota: Este diseño de arquitectura es la base para la implementación de patrones y estrategias, que son detalladas en las otras secciones incluyendo, las hipótesis y planes de prueba.</span>
+
 ## Vista Funcional
 ![Untitled (11)](https://github.com/user-attachments/assets/b3ae52b4-2897-4942-b3ab-06bf0e764010)
 
