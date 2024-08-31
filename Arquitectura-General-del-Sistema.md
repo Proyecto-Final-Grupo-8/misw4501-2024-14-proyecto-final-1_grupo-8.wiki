@@ -36,12 +36,13 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 
 ![Untitled (15)](https://github.com/user-attachments/assets/db142a8b-09d9-4f2c-8d2d-9df0a656c9d1)
 ### Justificación de decisiones
-Uso de Contenedores: La elección de utilizar contenedores (Docker, Kubernetes, etc.) es fundamental para lograr una implementación coherente, repetible y aislada de los microservicios. Esto garantiza que el software se ejecute de la misma manera en todos los entornos, facilitando el despliegue continuo y la escalabilidad horizontal.
-Despliegue en la Nube: Desplegar los contenedores en la nube ofrece beneficios como elasticidad, alta disponibilidad, y escalabilidad automática. Esto es especialmente importante en una arquitectura basada en microservicios, donde las cargas de trabajo pueden variar significativamente.
-Comunicación TCP/IP: Utilizar TCP/IP para la comunicación entre contenedores asegura que los microservicios se puedan comunicar de manera estándar y eficiente, independientemente del entorno donde se encuentren desplegados. Esto también facilita la integración con otras soluciones o servicios externos.
+
 
 ## Vista Despliegue
 ![Untitled (12)](https://github.com/user-attachments/assets/779c23da-69b2-4b30-9842-c7361f36c705)
+* Uso de Contenedores: La elección de utilizar contenedores (Docker, Kubernetes, etc.) es fundamental para lograr una implementación coherente, repetible y aislada de los microservicios. Esto garantiza que el software se ejecute de la misma manera en todos los entornos, facilitando el despliegue continuo y la escalabilidad horizontal.
+* Despliegue en la Nube: Desplegar los contenedores en la nube ofrece beneficios como elasticidad, alta disponibilidad, y escalabilidad automática. Esto es especialmente importante en una arquitectura basada en microservicios, donde las cargas de trabajo pueden variar significativamente.
+* Comunicación TCP/IP: Utilizar TCP/IP para la comunicación entre contenedores asegura que los microservicios se puedan comunicar de manera estándar y eficiente, independientemente del entorno donde se encuentren desplegados. Esto también facilita la integración con otras soluciones o servicios externos.
 
 ### Justificación de decisiones
 
