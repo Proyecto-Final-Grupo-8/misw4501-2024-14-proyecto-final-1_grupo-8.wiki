@@ -36,4 +36,5 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 ![Untitled (12)](https://github.com/user-attachments/assets/779c23da-69b2-4b30-9842-c7361f36c705)
 
 ### Vista de Información
-![Untitled (13)](https://github.com/user-attachments/assets/8ddfb6d3-2ef4-4011-a7ef-041c7f397d0c)
+![Untitled (14)](https://github.com/user-attachments/assets/063faeb8-1a0b-4c49-9260-e70cc3bd4219)
+
