@@ -33,7 +33,7 @@
 <details>
   <summary>Semana 4</summary>
 
-  - [Modelos de Arquitectura, Patrones y Experimentos:](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
+  - [Modelos de Arquitectura, Patrones y Experimentos:]()
     - [Separación de Datos:](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
   
 </details>
