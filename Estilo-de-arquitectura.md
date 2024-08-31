@@ -7,7 +7,7 @@ En un principio se plantea como recurso comunicación entre la capa Móvil y Web
 
 ## Pruebas de Arquitectura
 
-||Descripción|
+|Item|Descripción|
 |---------|-----------|
 |Titulo del Experimento||
 |Propósito del experimento||
@@ -16,7 +16,7 @@ En un principio se plantea como recurso comunicación entre la capa Móvil y Web
 |Elementos de Arquitectura Involucrados||
 |Esfuerzo Estimado||
 
-||Descripción|
+|Item|Descripción|
 |-----|-----|
 |Punto de sensibilidad||
 |Historia de arquitectura||
