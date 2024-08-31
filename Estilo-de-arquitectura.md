@@ -17,7 +17,7 @@ En un principio se plantea como recurso comunicación entre la capa Móvil y Web
 |Esfuerzo Estimado||
 
 ||Descripción|
-||-----|
+|-----|-----|
 |Punto de sensibilidad||
 |Historia de arquitectura||
 |Nivel de incertidumbre||
