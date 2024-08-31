@@ -5,7 +5,7 @@ Para la solución se ha planteado como estructura general un estilo de microserv
 En un principio se plantea como recurso comunicación entre la capa Móvil y Web un servicio dedicado API REST, encargado de recibir las solicitudes, validar los estados de los microservicios para la toma de decisiones oportunas, autenticar usuarios y restringir el acceso fortaleciendo la seguridad y aumentar la capacidad de respuesta combinado estrategias de balanceo de carga y escalamiento vertical.
 
 
-|Elemento |Descripción|
+||Descripción|
 |---------|-----------|
 |Titulo del Experimento||
 |Propósito del experimento||
@@ -13,3 +13,6 @@ En un principio se plantea como recurso comunicación entre la capa Móvil y Web
 |Recursos Requeridos||
 |Elementos de Arquitectura Involucrados||
 |Esfuerzo Estimado||
+
+
+
