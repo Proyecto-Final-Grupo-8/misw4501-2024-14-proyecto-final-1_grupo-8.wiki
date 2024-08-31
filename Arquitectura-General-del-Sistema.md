@@ -34,6 +34,9 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 
 ### Justificación de decisiones
 
+![Untitled (15)](https://github.com/user-attachments/assets/db142a8b-09d9-4f2c-8d2d-9df0a656c9d1)
+### Justificación de decisiones
+
 ## Vista Despliegue
 ![Untitled (12)](https://github.com/user-attachments/assets/779c23da-69b2-4b30-9842-c7361f36c705)
 
