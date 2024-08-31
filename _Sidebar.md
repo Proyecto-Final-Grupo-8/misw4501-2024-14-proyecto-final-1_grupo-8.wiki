@@ -32,13 +32,10 @@
 
 <details>
   <summary>Semana 4</summary>
-  
-  <details>
-    <summary>Modelos de Arquitectura, Patrones Detallados y Experimentos</summary>
-    
+
+   - [Modelos de Arquitectura, Patrones y Experimentos]    
     - [Separación de Datos]
 
-  </details>
   
 </details>
 
