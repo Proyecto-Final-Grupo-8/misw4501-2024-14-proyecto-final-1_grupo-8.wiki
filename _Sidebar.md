@@ -36,7 +36,7 @@
   <details>
     <summary>Modelos de Arquitectura, Patrones Detallados y Experimentos</summary>
     
-    - Separación de Datos
+    - [Separación de Datos]
 
   </details>
   
