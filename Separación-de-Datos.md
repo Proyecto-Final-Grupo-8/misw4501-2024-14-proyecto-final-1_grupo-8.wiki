@@ -1,4 +1,8 @@
+## Vista Funcional
 
+## Vista Despliegue
+
+## Vista de Información
 
 ## Pruebas de Arquitectura
 
