@@ -26,6 +26,8 @@ En un principio se plantea como recurso comunicación entre la capa Móvil y Web
 |Patrones de Arquitectura Asociados al Experimento|Descripción|
 |-----|-----|
 |||
+|||
+
 
 
 |Tácticas de Arquitectura asociadas al experimento|Descripción|
@@ -34,7 +36,7 @@ En un principio se plantea como recurso comunicación entre la capa Móvil y Web
 |||
 |||
 
-## Listado de compones (Microservicios) Involucrados en el experimento
+### Listado de compones (Microservicios) Involucrados en el experimento
 |Microservicio| Propósito y comportamiento esperado|Tecnología Asociada|
 |----|----|----|
 ||||
