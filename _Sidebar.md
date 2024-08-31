@@ -33,8 +33,7 @@
 <details>
   <summary>Semana 4</summary>
 
-   - [Modelos de Arquitectura, Patrones y Experimentos]    
-    - [Separación de Datos]
+  - [Acta de constitución del proyecto](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
 
   
 </details>
