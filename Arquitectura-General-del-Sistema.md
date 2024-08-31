@@ -1,5 +1,32 @@
-### Estilo de Arquitectura
 
-Para la solución se ha planteado como estructura general un estilo de microservicios lo que le permite acceder a los beneficios de modularidad y escalabilidad, entregando a cada servicio una funcionalidad especifica, ayudándonos a la aplicación de estrategias y patrones  para afrontar los retos dispuestos por el cliente relacionados con la disponibilidad en todo momento, la capacidad del sistema a responder a grandes volúmenes de solicitudes, seguridad de la información y comunicación entre usuarios.
+### Estilo de Arquitectura: Microservicios
+El estilo de arquitectura basado en microservicios ha sido elegido debido a varias razones clave:
+
+* Escalabilidad:
+Cada microservicio puede ser escalado de manera independiente según la demanda. Esto es esencial en un proyecto como ABCall, donde diferentes servicios (como gestorLlamadas, gestorCorreos, gestorFacturacion) pueden tener demandas variables en función de la carga de trabajo de los clientes.
+Desarrollo y Despliegue Independiente:
+
+Los microservicios pueden ser desarrollados, desplegados y mantenidos de forma independiente, lo cual reduce el tiempo de inactividad y permite actualizaciones más ágiles. Esto es especialmente beneficioso para ABCall, donde la mejora continua y la adaptación rápida son fundamentales.
+
+* Resiliencia:
+En un entorno de microservicios, si uno de los servicios falla, los otros pueden continuar funcionando, lo que aumenta la resiliencia del sistema. Esto es vital para un sistema que maneja procesos críticos como la atención al cliente.
+
+* Alineación con los Principios SOLID:
+Los microservicios permiten aplicar principios de diseño SOLID, como la responsabilidad única (Single Responsibility Principle), al separar las funcionalidades en servicios independientes, lo que mejora la mantenibilidad y la claridad del sistema.
+
+### Patrón de Arquitectura: API Gateway
+El patrón de API Gateway se justifica en el contexto del diseño de la arquitectura por:
+
+* Punto Central de Control:
+El API Gateway actúa como un único punto de entrada para todas las solicitudes externas, simplificando el manejo de la autenticación, el enrutamiento, y la agregación de servicios. Esto reduce la complejidad en los clientes (appMovil, portalWeb) y mejora la seguridad del sistema.
+
+* Gestión de la Comunicación:
+El API Gateway centraliza la comunicación entre los clientes y los microservicios, permitiendo la implementación de políticas de comunicación como el balanceo de carga, el rate limiting y la gestión de circuit breakers, lo cual es crucial para mantener la estabilidad del sistema en ABCall.
+
+* Simplificación del Cliente:
+Al utilizar un API Gateway, se simplifican las llamadas desde los clientes (como la appMovil o el portalWeb), ya que no necesitan conocer la ubicación o el detalle de cada microservicio. Esto facilita la interacción con el sistema y mejora la experiencia del usuario.
+
+* Adaptabilidad:
+El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a diferentes necesidades de los clientes, lo que ofrece flexibilidad para manejar múltiples versiones de APIs o realizar integraciones con otros sistemas de manera eficiente.
 
 
