@@ -39,15 +39,6 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 
 * Desacoplamiento de Servicios: Al tener servicios desacoplados, cada microservicio puede escalar de manera independiente según la demanda específica de su funcionalidad. Esto es vital para ABCall, especialmente en situaciones de alta carga, como en la gestión de picos de llamadas o en el procesamiento de datos de incidentes en tiempo real.
 
-
-![Untitled (15)](https://github.com/user-attachments/assets/db142a8b-09d9-4f2c-8d2d-9df0a656c9d1)
-### Justificación de decisiones
-* Patrón MVVM (Model-View-ViewModel): ABCall necesita una arquitectura que permita una clara separación de preocupaciones, especialmente dado que el sistema debe manejar una variedad de interfaces (móvil, web, chatbots) y una lógica de negocio compleja. El patrón MVVM permite que la lógica de negocio se gestione de manera centralizada en la capa ViewModel, facilitando la reutilización de código y la simplificación de las pruebas y el mantenimiento.
-
-* Capa de Modelo: La capa de modelo gestiona los datos y la lógica de acceso a datos, incluyendo repositorios y DAOs, lo que es esencial para manejar el almacenamiento y la recuperación eficiente de los grandes volúmenes de datos que ABCall debe procesar, como las grabaciones de llamadas, correos electrónicos y datos de incidentes. Esto también facilita la implementación de modelos de analítica predictiva, una característica clave del plan Empresario Plus.
-
-* Repositorio: Centralizar el acceso a los datos mediante un patrón de repositorio asegura que la lógica de negocio esté desacoplada de los detalles de almacenamiento de datos, lo que permite a ABCall evolucionar su infraestructura de datos (por ejemplo, cambiar la base de datos o la estructura de almacenamiento) sin afectar el resto del sistema.
-
 ## Vista Despliegue
 ![Untitled (12)](https://github.com/user-attachments/assets/779c23da-69b2-4b30-9842-c7361f36c705)
 ### Justificación de decisiones
@@ -59,11 +50,6 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 
 
 ## Vista de Información
-![Untitled (14)](https://github.com/user-attachments/assets/063faeb8-1a0b-4c49-9260-e70cc3bd4219)
+![Untitled (12)](https://github.com/user-attachments/assets/7608ca4e-086c-4207-b08c-0b3b88e3400b)
 
 ### Justificación de decisiones
-* Modelado de Entidades y Relaciones: ABCall maneja información compleja y diversa, desde clientes y contratos hasta incidentes y oportunidades de negocio. Se genro un modelo de dominio estructurado que busca refleja esta complejidad y asegura que todas las interacciones y reglas de negocio estén correctamente representadas.
-
-* Uso de UUIDs: Utilizar UUIDs como identificadores únicos para las entidades asegura que los datos se mantengan únicos y consistentes en todo el sistema distribuido, lo que es crucial en un entorno de microservicios y en la integración de múltiples sistemas y bases de datos, como los que ABCall utiliza para almacenar información crítica durante largos periodos.
-
-* Normalización de Datos: La normalización de datos dentro del modelo de dominio facilita la integridad y eficiencia de las consultas, lo que es especialmente importante dado el volumen de datos y la necesidad de generar informes y tableros de control en tiempo real para los clientes.
