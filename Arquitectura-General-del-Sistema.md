@@ -62,7 +62,7 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 ![Untitled (14)](https://github.com/user-attachments/assets/063faeb8-1a0b-4c49-9260-e70cc3bd4219)
 
 ### Justificación de decisiones
-* Modelado de Entidades y Relaciones: ABCall maneja información compleja y diversa, desde clientes y contratos hasta incidentes y oportunidades de negocio. Un modelo de dominio bien estructurado refleja esta complejidad y asegura que todas las interacciones y reglas de negocio estén correctamente representadas y validadas. Esto es fundamental para garantizar la integridad de los datos y la coherencia en la gestión de incidentes, facturación, y análisis de clientes.
+* Modelado de Entidades y Relaciones: ABCall maneja información compleja y diversa, desde clientes y contratos hasta incidentes y oportunidades de negocio. Se genro un modelo de dominio estructurado que busca refleja esta complejidad y asegura que todas las interacciones y reglas de negocio estén correctamente representadas.
 
 * Uso de UUIDs: Utilizar UUIDs como identificadores únicos para las entidades asegura que los datos se mantengan únicos y consistentes en todo el sistema distribuido, lo que es crucial en un entorno de microservicios y en la integración de múltiples sistemas y bases de datos, como los que ABCall utiliza para almacenar información crítica durante largos periodos.
 
