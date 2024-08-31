@@ -53,3 +53,17 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 ![Untitled (12)](https://github.com/user-attachments/assets/7608ca4e-086c-4207-b08c-0b3b88e3400b)
 
 ### Justificación de decisiones
+
+* El API Gateway actúa como el punto de entrada principal para todas las solicitudes desde la aplicación móvil (appMovil) y el portal web (portalWeb). Esto simplifica la gestión de la comunicación entre los clientes (usuarios finales) y los microservicios internos, garantizando un control centralizado de la autenticación, autorización y enrutamiento de solicitudes.
+
+* En el contexto del proyecto ABCall, que necesita manejar múltiples canales de comunicación y soportar la interacción con diversos servicios (gestión de usuarios, incidentes, facturación, etc.), el API Gateway facilita una integración uniforme y reduce la complejidad del front-end.
+
+* El diagrama muestra una clara separación de responsabilidades a través de microservicios especializados (gestorLlamadas, gestorIncidentes, gestorFacturacion, etc.). Cada microservicio maneja una parte específica de la funcionalidad, lo que permite a ABCall escalar, mantener y desplegar cada servicio de manera independiente.
+
+* Esta descomposición es esencial para cumplir con los requisitos de ABCall de ofrecer servicios personalizados y escalables a sus clientes, como los planes Empresario y Empresario Plus. Por ejemplo, el gestorFacturacion puede gestionar procesos de facturación automática, mientras que gestorIncidentes se encarga de registrar y seguir incidentes en múltiples canales.
+
+* La independencia de los microservicios también permite que ABCall integre nuevas tecnologías y funcionalidades, como el aprendizaje automático y la IA en Empresario Plus, sin afectar a otros servicios.
+
+* El motorBusqueda actúa como un servicio centralizado que permite a otros microservicios, como gestorIncidentes, realizar búsquedas rápidas y eficientes. Esto es crucial para ABCall, ya que el sistema necesita manejar consultas complejas, como la búsqueda de incidentes similares en una base de conocimientos, para resolver problemas de manera ágil.
+
+* La conexión directa entre gestorIncidentes y gestorAnalistas permite un manejo eficiente de la escalación de incidentes, alineándose con la necesidad de ABCall de ofrecer un sistema robusto que soporte la resolución automatizada y manual de incidentes.
