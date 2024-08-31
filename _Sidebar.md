@@ -37,6 +37,9 @@
     - [Separación de Datos](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Separaci%C3%B3n-de-Datos)
     - [Escalabilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Escalabilidad)
     - [Recuperación Ante Fallos](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Recuperaci%C3%B3n-Ante-Fallos)
-    - [Seguridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Seguridad)  
+    - [Seguridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Seguridad)
+
+  - [Refinamiento Estrategia de pruebas]()
+  
 </details>
 
