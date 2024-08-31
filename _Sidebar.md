@@ -35,6 +35,8 @@
 
   - Modelos de Arquitectura, Patrones y Experimentos:
     - [Separación de Datos](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
-  
+    - [Escalabilidad](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
+    - [Recuperación Ante Fallos](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)
+    - [Seguridad](https://github.com/user-attachments/files/16574154/Acta-de-Constitucion.2.pdf)  
 </details>
 
