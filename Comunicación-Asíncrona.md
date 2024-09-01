@@ -1,5 +1,5 @@
 ## Patron de Cola de Mensajes - Comunicación Asíncrona
-Con el objetivo de beneficiar la comunicación entre los diferentes servicios y complementar la estrategia del uso de un RESTAPI, se diseña la arquitectura presentada en los diagramas siguiendo principios sólidos de diseño, como el desacoplamiento y la escalabilidad. La implementación de la comunicación asincrónica mediante colas es un patrón reconocido para mejorar la resiliencia y la capacidad de respuesta en sistemas distribuidos.
+Con el objetivo de beneficiar la comunicación entre los diferentes servicios y complementar la estrategia del uso de un API Getway, se diseña la arquitectura presentada en los diagramas siguiendo principios sólidos de diseño, como el desacoplamiento y la escalabilidad. La implementación de la comunicación asincrónica mediante colas es un patrón reconocido para mejorar la resiliencia y la capacidad de respuesta en sistemas distribuidos.
 
 Este enfoque asegura que ABCall puede manejar picos de carga, realizar operaciones críticas en segundo plano, y mejorar la experiencia del usuario al reducir la latencia percibida.
 
