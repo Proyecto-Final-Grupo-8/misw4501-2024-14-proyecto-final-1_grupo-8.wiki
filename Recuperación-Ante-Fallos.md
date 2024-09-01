@@ -1,6 +1,7 @@
 ## Vista Funcional
 
 ## Vista Despliegue
+![image](https://github.com/user-attachments/assets/a91dae2f-06a1-4489-ab9c-cf5491f5250d)
 
 ## Vista de Información
 
