@@ -1,13 +1,20 @@
 ## Vista Funcional
 ![Escalabilidad Vista Funcional](https://github.com/user-attachments/assets/8773c8c3-d112-432a-a907-cce8ee5468b7)
 
+### Justificación
+- Este diagrama muestra cómo los diferentes componentes del sistema interactúan para manejar altos volúmenes de tráfico, asegurando que el sistema pueda escalar horizontal y verticalmente sin comprometer el rendimiento ni la disponibilidad. Es particularmente útil en contextos donde se esperan picos de carga y se requiere que el sistema distribuya las solicitudes de manera eficiente.
+
 ## Vista de Despliegue
 ![Escalabilidad Despliegue](https://github.com/user-attachments/assets/dd78e7ee-b2ab-475a-a113-e6159aabe049)
 
+### Justificación
+- Este diagrama de despliegue ilustra cómo los componentes del sistema están distribuidos a través de la infraestructura. Se enfoca en la distribución física y lógica de los servidores y servicios para asegurar que el sistema sea escalable, resistente a fallos, y eficiente en el manejo de la carga.
 
 ## Vista de Información
 ![Escalabilidad Informacion](https://github.com/user-attachments/assets/2bc1377a-a55d-4b04-8c7e-3d0319230885)
 
+### Justificación
+- Este diagrama muestra cómo se gestionan los datos dentro del sistema, asegurando la integridad, disponibilidad y rendimiento de la información. Es crucial en sistemas escalables donde el manejo eficiente de grandes volúmenes de datos es una prioridad.
 
 ## Pruebas de Arquitectura
 
@@ -20,6 +27,7 @@
 | **Elementos de Arquitectura Involucrados** | - Load Balancer<br>- Servidores de Aplicación<br>- Clúster de Microservicios<br>- Clúster de Bases de Datos<br>- Auto Scaling Group<br>- Servicios de Monitoreo |
 | **Esfuerzo Estimado**            | Aproximadamente 4 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, análisis de resultados, y ajustes necesarios en la infraestructura.|
 
+---
 
 | Item                        | Descripción                                                                                                                                                  |
 |-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -27,6 +35,7 @@
 | **Historia de arquitectura**| El sistema ha sido diseñado para soportar cargas de hasta 300 llamadas por minuto, pero este experimento busca validar la escalabilidad a 500 llamadas por minuto. |
 | **Nivel de incertidumbre**  | - Comportamiento del autoescalado bajo cargas extremas<br>- Impacto en la latencia de las llamadas durante el escalado<br>- Capacidad de monitoreo para reaccionar adecuadamente a picos de tráfico. |
 
+---
 
 | Patrones de Arquitectura Asociados al Experimento | Descripción                                                                                                                                                  |
 |---------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -34,6 +43,7 @@
 | **Circuit Breaker**                               | Patrón que previene que una falla en un microservicio se propague a otros, manteniendo la estabilidad del sistema bajo carga elevada.                          |
 | **Autoescalado con Kubernetes**                   | Uso de Kubernetes para gestionar el autoescalado de contenedores, añadiendo o removiendo instancias de servicios según la carga en tiempo real.                |
 
+---
 
 | Tácticas de Arquitectura Asociadas al Experimento | Descripción                                                                                                                                                  |
 |---------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -42,6 +52,7 @@
 | **Monitoreo y Observabilidad**                    | Implementación de herramientas de monitoreo que rastrean el rendimiento del sistema en tiempo real, identificando cuellos de botella y activando el autoescalado.|
 | **Autoescalado**                                  | Configuración de grupos de autoescalado en Kubernetes para ajustar automáticamente el número de contenedores en función de la carga de trabajo actual.          |
 
+---
 
 | Microservicio               | Propósito y Comportamiento Esperado                                                                                                              | Tecnología Asociada                    |
 |-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
