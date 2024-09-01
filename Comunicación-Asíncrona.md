@@ -28,39 +28,48 @@ Este enfoque asegura que ABCall puede manejar picos de carga, realizar operacion
 
 ## Pruebas de Arquitectura
 
-|Item|Descripción|
+| Item | Descripción |
 |---------|-----------|
-|Titulo del Experimento||
-|Propósito del experimento||
-|Resultados Esperados||
-|Recursos Requeridos||
-|Elementos de Arquitectura Involucrados||
-|Esfuerzo Estimado||
+| **Título del Experimento** | Validación de la Eficiencia y Escalabilidad de la Comunicación Asincrónica en ABCall utilizando Colas de Solicitudes |
+| **Propósito del experimento** | Evaluar la capacidad del sistema ABCall para manejar grandes volúmenes de solicitudes y operaciones críticas en un entorno distribuido mediante la implementación de comunicación asincrónica con colas de solicitudes. Se busca determinar si esta arquitectura soporta el crecimiento esperado y mejora la eficiencia del sistema. |
+| **Resultados Esperados** | Se espera que el sistema maneje eficientemente un aumento del 30% en la carga de trabajo sin degradación significativa en el rendimiento. Las solicitudes deberían ser encoladas y procesadas sin pérdida de datos, y los tiempos de respuesta de las operaciones críticas deberían mantenerse dentro de los SLAs definidos (por ejemplo, respuesta en menos de 2 segundos para solicitudes críticas). |
+| **Recursos Requeridos** | Infraestructura de nube para despliegue de contenedores, herramientas de monitoreo de rendimiento (como Prometheus, Grafana), simuladores de carga (como JMeter), y acceso a los logs del sistema para análisis de errores y latencia. |
+| **Elementos de Arquitectura Involucrados** | API Gateway, Cola de Solicitudes, Microservicios involucrados en la gestión de incidentes, facturación y clientes, infraestructura de contenedores, y bases de datos. |
+| **Esfuerzo Estimado** | 2 semanas, incluyendo la configuración del entorno, desarrollo de los scripts de prueba, ejecución de las pruebas y análisis de resultados. |
 
-|Item|Descripción|
+---
+
+| Item | Descripción |
 |-----|-----|
-|Punto de sensibilidad||
-|Historia de arquitectura||
-|Nivel de incertidumbre||
+| **Punto de sensibilidad** | La capacidad del sistema para manejar un incremento significativo en la carga de trabajo (número de solicitudes y operaciones concurrentes) sin degradación en los tiempos de respuesta o pérdida de datos. |
+| **Historia de arquitectura** | Dado que ABCall espera un crecimiento anual del 15% y un aumento significativo en el uso de sus servicios de `Empresario Plus`, se decidió implementar un sistema de comunicación asincrónica basado en colas de solicitudes para manejar picos de carga y mejorar la eficiencia operativa. |
+| **Nivel de incertidumbre** | Medio. Si bien la arquitectura de microservicios es sólida, la implementación de la cola de solicitudes y la escalabilidad de la infraestructura en la nube bajo alta carga presentan desafíos que deben ser validados. |
 
+---
 
-|Patrones de Arquitectura Asociados al Experimento|Descripción|
+| Patrones de Arquitectura Asociados al Experimento | Descripción |
 |-----|-----|
-|||
-|||
+| **Cola de Mensajes (Message Queue)** | Permite el desacoplamiento de servicios y la gestión de operaciones asincrónicas, lo que mejora la resiliencia y escalabilidad del sistema al manejar grandes volúmenes de solicitudes sin sobrecargar los servicios backend. |
+| **Circuit Breaker** | Evita que los fallos de un servicio se propaguen al resto del sistema al desactivar temporalmente las llamadas a servicios que están fallando. Esto es crucial en la validación de la resiliencia del sistema cuando se introducen patrones de comunicación asincrónica. |
+| **Escalado Horizontal (Horizontal Scaling)** | Aumenta la capacidad del sistema mediante la adición de más instancias de microservicios en respuesta a la carga. Este patrón es fundamental para validar que el sistema puede manejar el crecimiento esperado en ABCall. |
 
+---
 
-
-|Tácticas de Arquitectura asociadas al experimento|Descripción|
+| Tácticas de Arquitectura asociadas al experimento | Descripción |
 |-----|-----|
-|||
-|||
-|||
+| **Gestión de colas** | Implementar y probar la gestión eficiente de colas para asegurar que las solicitudes se procesen en orden y que el sistema pueda manejar reintentos y fallos sin pérdida de datos. |
+| **Monitoreo y alertas** | Configurar sistemas de monitoreo y alertas para detectar cuellos de botella, tiempos de espera excesivos y fallos en el procesamiento de colas. Esto es crítico para mantener la operatividad y la calidad del servicio. |
+| **Balanceo de carga** | Utilizar balanceadores de carga para distribuir equitativamente las solicitudes entre los servicios y evitar la saturación de un único punto. Esta táctica es esencial para garantizar la estabilidad bajo alta carga. |
 
-### Listado de compones (Microservicios) Involucrados en el experimento
-|Microservicio| Propósito y comportamiento esperado|Tecnología Asociada|
+---
+
+### Listado de componentes (Microservicios) Involucrados en el experimento
+
+| Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |----|----|----|
-||||
-||||
-||||
+| **API Gateway** | Actúa como punto de entrada principal, gestionando y enrutando las solicitudes a los microservicios correspondientes, asegurando que las solicitudes se encolen adecuadamente cuando sea necesario. | NGINX, Kong, o API Gateway de AWS |
+| **ColaSolicitudes** | Gestiona la cola de solicitudes, asegurando que las operaciones se procesen de manera ordenada y sin pérdidas, incluso bajo alta carga. | RabbitMQ, Amazon SQS, Apache Kafka |
+| **gestorIncidentes** | Procesa las solicitudes relacionadas con la creación, seguimiento y resolución de incidentes. Debe manejar correctamente las solicitudes encoladas y escalar en función de la carga. | Spring Boot (Java), Node.js, Docker |
+| **gestorFacturacion** | Gestiona las operaciones de facturación, asegurando la integridad de los cálculos y la generación de facturas en tiempo real o casi real. | .NET Core, Docker, MySQL |
+| **gestorClientes** | Administra la información del cliente y maneja solicitudes de actualización o consulta de datos, garantizando que las operaciones se completen sin problemas, incluso cuando se procesan asincrónicamente. | Spring Boot (Java), PostgreSQL, Docker |
 
