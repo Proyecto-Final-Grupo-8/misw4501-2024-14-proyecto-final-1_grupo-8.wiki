@@ -8,37 +8,35 @@
 
 |Item|Descripción|
 |---------|-----------|
-|Titulo del Experimento||
-|Propósito del experimento||
-|Resultados Esperados||
-|Recursos Requeridos||
-|Elementos de Arquitectura Involucrados||
-|Esfuerzo Estimado||
+|Titulo del Experimento|Validación del Mecanismo de Recuperación Rápida con Detección de Fallas utilizando Monitor en el Servicio de GestorIncidentes|
+|Propósito del experimento|Evaluar la efectividad del patrón de Detección de Fallas con Monitor para asegurar la recuperación rápida del servicio GestorIncidentes en menos de 5 minutos tras un fallo crítico.|
+|Resultados Esperados|Se espera que el sistema detecte automáticamente una falla en el servicio GestorIncidentes, active los mecanismos de failover y restauración, y vuelva a un estado operativo completo en menos de 5 minutos.|
+|Recursos Requeridos|AWS, Servicios de Monitorización, personal técnico para configurar y ejecutar pruebas, herramientas de simulación de fallos.|
+|Elementos de Arquitectura Involucrados|Monitor, GestorIncidentes, AWS, API Gateway|
+|Esfuerzo Estimado|2 semanas para configurar el experimento, ejecutar las pruebas, analizar resultados, y documentar conclusiones.|
 
 |Item|Descripción|
 |-----|-----|
-|Punto de sensibilidad||
-|Historia de arquitectura||
-|Nivel de incertidumbre||
+|Punto de sensibilidad|La capacidad del Monitor para detectar fallas en tiempo real y activar los procesos de recuperación dentro del tiempo límite.|
+|Historia de arquitectura|HU007: Como arquitecto de software, quiero implementar un mecanismo de recuperación rápida para que el sistema pueda restaurar su funcionamiento en menos de 5 minutos después de un fallo crítico.|
+|Nivel de incertidumbre|Medio - Dependencia en la precisión del Monitor para detectar y responder a fallas, y en la capacidad de AWS para manejar el failover sin pérdida de datos.|
 
 
 |Patrones de Arquitectura Asociados al Experimento|Descripción|
 |-----|-----|
-|||
-|||
+|Detección de Fallas Monitor|Supervisión continua del estado del sistema.|
 
 
 
 |Tácticas de Arquitectura asociadas al experimento|Descripción|
 |-----|-----|
-|||
-|||
-|||
+|Redundancia|Uso de réplicas y backups para asegurar que los datos estén disponibles en múltiples ubicaciones.|
+|Automático|Cambio automático a una réplica en caso de fallo de la instancia principal.|
 
 ### Listado de compones (Microservicios) Involucrados en el experimento
 |Microservicio| Propósito y comportamiento esperado|Tecnología Asociada|
 |----|----|----|
-||||
-||||
-||||
+|GestorIncidentes|Gestión de incidentes reportados, incluyendo registro, seguimiento, y escalamiento. Debe ser capaz de recuperar su operación después de un fallo en menos de 5 minutos.|AWS|
+|Monitor|Supervisar continuamente el estado del GestorIncidentes, detectar fallas y activar mecanismos de failover y restauración.|AWS|
+|Backup & Replicas|Almacenar y gestionar copias de seguridad de los datos de incidentes, permitiendo la restauración rápida en caso de fallo.|AWS|
 
