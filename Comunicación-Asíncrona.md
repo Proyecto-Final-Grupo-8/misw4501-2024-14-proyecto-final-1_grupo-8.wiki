@@ -42,7 +42,7 @@ Este enfoque asegura que ABCall puede manejar picos de carga, realizar operacion
 | Item | Descripción |
 |-----|-----|
 | **Punto de sensibilidad** | La capacidad del sistema para manejar un incremento significativo en la carga de trabajo (número de solicitudes y operaciones concurrentes) sin degradación en los tiempos de respuesta o pérdida de datos. |
-| **Historia de arquitectura** | Dado que ABCall espera un crecimiento anual del 15% y un aumento significativo en el uso de sus servicios de `Empresario Plus`, se decidió implementar un sistema de comunicación asincrónica basado en colas de solicitudes para manejar picos de carga y mejorar la eficiencia operativa. |
+| **Historia de arquitectura** |  |
 | **Nivel de incertidumbre** | Medio. Si bien la arquitectura de microservicios es sólida, la implementación de la cola de solicitudes y la escalabilidad de la infraestructura en la nube bajo alta carga presentan desafíos que deben ser validados. |
 
 ---
