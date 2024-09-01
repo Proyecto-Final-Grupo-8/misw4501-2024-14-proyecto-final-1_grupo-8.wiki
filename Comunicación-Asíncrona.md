@@ -67,9 +67,9 @@ Este enfoque asegura que ABCall puede manejar picos de carga, realizar operacion
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |----|----|----|
-| **API Gateway** | Actúa como punto de entrada principal, gestionando y enrutando las solicitudes a los microservicios correspondientes, asegurando que las solicitudes se encolen adecuadamente cuando sea necesario. | NGINX, Kong, o API Gateway de AWS |
-| **ColaSolicitudes** | Gestiona la cola de solicitudes, asegurando que las operaciones se procesen de manera ordenada y sin pérdidas, incluso bajo alta carga. | RabbitMQ, Amazon SQS, Apache Kafka |
-| **gestorIncidentes** | Procesa las solicitudes relacionadas con la creación, seguimiento y resolución de incidentes. Debe manejar correctamente las solicitudes encoladas y escalar en función de la carga. | Spring Boot (Java), Node.js, Docker |
-| **gestorFacturacion** | Gestiona las operaciones de facturación, asegurando la integridad de los cálculos y la generación de facturas en tiempo real o casi real. | .NET Core, Docker, MySQL |
-| **gestorClientes** | Administra la información del cliente y maneja solicitudes de actualización o consulta de datos, garantizando que las operaciones se completen sin problemas, incluso cuando se procesan asincrónicamente. | Spring Boot (Java), PostgreSQL, Docker |
+| **API Gateway** | Actúa como punto de entrada principal, gestionando y enrutando las solicitudes a los microservicios correspondientes, asegurando que las solicitudes se encolen adecuadamente cuando sea necesario. | AWS, Flask |
+| **ColaSolicitudes** | Gestiona la cola de solicitudes, asegurando que las operaciones se procesen de manera ordenada y sin pérdidas, incluso bajo alta carga. | AWS, Flask|
+| **gestorIncidentes** | Procesa las solicitudes relacionadas con la creación, seguimiento y resolución de incidentes. Debe manejar correctamente las solicitudes encoladas y escalar en función de la carga. | Docker, Flask, AWS |
+| **gestorFacturacion** | Gestiona las operaciones de facturación, asegurando la integridad de los cálculos y la generación de facturas en tiempo real o casi real. | Docker, Flask, AWS  |
+| **gestorClientes** | Administra la información del cliente y maneja solicitudes de actualización o consulta de datos, garantizando que las operaciones se completen sin problemas, incluso cuando se procesan asincrónicamente. | Docker, Flask, AWS, Postgres |
 
