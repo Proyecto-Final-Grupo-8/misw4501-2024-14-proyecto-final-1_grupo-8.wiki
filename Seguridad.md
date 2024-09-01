@@ -9,7 +9,7 @@
 |Resultados Esperados|Los usuarios autenticados y autorizados deberían poder acceder a los recursos protegidos. Los usuarios no autenticados o no autorizados deben recibir un error adecuado (por ejemplo, 401 o 403). El sistema debe mantener registros precisos de las solicitudes, y los tokens JWT deben ser validados correctamente.|
 |Recursos Requeridos|- Sistema con arquitectura por niveles implementado.<br>- Servicios de autenticación configurados (JWT).<br>- Bases de datos configuradas con usuarios y permisos adecuados.<br>- Herramientas de prueba como Postman o Curl para enviar solicitudes.<br>- Sistema de registro (logging) para capturar intentos de acceso.|
 |Elementos de Arquitectura Involucrados|- Capa de Autenticación .<br>- Capa de Lógica de Negocio .<br>- Capa de Acceso a Datos. |
-|Esfuerzo Estimado|Aproximadamente 3 días, incluyendo la configuración del entorno de prueba, ejecución de pruebas, y análisis de resultados.|
+|Esfuerzo Estimado. | Aproximadamente 20 horas, incluyendo la configuración del entorno de prueba, ejecución de pruebas, y análisis de resultados.|
 
 |Item|Descripción|
 |-----|-----|
