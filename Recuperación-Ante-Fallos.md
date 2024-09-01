@@ -1,4 +1,5 @@
 ## Vista Funcional
+![image](https://github.com/user-attachments/assets/564412b9-3162-48d5-9f27-720406893f60)
 
 ## Vista Despliegue
 ![image](https://github.com/user-attachments/assets/a91dae2f-06a1-4489-ab9c-cf5491f5250d)
