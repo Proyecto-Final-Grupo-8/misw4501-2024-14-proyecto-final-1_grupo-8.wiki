@@ -1,3 +1,14 @@
+## Vista Funcional
+![Escalabilidad Vista Funcional](https://github.com/user-attachments/assets/8773c8c3-d112-432a-a907-cce8ee5468b7)
+
+## Vista de Despliegue
+![Escalabilidad Despliegue](https://github.com/user-attachments/assets/dd78e7ee-b2ab-475a-a113-e6159aabe049)
+
+
+## Vista de Información
+![Escalabilidad Informacion](https://github.com/user-attachments/assets/2bc1377a-a55d-4b04-8c7e-3d0319230885)
+
+
 ## Pruebas de Arquitectura
 
 | Item                             | Descripción                                                                                                                                                  |
