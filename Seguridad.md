@@ -21,7 +21,7 @@
 |Patrones de Arquitectura Asociados al Experimento|Descripción|
 |-----|-----|
 |Autenticación y Autorización| Controla el acceso a los recursos a través de la verificación de identidad (autenticación) y la gestión de permisos (autorización). Utiliza JWT para autenticar usuarios y controlar el acceso a las diferentes capas de la aplicación.|
-|N Capas|Implementa múltiples capas de seguridad para proteger el sistema desde diferentes ángulos, incluyendo validaciones en cada capa del sistema y auditorías continuas.|
+|N Capas|Implementa múltiples capas de seguridad para proteger el sistema desde diferentes ángulos, incluyendo validaciones en cada capa del sistema.|
 
 
 
