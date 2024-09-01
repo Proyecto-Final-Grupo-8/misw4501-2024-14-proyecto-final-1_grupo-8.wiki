@@ -1,3 +1,5 @@
+El objetivo principal es diseñar una infraestructura robusta que pueda manejar hasta 500 llamadas por minuto sin degradar el servicio, mediante la implementación de autoescalado y pruebas de carga exhaustivas. A continuación, se presentan los diferentes diagramas que describen la arquitectura desde varias perspectivas, junto con la planificación de las pruebas de arquitectura necesarias para validar la solución.
+
 ## Vista Funcional
 ![Escalabilidad Vista Funcional](https://github.com/user-attachments/assets/8773c8c3-d112-432a-a907-cce8ee5468b7)
 
