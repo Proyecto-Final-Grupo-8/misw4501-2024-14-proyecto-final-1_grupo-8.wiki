@@ -1,4 +1,9 @@
 
+![Entrega Semana 4 1](https://github.com/user-attachments/assets/c4f1a756-6ae7-4430-9f95-c1caa88eaede)
+
+![Entrega Semana 42](https://github.com/user-attachments/assets/f1dce879-b08b-4fce-842a-a3adeda747da)
+
+![Entrega Semana 43](https://github.com/user-attachments/assets/33e9f5a2-b19d-4051-9e21-8240adea8c4d)
 
 ## Pruebas de Arquitectura
 
