@@ -1,11 +1,11 @@
 ## Vista Funcional
-![image](https://github.com/user-attachments/assets/8c5505fc-cdb3-43a5-9bef-a44d5dbc8dc0)
+![image](https://github.com/user-attachments/assets/b3a6ddb5-4b02-4ae1-ba7e-cc6e2ced1ffe)
 
 ### Justificación:
 * Monitor: La inclusión de un componente de monitoreo dedicado es fundamental para la arquitectura orientada a la resiliencia de ABCall. Este patrón permite la supervisión continua del estado de los microservicios críticos, en este caso, el servicio GestorIncidentes. Al detectar anomalías, el Monitor puede activar mecanismos de recuperación de manera inmediata, lo que garantiza que cualquier fallo sea identificado y gestionado antes de que cause un impacto significativo en la disponibilidad del sistema.
 
 ## Vista Despliegue
-![image](https://github.com/user-attachments/assets/e471bda6-4ecc-4efe-b5db-15954971d95f)
+![image](https://github.com/user-attachments/assets/20228805-50cd-439c-b1de-39a9253242aa)
 
 ### Justificación:
 * El diagrama de despliegue muestra que el Monitor está integrado dentro del API Gateway, supervisando continuamente la salud de los microservicios GestorIncidentes y AWS. Este diseño es adecuado para garantizar que cualquier anomalía o fallo en los servicios sea detectado de manera inmediata, permitiendo que el sistema reaccione rápidamente para mantener la disponibilidad y el rendimiento.
@@ -13,7 +13,7 @@
 * El despliegue de cada microservicio en su propio contenedor, como se muestra en el diagrama, asegura un alto grado de aislamiento y escalabilidad. Esto es crucial en un entorno de microservicios donde la capacidad de cada componente para escalar de manera independiente es fundamental. En el caso de ABCall, que maneja operaciones críticas como la gestión de incidentes, esta arquitectura permite que cada microservicio maneje su carga específica sin afectar a los demás, lo que contribuye a la robustez y resiliencia general del sistema.
 
 ## Vista de Información
-![image](https://github.com/user-attachments/assets/dbee95ca-8484-4b57-8ee8-da5c1ecb5dfa)
+![image](https://github.com/user-attachments/assets/ddaa7303-bb72-47b1-b7ca-f57dcc7076c0)
 
 ### Justificación:
 La conexión del GestorIncidentes al Monitor asegura que cualquier anomalía o fallo en la gestión de incidentes sea detectado y abordado inmediatamente, lo cual es esencial para mantener la continuidad del servicio. Al mismo tiempo, la arquitectura permite que el API Gateway gestione de manera eficiente el flujo de solicitudes hacia diferentes microservicios, lo que mejora la escalabilidad y la resiliencia del sistema. Esto es especialmente importante para ABCall, ya que soporta múltiples canales de comunicación y requiere un sistema capaz de manejar altas demandas sin comprometer el rendimiento ni la disponibilidad.
