@@ -1,6 +1,9 @@
 ## Vista Funcional
 ![image](https://github.com/user-attachments/assets/564412b9-3162-48d5-9f27-720406893f60)
 
+### Justificación:
+* Monitor: La inclusión de un componente de monitoreo dedicado es fundamental para la arquitectura orientada a la resiliencia de ABCall. Este patrón permite la supervisión continua del estado de los microservicios críticos, en este caso, el servicio GestorIncidentes. Al detectar anomalías, el Monitor puede activar mecanismos de recuperación de manera inmediata, lo que garantiza que cualquier fallo sea identificado y gestionado antes de que cause un impacto significativo en la disponibilidad del sistema.
+
 ## Vista Despliegue
 ![image](https://github.com/user-attachments/assets/a91dae2f-06a1-4489-ab9c-cf5491f5250d)
 
