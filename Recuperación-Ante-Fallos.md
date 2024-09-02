@@ -16,6 +16,7 @@
 ![image](https://github.com/user-attachments/assets/dbee95ca-8484-4b57-8ee8-da5c1ecb5dfa)
 
 ### Justificación:
+La conexión del GestorIncidentes al Monitor asegura que cualquier anomalía o fallo en la gestión de incidentes sea detectado y abordado inmediatamente, lo cual es esencial para mantener la continuidad del servicio. Al mismo tiempo, la arquitectura permite que el API Gateway gestione de manera eficiente el flujo de solicitudes hacia diferentes microservicios, lo que mejora la escalabilidad y la resiliencia del sistema. Esto es especialmente importante para ABCall, ya que soporta múltiples canales de comunicación y requiere un sistema capaz de manejar altas demandas sin comprometer el rendimiento ni la disponibilidad.
 
 ## Pruebas de Arquitectura
 
