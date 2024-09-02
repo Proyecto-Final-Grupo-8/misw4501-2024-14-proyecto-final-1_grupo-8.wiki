@@ -1,9 +1,27 @@
+# Patron Autenticación y Autorización
 
+Para garantizar la seguridad de los usuarios se deseo implemntar el patron Autenticación y Autorización con el objetivo de diferenciar cuales son los usuarios que estan permitidos. Este patrón garantiza que solo los usuarios autenticados puedan acceder al sistema. La autenticación confirma la identidad del usuario, lo cual es crucial para evitar accesos no autorizados. Sin una autenticación adecuada, cualquier usuario podría potencialmente acceder a recursos confidenciales.
+
+## Vista Funcional
 ![Entrega Semana 4 1](https://github.com/user-attachments/assets/c4f1a756-6ae7-4430-9f95-c1caa88eaede)
 
+### Justificación:
+* Validación de Entrada: Al tener un servicio que es el encargado de la autentica de los usuarios garantizamos que la táctica de N capas sea diferenciada al.
+El servicio de autenticación verifica las credenciales del usuario, genera un JWT y maneja la validación de tokens cuando los recursos son solicitados.
+
+* Este patrón es especialmente útil en situaciones de alta demanda o cuando los microservicios tienen que procesar operaciones intensivas que no pueden ser resueltas inmediatamente. Para ABCall, esto asegura que las solicitudes de los usuarios, como la creación de incidentes o la verificación de facturación, sean manejadas de manera eficiente y sin sobrecargar el sistema.
+
+## Vista Despliegue
 ![Entrega Semana 42](https://github.com/user-attachments/assets/f1dce879-b08b-4fce-842a-a3adeda747da)
 
+- El diagrama de despliegue muestra que el componente de validación está desplegada en la nube. Con esto se puede ver que el Gateway se comunica directamente con el componente de validación haciendo que no tenga comunicación directa con los demás componentes si estos no estan debidamente autorizados.
+
+## Vista Información
 ![Entrega Semana 43](https://github.com/user-attachments/assets/33e9f5a2-b19d-4051-9e21-8240adea8c4d)
+
+- El componente de validación asegura que que responde con los tokens correspondientes cuando las credenciales fueron suministrados y estas son validas. 
+- El componente de validación 
+- Este diagrama representa cómo se estructura el flujo de autenticación y autorización en un sistema basado en capas, asegurando que las solicitudes solo accedan a los recursos si están debidamente autenticadas y autorizadas.
 
 ## Pruebas de Arquitectura
 
@@ -26,7 +44,6 @@
 |Patrones de Arquitectura Asociados al Experimento|Descripción|
 |-----|-----|
 |Autenticación y Autorización| Controla el acceso a los recursos a través de la verificación de identidad (autenticación) y la gestión de permisos (autorización). Utiliza JWT para autenticar usuarios y controlar el acceso a las diferentes capas de la aplicación.|
-|N Capas|Implementa múltiples capas de seguridad para proteger el sistema desde diferentes ángulos, incluyendo validaciones en cada capa del sistema.|
 
 
 
