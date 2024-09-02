@@ -7,6 +7,11 @@
 ## Vista Despliegue
 ![image](https://github.com/user-attachments/assets/a91dae2f-06a1-4489-ab9c-cf5491f5250d)
 
+### Justificación:
+* El diagrama de despliegue muestra que el Monitor está integrado dentro del API Gateway, supervisando continuamente la salud de los microservicios GestorIncidentes y AWS. Este diseño es adecuado para garantizar que cualquier anomalía o fallo en los servicios sea detectado de manera inmediata, permitiendo que el sistema reaccione rápidamente para mantener la disponibilidad y el rendimiento.
+
+* El despliegue de cada microservicio en su propio contenedor, como se muestra en el diagrama, asegura un alto grado de aislamiento y escalabilidad. Esto es crucial en un entorno de microservicios donde la capacidad de cada componente para escalar de manera independiente es fundamental. En el caso de ABCall, que maneja operaciones críticas como la gestión de incidentes, esta arquitectura permite que cada microservicio maneje su carga específica sin afectar a los demás, lo que contribuye a la robustez y resiliencia general del sistema.
+
 ## Vista de Información
 
 ## Pruebas de Arquitectura
