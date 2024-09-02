@@ -1,11 +1,11 @@
 ## Vista Funcional
-![image](https://github.com/user-attachments/assets/564412b9-3162-48d5-9f27-720406893f60)
+![image](https://github.com/user-attachments/assets/8c5505fc-cdb3-43a5-9bef-a44d5dbc8dc0)
 
 ### Justificación:
 * Monitor: La inclusión de un componente de monitoreo dedicado es fundamental para la arquitectura orientada a la resiliencia de ABCall. Este patrón permite la supervisión continua del estado de los microservicios críticos, en este caso, el servicio GestorIncidentes. Al detectar anomalías, el Monitor puede activar mecanismos de recuperación de manera inmediata, lo que garantiza que cualquier fallo sea identificado y gestionado antes de que cause un impacto significativo en la disponibilidad del sistema.
 
 ## Vista Despliegue
-![image](https://github.com/user-attachments/assets/a91dae2f-06a1-4489-ab9c-cf5491f5250d)
+![image](https://github.com/user-attachments/assets/0ac2c924-43cc-43c6-afe6-a4b13d6d695e)
 
 ### Justificación:
 * El diagrama de despliegue muestra que el Monitor está integrado dentro del API Gateway, supervisando continuamente la salud de los microservicios GestorIncidentes y AWS. Este diseño es adecuado para garantizar que cualquier anomalía o fallo en los servicios sea detectado de manera inmediata, permitiendo que el sistema reaccione rápidamente para mantener la disponibilidad y el rendimiento.
