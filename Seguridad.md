@@ -6,7 +6,7 @@ Para garantizar la seguridad de los usuarios se deseo implemntar el patron Auten
 ![Entrega Semana 4 1](https://github.com/user-attachments/assets/c4f1a756-6ae7-4430-9f95-c1caa88eaede)
 
 ### Justificación:
-* Validación de Entrada: Al tener un servicio que es el encargado de la autentica de los usuarios garantizamos que la táctica de N capas sea diferenciada al.
+* Validación de Entrada: Al tener un servicio que es el encargado de la autentica de los usuarios garantizamos que la táctica de microservicios sea diferenciada al.
 El servicio de autenticación verifica las credenciales del usuario, genera un JWT y maneja la validación de tokens cuando los recursos son solicitados.
 
 * Este patrón es especialmente útil en situaciones de alta demanda o cuando los microservicios tienen que procesar operaciones intensivas que no pueden ser resueltas inmediatamente. Para ABCall, esto asegura que las solicitudes de los usuarios, como la creación de incidentes o la verificación de facturación, sean manejadas de manera eficiente y sin sobrecargar el sistema.
@@ -21,7 +21,7 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 
 - El componente de validación asegura que que responde con los tokens correspondientes cuando las credenciales fueron suministrados y estas son validas. 
 - El componente de validación 
-- Este diagrama representa cómo se estructura el flujo de autenticación y autorización en un sistema basado en capas, asegurando que las solicitudes solo accedan a los recursos si están debidamente autenticadas y autorizadas.
+- Este diagrama representa cómo se estructura el flujo de autenticación y autorización en un sistema basado en microservicios, asegurando que las solicitudes solo accedan a los recursos si están debidamente autenticadas y autorizadas.
 
 ## Pruebas de Arquitectura
 
@@ -43,7 +43,7 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 
 |Patrones de Arquitectura Asociados al Experimento|Descripción|
 |-----|-----|
-|Autenticación y Autorización| Controla el acceso a los recursos a través de la verificación de identidad (autenticación) y la gestión de permisos (autorización). Utiliza JWT para autenticar usuarios y controlar el acceso a las diferentes capas de la aplicación.|
+|Autenticación y Autorización| Controla el acceso a los recursos a través de la verificación de identidad (autenticación) y la gestión de permisos (autorización). Utiliza JWT para autenticar usuarios y controlar el acceso a las diferentes microservicios de la aplicación.|
 
 
 
