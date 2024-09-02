@@ -13,6 +13,9 @@
 * El despliegue de cada microservicio en su propio contenedor, como se muestra en el diagrama, asegura un alto grado de aislamiento y escalabilidad. Esto es crucial en un entorno de microservicios donde la capacidad de cada componente para escalar de manera independiente es fundamental. En el caso de ABCall, que maneja operaciones críticas como la gestión de incidentes, esta arquitectura permite que cada microservicio maneje su carga específica sin afectar a los demás, lo que contribuye a la robustez y resiliencia general del sistema.
 
 ## Vista de Información
+![image](https://github.com/user-attachments/assets/dbee95ca-8484-4b57-8ee8-da5c1ecb5dfa)
+
+### Justificación:
 
 ## Pruebas de Arquitectura
 
