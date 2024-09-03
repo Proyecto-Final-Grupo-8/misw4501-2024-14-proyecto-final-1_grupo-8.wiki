@@ -10,13 +10,13 @@ El objetivo principal es diseñar una infraestructura robusta que pueda manejar 
 ![image](https://github.com/user-attachments/assets/af8ee21c-4a3a-471d-bbb4-56692dba6b40)
 
 ### Justificación
-- 
+- El diagrama de despliegue muestra que el servicio "gestorLlamadas" está desplegado en contenedores separados dentro de la nube. Esta arquitectura es ideal para asegurar que el servicio pueda escalar de manera independiente, manejando un gran volumen de solicitudes sin afectar negativamente a los demás servicios del sistema.
 
 ## Vista de Información
 ![image](https://github.com/user-attachments/assets/30d22069-39b0-455b-8241-ba24374274d7)
 
 ### Justificación
-- 
+- El diagrama de información muestra cómo los diferentes componentes del sistema "ABCall" interactúan para gestionar las llamadas. En este flujo, el servicio "API Gateway" recibe las solicitudes provenientes del artefacto "Móvil" y las direcciona al "Balanceador de Carga". Este balanceador, a su vez, distribuye las solicitudes entre los servicios "gestorLlamadas", asegurando que cada uno maneje una parte del tráfico de manera equilibrada y eficiente. Esta estructura permite una gestión eficiente de la información y asegura que el sistema pueda escalar según la demanda, manteniendo un rendimiento óptimo.
 
 ## Pruebas de Arquitectura
 
