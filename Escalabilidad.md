@@ -1,10 +1,10 @@
 El objetivo principal es diseñar una infraestructura robusta que pueda manejar hasta 500 llamadas por minuto sin degradar el servicio, mediante la implementación de autoescalado y pruebas de carga exhaustivas. A continuación, se presentan los diferentes diagramas que describen la arquitectura desde varias perspectivas, junto con la planificación de las pruebas de arquitectura necesarias para validar la solución.
 
 ## Vista Funcional
-![Escalabilidad Vista Funcional](https://github.com/user-attachments/assets/8773c8c3-d112-432a-a907-cce8ee5468b7)
+![image](https://github.com/user-attachments/assets/51ce519c-8181-45b6-8fae-f7323738630e)
 
 ### Justificación
-- Este diagrama muestra cómo los diferentes componentes del sistema interactúan para manejar altos volúmenes de tráfico, asegurando que el sistema pueda escalar horizontal y verticalmente sin comprometer el rendimiento ni la disponibilidad. Es particularmente útil en contextos donde se esperan picos de carga y se requiere que el sistema distribuya las solicitudes de manera eficiente.
+- 
 
 ## Vista de Despliegue
 ![Escalabilidad Despliegue](https://github.com/user-attachments/assets/dd78e7ee-b2ab-475a-a113-e6159aabe049)
