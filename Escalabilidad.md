@@ -7,10 +7,10 @@ El objetivo principal es diseñar una infraestructura robusta que pueda manejar 
 - 
 
 ## Vista de Despliegue
-![Escalabilidad Despliegue](https://github.com/user-attachments/assets/dd78e7ee-b2ab-475a-a113-e6159aabe049)
+![image](https://github.com/user-attachments/assets/af8ee21c-4a3a-471d-bbb4-56692dba6b40)
 
 ### Justificación
-- Este diagrama de despliegue ilustra cómo los componentes del sistema están distribuidos a través de la infraestructura. Se enfoca en la distribución física y lógica de los servidores y servicios para asegurar que el sistema sea escalable, resistente a fallos, y eficiente en el manejo de la carga.
+- 
 
 ## Vista de Información
 ![Escalabilidad Informacion](https://github.com/user-attachments/assets/2bc1377a-a55d-4b04-8c7e-3d0319230885)
