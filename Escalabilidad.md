@@ -25,9 +25,9 @@ El objetivo principal es diseñar una infraestructura robusta que pueda manejar 
 | **Título del Experimento**       | Prueba de Escalabilidad y Resiliencia del Sistema de Gestión de Llamadas                                                                                      |
 | **Propósito del Experimento**    | Validar la capacidad del sistema para manejar picos de tráfico de hasta 500 llamadas por minuto sin degradación en el rendimiento del servicio.               |
 | **Resultados Esperados**         | El sistema debe mantener un tiempo de respuesta inferior a 200ms bajo una carga de hasta 500 llamadas por minuto, con escalabilidad automática según la demanda. |
-| **Recursos Requeridos**          | - Entorno de pruebas en la nube con Kubernetes<br>- Herramientas de monitoreo (Prometheus, Grafana)<br>- Simuladores de carga (JMeter, Locust)<br>- Personal técnico para configuración y ejecución de pruebas|
+| **Recursos Requeridos**          | - Entorno de pruebas en la nube<br>- Herramientas de monitoreo<br>- Simuladores de carga (JMeter)|
 | **Elementos de Arquitectura Involucrados** | - Load Balancer<br>- Servidores de Aplicación<br>- Clúster de Microservicios<br>- Clúster de Bases de Datos<br>- Auto Scaling Group<br>- Servicios de Monitoreo |
-| **Esfuerzo Estimado**            | Aproximadamente 4 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, análisis de resultados, y ajustes necesarios en la infraestructura.|
+| **Esfuerzo Estimado**            | Aproximadamente 2 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, análisis de resultados, y ajustes necesarios en la infraestructura.|
 
 ---
 
@@ -43,7 +43,7 @@ El objetivo principal es diseñar una infraestructura robusta que pueda manejar 
 |---------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Microservicios**                                | Arquitectura compuesta por servicios pequeños e independientes que se comunican a través de APIs, permitiendo escalar de forma granular según la demanda.      |
 | **Circuit Breaker**                               | Patrón que previene que una falla en un microservicio se propague a otros, manteniendo la estabilidad del sistema bajo carga elevada.                          |
-| **Autoescalado con Kubernetes**                   | Uso de Kubernetes para gestionar el autoescalado de contenedores, añadiendo o removiendo instancias de servicios según la carga en tiempo real.                |
+| **Autoescalado**                   | Uso de autoescalado de contenedores, añadiendo o removiendo instancias de servicios según la carga en tiempo real.                |
 
 ---
 
