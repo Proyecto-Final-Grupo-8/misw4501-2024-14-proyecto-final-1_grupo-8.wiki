@@ -58,9 +58,6 @@ El objetivo principal es diseñar una infraestructura robusta que pueda manejar 
 
 | Microservicio               | Propósito y Comportamiento Esperado                                                                                                              | Tecnología Asociada                    |
 |-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-| **Gestión de Llamadas**     | Procesar, enrutar y gestionar las llamadas entrantes y salientes, garantizando que se mantenga el tiempo de respuesta bajo carga extrema.         |  |
-| **Gestión de Usuarios**     | Administrar la información de los usuarios, incluyendo autenticación, autorización y gestión de perfiles.                                        | **Lenguaje:** Python<br>**Framework:** Flask       |
+| **Gestión de Llamadas**     | Procesar, enrutar y gestionar las llamadas entrantes y salientes, garantizando que se mantenga el tiempo de respuesta bajo carga extrema.         | **Lenguaje:** Python<br>**Framework:** Flask  |
 | **Notificaciones**          | Manejar el envío de notificaciones relacionadas con las llamadas y otros eventos del sistema, asegurando la entrega oportuna durante picos de carga. | **Lenguaje:** Python<br>**Framework:** Flask<br>**Servicios:** AWS |
-| **Cache Service**           | Almacenar en caché datos frecuentemente solicitados (como información de usuario y configuraciones) para reducir la latencia en el manejo de llamadas. | **Tecnología:** Redis                     |
-| **Message Queue**           | Gestionar la comunicación asíncrona entre microservicios, asegurando que las tareas se procesen en paralelo sin afectar el rendimiento general.   | **Tecnología:** RabbitMQ |
 | **Auto Scaling Group**      | Aumentar o disminuir el número de instancias de microservicios en función de la demanda, garantizando que los recursos sean adecuados en todo momento. | **Tecnología:** Kubernetes|
