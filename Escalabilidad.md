@@ -13,10 +13,10 @@ El objetivo principal es diseñar una infraestructura robusta que pueda manejar 
 - 
 
 ## Vista de Información
-![Escalabilidad Informacion](https://github.com/user-attachments/assets/2bc1377a-a55d-4b04-8c7e-3d0319230885)
+![image](https://github.com/user-attachments/assets/30d22069-39b0-455b-8241-ba24374274d7)
 
 ### Justificación
-- Este diagrama muestra cómo se gestionan los datos dentro del sistema, asegurando la integridad, disponibilidad y rendimiento de la información. Es crucial en sistemas escalables donde el manejo eficiente de grandes volúmenes de datos es una prioridad.
+- 
 
 ## Pruebas de Arquitectura
 
