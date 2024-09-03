@@ -4,7 +4,7 @@ El objetivo principal es diseñar una infraestructura robusta que pueda manejar 
 ![image](https://github.com/user-attachments/assets/51ce519c-8181-45b6-8fae-f7323738630e)
 
 ### Justificación
-- 
+- El balanceador de carga es un componente clave que permite manejar un gran volumen de llamadas al sistema. Estas llamadas son gestionadas por el microservicio de gestión de llamadas, que está continuamente monitoreado y se autoescalará automáticamente según sea necesario para asegurar un rendimiento óptimo y una alta disponibilidad del servicio.
 
 ## Vista de Despliegue
 ![image](https://github.com/user-attachments/assets/af8ee21c-4a3a-471d-bbb4-56692dba6b40)
