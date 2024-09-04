@@ -1,3 +1,26 @@
+# Escenarios de Calidad
+
+Fuente: Usuario
+Estimulo: Ingresar con mis credenciales correctos al sitio web
+Artefacto: Sitio Web
+Respuesta: Ingreso correctamente a la pagina y puedo ver solamente  la información asociado a mis credenciales
+Medida de la Respuesta: En menos de 5 segundos
+Ambiente:  El sistema está en operación en un entorno de producción.
+
+Fuente: Administrador
+Estimulo: Se ha guardado información sensible a de los usuarios en la base de datos
+Artefacto: Sistema
+Respuesta: La información se encuentra encriptada y la persona que tiene acceso a esta no puede acceder a esta
+Medida de la Respuesta: 100% de los casos
+Ambiente:  El sistema está en operación en un entorno de producción.
+
+Fuente: Usuario con credenciales invalidas
+Estimulo: Ingresar con credenciales incorrectos al sitio web
+Artefacto: Sitio Web
+Respuesta: La pagina de accesso a aclarando al usuario que las credenciales que ingreso no son validas , evitando tener acceso a la información sensible 
+Medida de la Respuesta: En 100% de los casos
+Ambiente:  El sistema está en operación en un entorno de producción.
+
 # Patron Autenticación y Autorización
 
 Para garantizar la seguridad de los usuarios se deseo implemntar el patron Autenticación y Autorización con el objetivo de diferenciar cuales son los usuarios que estan permitidos. Este patrón garantiza que solo los usuarios autenticados puedan acceder al sistema. La autenticación confirma la identidad del usuario, lo cual es crucial para evitar accesos no autorizados. Sin una autenticación adecuada, cualquier usuario podría potencialmente acceder a recursos confidenciales.
