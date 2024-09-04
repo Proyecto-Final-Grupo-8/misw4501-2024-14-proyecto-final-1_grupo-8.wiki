@@ -208,3 +208,117 @@ HA001 - Como <Fuente>, cuando <estimulo>, dado que <ambiente> quiero <descripci�
 |`Estimable`||||
 |`Pequeña`||||
 |`Comprobable`||||
+
+---
+
+| **ID**   | HA012                               |
+|----------|-------------------------------------|
+| **Nombre** | Baja Latencia en Respuestas       |
+| **Descripción** | Como arquitecto del sistema, cuando los usuarios realizan consultas o envían solicitudes, dado que quiero garantizar una experiencia fluida, para minimizar los tiempos de espera y mejorar la satisfacción del usuario. Esto debe suceder optimizando la infraestructura de red y servidores para asegurar que las respuestas sean devueltas en menos de 1.5 segundos. |
+| **Autor** | Daniela Báez Rincón             |
+
+### Revisión
+|Criterio|Comentario |Realizado por|
+| --------------- | -------- |-------- |
+|`Completa`| |||
+|`Consistente`||||
+|`Negociable`||||
+|`Valiosa`||||
+|`Estimable`||||
+|`Pequeña`||||
+|`Comprobable`||||
+
+---
+
+| **ID**   | HA013                               |
+|----------|-------------------------------------|
+| **Nombre** | Escalabilidad Automática Horizontal       |
+| **Descripción** | Como arquitecto del sistema, cuando el tráfico de llamadas o consultas aumenta de manera repentina, dado que quiero que el sistema responda a la demanda sin interrupciones, para mantener el rendimiento y la capacidad de procesamiento. Esto debe suceder escalando automáticamente las instancias de los servicios según la demanda, tanto en la nube como localmente. |
+| **Autor** | Daniela Báez Rincón             |
+
+### Revisión
+|Criterio|Comentario |Realizado por|
+| --------------- | -------- |-------- |
+|`Completa`| |||
+|`Consistente`||||
+|`Negociable`||||
+|`Valiosa`||||
+|`Estimable`||||
+|`Pequeña`||||
+|`Comprobable`||||
+
+---
+
+| **ID**   | HA014                               |
+|----------|-------------------------------------|
+| **Nombre** | Autenticación Robustecida         |
+| **Descripción** | Como arquitecto del sistema, cuando los usuarios intenten acceder a los datos sensibles o realizar cambios en su perfil, dado que quiero prevenir accesos no autorizados, para garantizar la seguridad y protección de los datos. Esto debe suceder implementando autenticación multifactor (MFA) en todos los puntos de acceso críticos. |
+| **Autor** | Daniela Báez Rincón             |
+
+### Revisión
+|Criterio|Comentario |Realizado por|
+| --------------- | -------- |-------- |
+|`Completa`| |||
+|`Consistente`||||
+|`Negociable`||||
+|`Valiosa`||||
+|`Estimable`||||
+|`Pequeña`||||
+|`Comprobable`||||
+
+---
+
+| **ID**   | HA015                               |
+|----------|-------------------------------------|
+| **Nombre** | Recuperación Rápida ante Fallos Críticos         |
+| **Descripción** | Como arquitecto del sistema, cuando ocurra un fallo severo en la infraestructura, dado que quiero garantizar la continuidad del servicio, para restaurar rápidamente la operación sin pérdida de datos. Esto debe suceder utilizando un sistema de respaldo con failover automático que permita restaurar los servicios en menos de 3 minutos. |
+| **Autor** | Daniela Báez Rincón             |
+
+### Revisión
+|Criterio|Comentario |Realizado por|
+| --------------- | -------- |-------- |
+|`Completa`| |||
+|`Consistente`||||
+|`Negociable`||||
+|`Valiosa`||||
+|`Estimable`||||
+|`Pequeña`||||
+|`Comprobable`||||
+
+---
+
+| **ID**   | HA016                               |
+|----------|-------------------------------------|
+| **Nombre** | Balanceo de Carga Dinámico        |
+| **Descripción** | Como arquitecto del sistema, cuando los servidores experimenten una carga elevada, dado que quiero distribuir la carga eficientemente, para evitar sobrecargas y mejorar el tiempo de respuesta del sistema. Esto debe suceder mediante un balanceo de carga dinámico que redistribuya las solicitudes entre servidores activos de manera continua. |
+| **Autor** | Daniela Báez Rincón             |
+
+### Revisión
+|Criterio|Comentario |Realizado por|
+| --------------- | -------- |-------- |
+|`Completa`| |||
+|`Consistente`||||
+|`Negociable`||||
+|`Valiosa`||||
+|`Estimable`||||
+|`Pequeña`||||
+|`Comprobable`||||
+
+---
+
+| **ID**   | HA017                               |
+|----------|-------------------------------------|
+| **Nombre** | Disponibilidad de Servicios Multicanal        |
+| **Descripción** | Como arquitecto del sistema, cuando los clientes intenten utilizar los diversos canales de comunicación (teléfono, chatbot, correo), dado que quiero asegurar que todos los canales estén operativos, para ofrecer una experiencia de servicio 24/7. Esto debe suceder implementando monitoreo constante y alertas automáticas para prevenir y corregir caídas en los servicios. |
+| **Autor** | Daniela Báez Rincón             |
+
+### Revisión
+|Criterio|Comentario |Realizado por|
+| --------------- | -------- |-------- |
+|`Completa`| |||
+|`Consistente`||||
+|`Negociable`||||
+|`Valiosa`||||
+|`Estimable`||||
+|`Pequeña`||||
+|`Comprobable`||||
