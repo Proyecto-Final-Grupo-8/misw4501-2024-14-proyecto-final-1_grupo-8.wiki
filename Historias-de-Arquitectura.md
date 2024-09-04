@@ -1,0 +1,1 @@
+HA001 - Como <Fuente>, cuando <estimulo>, dado que <ambiente> quiero <descripción funcional> para <respuesta>. Esto debe suceder <Medida Respuesta>
