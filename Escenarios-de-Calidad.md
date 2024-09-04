@@ -6,12 +6,16 @@
 | **Tiempo de Inactividad Permitido**| Fallo crítico             | Ocurre un fallo crítico en el servidor                | API Gateway, microservicios                                    | El sistema debe recuperar los servicios en menos de 5 minutos                               | Tiempo de recuperación ≤ 5 minutos                     | Recuperación ante fallos|
 | **Resiliencia ante Fallos**        | Fallo en microservicio    | Instancia del gestor de llamadas falla                | Microservicios, balanceador de carga                           | Las solicitudes deben ser redirigidas automáticamente a otras instancias sin interrupciones | No debe haber pérdida de solicitudes, conmutación < 1 min| Fallo de componente crítico |
 
+---
+
 ### **Escalabilidad**
 
 | Escenario                          | Fuente                   | Estímulo                                              | Artefacto                                                     | Respuesta                                                                                   | Medida de la Respuesta                                  | Ambiente              |
 |------------------------------------|--------------------------|------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------|-----------------------|
 | **Autoescalado**                   | Aumento de tráfico       | Se reciben más de 100 llamadas por minuto             | Microservicios de llamadas, balanceador de carga               | El sistema debe escalar automáticamente para manejar la carga                               | Escalado automático, tiempo de respuesta < 500 ms       | Pico de tráfico       |
 | **Escalabilidad Horizontal/Vertical**| Administrador del sistema| Se solicita añadir más instancias                     | Microservicios (gestor de llamadas, gestor de incidentes)       | Añadir instancias del microservicio sin afectar los demás componentes                        | Tiempo para añadir instancia < 5 minutos               | Operación normal o preconfiguración|
+
+---
 
 ### **Seguridad**
 
@@ -20,6 +24,8 @@
 | **Autenticación Segura**           | Usuario                  | El usuario introduce sus credenciales                 | Servicio de autenticación y control de acceso                  | Validar credenciales utilizando MFA y asignar roles                                         | 100% de accesos autenticados mediante MFA              | Operación normal      |
 | **Cifrado de Datos**               | Sistema                  | Se inicia comunicación entre cliente y servidor       | Canales de comunicación (API Gateway, microservicios)          | La información debe estar cifrada utilizando TLS                                            | 100% de los datos cifrados en tránsito                 | Operación normal      |
 | **Protección contra Accesos No Autorizados**| Usuario malintencionado| Se intentan múltiples accesos fallidos               | Módulo de autenticación y registro de acceso                   | Bloquear acceso después de tres intentos fallidos y generar alerta al administrador          | 100% de accesos no autorizados bloqueados y notificados| Intentos no autorizados|
+
+---
 
 ### **Recuperación ante Fallos**
 
