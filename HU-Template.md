@@ -4,7 +4,6 @@
 |Nombre|Crear restaurantes|
 |Descripción|Como Administrador quisiera agregar la informacion de un nuevo restaurante para poder tener mas ubicaciones.|
 |Criterios de aceptación|<ol>  <li>Hay un formulario en donde se encuentren los campos del nombre del restaurante y direccion. </li> <li>Cuando se da al botón de editar la deben llenar los campos con los que cuenta actualmente el registro.</li> <li>El campo dirección es de tipo String que la longitud máxima es de 50 caracteres.</li> <li>Solo se le permite editar restaurantes a los administradores.</li> <li>Se verifica que los campos no estén vacíos y que no tengan caracteres especiales.</li> <li>Se envía un mensaje en el cual aparezca que se guardo correctamente la información.</li></ol>|
-|Mockups|![Flujo Muckups-Page-2 (1)](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo16/assets/124537880/af422cee-ab5f-48e8-8624-b71cc560ce13)|
 |Autor|Julio Cardenas Sotelo|
 
 ### Revisión
