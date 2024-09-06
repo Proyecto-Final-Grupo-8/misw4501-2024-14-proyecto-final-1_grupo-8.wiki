@@ -85,14 +85,14 @@ Uso de la nube para los microservicios:  Se sugiere que los servicios se desplie
 
 * Despliegue de los microservicios en contenedores específicos: Cada servicio está desplegado en su propio contenedor, como se ve en la estructura modular del diagrama. Los microservicios dentro de cada contenedor gestionan funcionalidades específicas del negocio, 
 
-  Se justifica su despliegue en contenedores separados para que las colas y el procesamiento de incidentes puedan gestionarse de forma independiente, permitiendo una mayor tolerancia a fallos y un manejo eficiente de la carga asíncrona.
+ * Se justifica su despliegue en contenedores separados para que las colas y el procesamiento de incidentes puedan gestionarse de forma independiente, permitiendo una mayor tolerancia a fallos y un manejo eficiente de la carga asíncrona.
 
 * Uso de TCP/IP para la comunicación
   El uso de TCP/IP como protocolo de comunicación entre contenedores garantiza una comunicación eficiente y confiable entre los servicios distribuidos en la nube. 
 
-  TCP/IP es adecuado para garantizar que los datos se transmiten de manera confiable entre los servicios, asegurando que las transacciones críticas (como las relacionadas con facturación o incidentes) se completen con éxito.
+  * TCP/IP es adecuado para garantizar que los datos se transmiten de manera confiable entre los servicios, asegurando que las transacciones críticas (como las relacionadas con facturación o incidentes) se completen con éxito.
 
-  TCP/IP es un estándar ampliamente soportado, lo que facilita la integración de los servicios tanto dentro del entorno de ABCall como con sistemas externos.
+  * TCP/IP es un estándar ampliamente soportado, lo que facilita la integración de los servicios tanto dentro del entorno de ABCall como con sistemas externos.
 
 ## Vista de Información
 ![Diagrama3](https://github.com/user-attachments/assets/76c70e86-e2d8-4059-92b6-f6af6c4e1bd5)
