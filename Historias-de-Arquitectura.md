@@ -1,324 +1,99 @@
-HA001 - Como <Fuente>, cuando <estimulo>, dado que <ambiente> quiero <descripción funcional> para <respuesta>. Esto debe suceder <Medida Respuesta>
----
+| **Código** | **Descripción** |
+|--------|-------------|
+| HA001  | Como Usuario, cuando introduzco mis credenciales correctamente, dado que la operación es normal, quiero que el sistema valide las credenciales y asigne los roles correspondientes para asegurarme de que el acceso sea autenticado correctamente. Esto debe suceder con el 100% de accesos autenticados. |
 
-| **ID**   | HA001                              |
-|----------|-------------------------------------|
-| **Nombre** | Disponibilidad 24x7                |
-| **Descripción** | Como arquitecto del sistema, cuando los usuarios acceden al sistema a cualquier hora, dado que quiero garantizar que los servicios críticos estén siempre operativos, para asegurar la disponibilidad del 99.99%. Esto debe suceder distribuyendo los microservicios esenciales en múltiples servidores con balanceo de carga. |
-| **Autor** | Diego Alejandro Correa             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
+| **Elemento** | **Análisis** |
+|----------|----------|
+| `Atributo Calidad`  | Seguridad - Autorización |
+|  `Escenario` | Autenticación Segura |
+|  `Fuente` | Usuario |
+|  `Estímulo` | Un usuario introduce sus credenciales correctamente |
+|  `Artefacto` | Servicio de autenticación y control de acceso |
+|  `Respuesta` | Validar credenciales y asignar roles |
+|  `Medida de la Respuesta` | 100% de accesos autenticados |
+|  `Ambiente` | Operación normal |
 
 ---
 
-| **ID**   | HA002                              |
-|----------|-------------------------------------|
-| **Nombre** | Tiempo de Inactividad Permitido    |
-| **Descripción** | Como arquitecto del sistema, cuando ocurre un fallo crítico en un servidor, dado que quiero minimizar el tiempo de inactividad, para restaurar los servicios rápidamente. Esto debe suceder implementando una estrategia de recuperación automática para que los servicios vuelvan en menos de 5 minutos. |
-| **Autor** | Diego Alejandro Correa             |
+| **Código** | **Descripción** |
+|--------|-------------|
+| HA002  | Como una empresa cliente, cuando se presenta un aumento masivo de consultas y transacciones en eventos especiales, dado que la operación es normal pero de alta demanda, quiero que el sistema maneje hasta 5000 consultas por minuto sin afectar el rendimiento para mantener la continuidad del servicio. Esto debe suceder con un tiempo de respuesta por debajo de 3 segundos. |
 
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
+| **Elemento** | **Análisis** |
+|----------|----------|
+| `Atributo Calidad`  | Escalabilidad |
+|  `Escenario` | Aumento de transacciones en eventos especiales |
+|  `Fuente` | Varias empresas clientes |
+|  `Estímulo` | Aumento masivo de consultas y transacciones |
+|  `Artefacto` | API Gateway |
+|  `Respuesta` | El sistema debe manejar hasta 5000 consultas por minuto sin afectar el rendimiento |
+|  `Medida de la Respuesta` | Mantener el tiempo de respuesta por debajo de 3 segundos |
+|  `Ambiente` | Operación normal de Alta demanda |
 
 ---
 
-| **ID**   | HA003                              |
-|----------|-------------------------------------|
-| **Nombre** | Resiliencia ante Fallos            |
-| **Descripción** | Como arquitecto del sistema, cuando una instancia del gestor de llamadas deja de responder, dado que quiero que el sistema siga funcionando sin interrupciones, para mantener la disponibilidad del servicio. Esto debe suceder con la implementación de failover automático. |
-| **Autor** | Diego Alejandro Correa             |
+| **Código** | **Descripción** |
+|--------|-------------|
+| HA003  | Como Arquitecto del sistema de facturación, cuando se genera una facturación a fin de mes, dado que la operación es normal, quiero que el sistema genere la facturación sin pérdida de datos para garantizar la consistencia al 100% y sin corrupción de la información. Esto debe suceder con consistencia total sin pérdida de información. |
 
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
+| **Elemento** | **Análisis** |
+|----------|----------|
+| `Atributo Calidad`  | Integridad |
+|  `Escenario` | Generación de facturas |
+|  `Fuente` | Sistema de facturación |
+|  `Estímulo` | Generación de facturas a fin de mes |
+|  `Artefacto` | gestorfacturacion y base de datos |
+|  `Respuesta` | La facturación se genera sin pérdida de datos |
+|  `Medida de la Respuesta` | Garantizar la consistencia al 100%, sin pérdida o corrupción de información |
+|  `Ambiente` | Operación Normal |
 
 ---
 
-| **ID**   | HA004                              |
-|----------|-------------------------------------|
-| **Nombre** | Autoescalado                       |
-| **Descripción** | Como arquitecto del sistema, cuando hay un aumento significativo en el tráfico, dado que quiero que el sistema maneje la demanda, para procesar las solicitudes sin demoras. Esto debe suceder configurando un sistema de autoescalado que añada instancias automáticamente. |
-| **Autor** | Diego Alejandro Correa             |
+| **Código** | **Descripción** |
+|--------|-------------|
+| HA004  | Como usuario de la app móvil, cuando realizo una consulta sobre el estado de un incidente, dado que la operación es normal, quiero que el sistema retorne el estado del incidente de forma exitosa para obtener la información actualizada de manera rápida. Esto debe suceder con un tiempo de respuesta inferior a 1.5 segundos. |
 
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
+| **Elemento** | **Análisis** |
+|----------|----------|
+| `Atributo Calidad`  | Latencia |
+|  `Escenario` | Consulta del estado de un incidente |
+|  `Fuente` | Usuario de la app móvil |
+|  `Estímulo` | Realiza una consulta sobre el estado de un incidente |
+|  `Artefacto` | motorbusqueda |
+|  `Respuesta` | El sistema retorna el estado del incidente de forma exitosa |
+|  `Medida de la Respuesta` | La respuesta debe ser entregada en menos de 1.5 segundos |
+|  `Ambiente` | Operación normal |
 
 ---
 
-| **ID**   | HA005                              |
-|----------|-------------------------------------|
-| **Nombre** | Escalabilidad Horizontal y Vertical|
-| **Descripción** | Como arquitecto del sistema, cuando se necesiten añadir instancias de microservicios, dado que quiero que los componentes escalen de manera independiente, para manejar la carga futura sin afectar el rendimiento. Esto debe suceder permitiendo que los microservicios escalen horizontalmente sin interrumpir los demás servicios. |
-| **Autor** | Diego Alejandro Correa             |
+| **Código** | **Descripción** |
+|--------|-------------|
+| HA005  | Como Arquitecto del servicio API Gateway, cuando el API no registra la confirmación del Gestor de Incidentes, dado que ocurre un fallo en el microservicio, quiero que el sistema redirija automáticamente las solicitudes a otra instancia para mantener la disponibilidad del servicio. Esto debe suceder con un tiempo de recuperación menor o igual a 1 minuto. |
 
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
+| **Elemento** | **Análisis** |
+|----------|----------|
+| `Atributo Calidad`  | Disponibilidad |
+|  `Escenario` | El API Getway no registra mensaje confirmación del gestorIncidentes |
+|  `Fuente` | Servicio API Getway |
+|  `Estímulo` | El micro servicio de API envía una solicitud al gestorIncidentes |
+|  `Artefacto` | GestorIncidentes |
+|  `Respuesta` | Redirigir automáticamente las solicitudes a otra instancia |
+|  `Medida de la Respuesta` | Tiempo de recuperación ≤ 1 minuto |
+|  `Ambiente` | Fallo de microservicio |
 
 ---
 
-| **ID**   | HA006                              |
-|----------|-------------------------------------|
-| **Nombre** | Autenticación Segura               |
-| **Descripción** | Como arquitecto del sistema, cuando los usuarios intenten acceder al sistema, dado que quiero proteger los datos sensibles, para garantizar que solo los usuarios autorizados accedan. Esto debe suceder implementando un sistema de autenticación multifactor (MFA) y gestión de roles. |
-| **Autor** | Diego Alejandro Correa             |
+| **Código** | **Descripción** |
+|--------|-------------|
+| HA006  | Como arquitecto del sistema, cuando solicito la sincronización de datos entre sistemas externos, dado que la integración ocurre en tiempo real, quiero que los datos se sincronicen sin errores para asegurar una integración exitosa. Esto debe suceder con una tasa de éxito del 95% en las sincronizaciones. |
 
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA007                              |
-|----------|-------------------------------------|
-| **Nombre** | Cifrado de Datos                   |
-| **Descripción** | Como arquitecto del sistema, cuando se inicie una comunicación entre usuarios y el sistema, dado que quiero proteger la información en tránsito, para evitar que sea interceptada. Esto debe suceder cifrando todas las comunicaciones mediante TLS. |
-| **Autor** | Diego Alejandro Correa             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA008                              |
-|----------|-------------------------------------|
-| **Nombre** | Protección contra Accesos No Autorizados |
-| **Descripción** | Como arquitecto del sistema, cuando haya intentos de acceso fallidos, dado que quiero proteger el sistema de ataques, para evitar accesos no autorizados. Esto debe suceder bloqueando temporalmente el acceso tras tres intentos fallidos y notificando al administrador. |
-| **Autor** | Diego Alejandro Correa             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-
-| **ID**   | HA009                              |
-|----------|-------------------------------------|
-| **Nombre** | Failover Automático                |
-| **Descripción** | Como arquitecto del sistema, cuando una instancia del microservicio de llamadas falle, dado que quiero mantener la continuidad del servicio, para que los usuarios no experimenten interrupciones. Esto debe suceder mediante un sistema de failover automático que redirija las solicitudes a otra instancia. |
-| **Autor** | Diego Alejandro Correa             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA010                              |
-|----------|-------------------------------------|
-| **Nombre** | Recuperación ante Desastres        |
-| **Descripción** | Como arquitecto del sistema, cuando ocurra un desastre crítico que afecte la infraestructura, dado que quiero garantizar la continuidad del servicio, para restaurar los servicios y evitar la pérdida de datos. Esto debe suceder utilizando copias de seguridad y replicación de datos para restaurar el sistema en menos de 5 minutos. |
-| **Autor** | Diego Alejandro Correa             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA011                              |
-|----------|-------------------------------------|
-| **Nombre** | Redundancia Activa                 |
-| **Descripción** | Como arquitecto del sistema, cuando falle un servidor de base de datos o almacenamiento, dado que quiero evitar interrupciones, para que el sistema continúe funcionando. Esto debe suceder implementando réplicas redundantes para todos los componentes críticos. |
-| **Autor** | Diego Alejandro Correa             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA012                               |
-|----------|-------------------------------------|
-| **Nombre** | Baja Latencia en Respuestas       |
-| **Descripción** | Como arquitecto del sistema, cuando los usuarios realizan consultas o envían solicitudes, dado que quiero garantizar una experiencia fluida, para minimizar los tiempos de espera y mejorar la satisfacción del usuario. Esto debe suceder optimizando la infraestructura de red y servidores para asegurar que las respuestas sean devueltas en menos de 1.5 segundos. |
-| **Autor** | Daniela Báez Rincón             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA013                               |
-|----------|-------------------------------------|
-| **Nombre** | Escalabilidad Automática Horizontal       |
-| **Descripción** | Como arquitecto del sistema, cuando el tráfico de llamadas o consultas aumenta de manera repentina, dado que quiero que el sistema responda a la demanda sin interrupciones, para mantener el rendimiento y la capacidad de procesamiento. Esto debe suceder escalando automáticamente las instancias de los servicios según la demanda, tanto en la nube como localmente. |
-| **Autor** | Daniela Báez Rincón             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA014                               |
-|----------|-------------------------------------|
-| **Nombre** | Autenticación Robustecida         |
-| **Descripción** | Como arquitecto del sistema, cuando los usuarios intenten acceder a los datos sensibles o realizar cambios en su perfil, dado que quiero prevenir accesos no autorizados, para garantizar la seguridad y protección de los datos. Esto debe suceder implementando autenticación multifactor (MFA) en todos los puntos de acceso críticos. |
-| **Autor** | Daniela Báez Rincón             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA015                               |
-|----------|-------------------------------------|
-| **Nombre** | Recuperación Rápida ante Fallos Críticos         |
-| **Descripción** | Como arquitecto del sistema, cuando ocurra un fallo severo en la infraestructura, dado que quiero garantizar la continuidad del servicio, para restaurar rápidamente la operación sin pérdida de datos. Esto debe suceder utilizando un sistema de respaldo con failover automático que permita restaurar los servicios en menos de 3 minutos. |
-| **Autor** | Daniela Báez Rincón             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA016                               |
-|----------|-------------------------------------|
-| **Nombre** | Balanceo de Carga Dinámico        |
-| **Descripción** | Como arquitecto del sistema, cuando los servidores experimenten una carga elevada, dado que quiero distribuir la carga eficientemente, para evitar sobrecargas y mejorar el tiempo de respuesta del sistema. Esto debe suceder mediante un balanceo de carga dinámico que redistribuya las solicitudes entre servidores activos de manera continua. |
-| **Autor** | Daniela Báez Rincón             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
-
----
-
-| **ID**   | HA017                               |
-|----------|-------------------------------------|
-| **Nombre** | Disponibilidad de Servicios Multicanal        |
-| **Descripción** | Como arquitecto del sistema, cuando los clientes intenten utilizar los diversos canales de comunicación (teléfono, chatbot, correo), dado que quiero asegurar que todos los canales estén operativos, para ofrecer una experiencia de servicio 24/7. Esto debe suceder implementando monitoreo constante y alertas automáticas para prevenir y corregir caídas en los servicios. |
-| **Autor** | Daniela Báez Rincón             |
-
-### Revisión
-|Criterio|Comentario |Realizado por|
-| --------------- | -------- |-------- |
-|`Completa`| |||
-|`Consistente`||||
-|`Negociable`||||
-|`Valiosa`||||
-|`Estimable`||||
-|`Pequeña`||||
-|`Comprobable`||||
+| **Elemento** | **Análisis** |
+|----------|----------|
+| `Atributo Calidad`  | Facilidad de integración |
+|  `Escenario` | Sincronización con sistema externo |
+|  `Fuente` | Sistema externo |
+|  `Estímulo` | Solicita sincronización de datos entre sistemas |
+|  `Artefacto` | API Gateway y gestorClientes |
+|  `Respuesta` | Los datos se sincronizan sin errores |
+|  `Medida de la Respuesta` | La sincronización debe completarse exitosamente en un 95% de los casos |
+|  `Ambiente` | Integración en tiempo real |
