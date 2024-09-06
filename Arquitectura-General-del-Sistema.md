@@ -84,8 +84,8 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
   * Reducción de costos: Los servicios en la nube permiten pagar por los recursos utilizados, lo que ofrece flexibilidad para adaptarse a las cargas de trabajo sin incurrir en grandes costos fijos.
 
 * Despliegue de los microservicios en contenedores específicos: Cada servicio está desplegado en su propio contenedor, como se ve en la estructura modular del diagrama. Los microservicios dentro de cada contenedor gestionan funcionalidades específicas del negocio, 
-
- * Se justifica su despliegue en contenedores separados para que las colas y el procesamiento de incidentes puedan gestionarse de forma independiente, permitiendo una mayor tolerancia a fallos y un manejo eficiente de la carga asíncrona.
+  
+* Se justifica su despliegue en contenedores separados para que las colas y el procesamiento de incidentes puedan gestionarse de forma independiente, permitiendo una mayor tolerancia a fallos y un manejo eficiente de la carga asíncrona.
 
 * Uso de TCP/IP para la comunicación
   El uso de TCP/IP como protocolo de comunicación entre contenedores garantiza una comunicación eficiente y confiable entre los servicios distribuidos en la nube. 
@@ -99,16 +99,34 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
 
 ### Justificación de decisiones
 
-* El API Gateway actúa como el punto de entrada principal para todas las solicitudes desde la aplicación móvil (appMovil) y el portal web (portalWeb). Esto simplifica la gestión de la comunicación entre los clientes (usuarios finales) y los microservicios internos, garantizando un control centralizado de la autenticación, autorización y enrutamiento de solicitudes.
+* Entidad principal: Contrato, El Contrato es la entidad central del sistema, ya que representa la relación formal entre ABCall y sus clientes. Un contrato contiene información clave como:
 
-* En el contexto del proyecto ABCall, que necesita manejar múltiples canales de comunicación y soportar la interacción con diversos servicios (gestión de usuarios, incidentes, facturación, etc.), el API Gateway facilita una integración uniforme y reduce la complejidad del front-end.
+  * Fechas de inicio y cierre**: Estas permiten controlar la vigencia del servicio prestado al cliente.
+  * Estado del contrato**: Esta propiedad maneja un valor de una enumeración (Estado), que define si el contrato está activo, inactivo o cancelado, lo cual es esencial para el manejo de la lógica de negocio, como la facturación y los servicios asociados.
+  * Relación con ClienteABC**: Cada contrato está asociado a un ClienteABC, que representa la entidad que contrata los servicios. Esta relación es crucial para identificar qué clientes están vinculados a qué servicios y acuerdos.
 
-* El diagrama muestra una clara separación de responsabilidades a través de microservicios especializados (gestorLlamadas, gestorIncidentes, gestorFacturacion, etc.). Cada microservicio maneja una parte específica de la funcionalidad, lo que permite a ABCall escalar, mantener y desplegar cada servicio de manera independiente.
+* Entidad ClienteABC: El ClienteABC representa a los clientes que utilizan los servicios de ABCall. La entidad contiene información personal y de contacto, como correo, teléfono, y contraseña, lo cual es esencial para la autenticación y gestión de las cuentas de clientes. Esta clase es fundamental para modelar el acceso al sistema y personalizar las experiencias de los clientes según sus características.
 
-* Esta descomposición es esencial para cumplir con los requisitos de ABCall de ofrecer servicios personalizados y escalables a sus clientes, como los planes Empresario y Empresario Plus. Por ejemplo, el gestorFacturacion puede gestionar procesos de facturación automática, mientras que gestorIncidentes se encarga de registrar y seguir incidentes en múltiples canales.
+* Plan y Tarifa: La relación entre Contrato y Plan permite definir qué tipo de plan o servicio ha contratado un cliente, así como sus fechas de vigencia y cierre. Esto es importante porque:
 
-* La independencia de los microservicios también permite que ABCall integre nuevas tecnologías y funcionalidades, como el aprendizaje automático y la IA en Empresario Plus, sin afectar a otros servicios.
+  * Planes personalizados: Cada contrato puede tener asociado un plan diferente, con costos y características únicas que se reflejan en los servicios proporcionados.
+  * Tarifas: A través de la relación con Tarifa, se puede definir el valor monetario que representa cada contrato, vinculado al canal utilizado. Esto permite que ABCall calcule los costos asociados según el canal de comunicación preferido (llamadas, correos, etc.), lo cual es esencial para el modelo de negocio basado en facturación variable.
 
-* El motorBusqueda actúa como un servicio centralizado que permite a otros microservicios, como gestorIncidentes, realizar búsquedas rápidas y eficientes. Esto es crucial para ABCall, ya que el sistema necesita manejar consultas complejas, como la búsqueda de incidentes similares en una base de conocimientos, para resolver problemas de manera ágil.
+* Manejo de Incidentes: La entidad Incidente modela la gestión de problemas y solicitudes realizadas por los clientes. Este es un componente clave del sistema, ya que ABCall se enfoca en gestionar incidentes de clientes. Cada incidente tiene:
 
-* La conexión directa entre gestorIncidentes y gestorAnalistas permite un manejo eficiente de la escalación de incidentes, alineándose con la necesidad de ABCall de ofrecer un sistema robusto que soporte la resolución automatizada y manual de incidentes.
+  * Un cliente asociado (clienteId): Define qué cliente reportó el incidente.
+  * Un asesor asociado (asesorId): Un asesor maneja la solución del incidente, lo que permite rastrear quién está a cargo de cada solicitud.
+  * Un estado definido por la enumeración EstadoIncidente**: Este atributo gestiona el ciclo de vida del incidente (Activo, Escalado, Cancelado, etc.), asegurando que se realicen los procedimientos necesarios para la solución.
+  * Historial de incidentes (HistorialIncidente): Esta relación es importante para realizar un seguimiento de los cambios y las acciones tomadas sobre el incidente, lo que es esencial para auditoría y evaluación del desempeño.
+
+* Tipificación de incidentes: TipoIncidente define las categorías en las que se pueden clasificar los incidentes, proporcionando una estructura clara para la resolución y priorización. Además, la relación con el Asesor permite asignar responsabilidades específicas según la tipificación del incidente. La clasificación de incidentes es crucial para la gestión eficiente del flujo de trabajo y la asignación de recursos.
+
+* Oportunidad de negocio: La clase OportunidadNegocio representa posibles oportunidades que ABCall puede identificar en función de la interacción con sus clientes, como la ampliación de contratos o la venta de servicios adicionales. Esta entidad está relacionada con los UsuariosCliente para definir qué usuarios han generado oportunidades de negocio, lo cual es útil para los procesos de ventas y marketing de la empresa.
+
+* UsuarioCliente: UsuarioCliente es una clase que representa a los usuarios finales que interactúan con los servicios de ABCall en nombre del ClienteABC. Esta distinción permite que diferentes usuarios dentro de una organización cliente puedan realizar diferentes solicitudes o gestionar los contratos y servicios de manera independiente.
+
+* Relaciones entre entidades: El modelo está bien organizado en términos de relaciones entre clases:
+
+  * Uno a muchos: Relación entre ClienteABC y Contrato, ya que un cliente puede tener múltiples contratos activos con ABCall.
+  * Uno a muchos: Entre Incidente y HistorialIncidente, lo que permite rastrear los cambios y acciones realizadas sobre un incidente.
+  * Uno a uno: Entre Incidente y Asesor, que asigna la responsabilidad de resolución a un solo asesor por incidente, lo cual es esencial para mantener un flujo de trabajo ordenado.
