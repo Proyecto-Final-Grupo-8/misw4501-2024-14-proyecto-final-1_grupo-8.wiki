@@ -124,9 +124,3 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
 * Oportunidad de negocio: La clase OportunidadNegocio representa posibles oportunidades que ABCall puede identificar en función de la interacción con sus clientes, como la ampliación de contratos o la venta de servicios adicionales. Esta entidad está relacionada con los UsuariosCliente para definir qué usuarios han generado oportunidades de negocio, lo cual es útil para los procesos de ventas y marketing de la empresa.
 
 * UsuarioCliente: UsuarioCliente es una clase que representa a los usuarios finales que interactúan con los servicios de ABCall en nombre del ClienteABC. Esta distinción permite que diferentes usuarios dentro de una organización cliente puedan realizar diferentes solicitudes o gestionar los contratos y servicios de manera independiente.
-
-* Relaciones entre entidades: El modelo está bien organizado en términos de relaciones entre clases:
-
-  * Uno a muchos: Relación entre ClienteABC y Contrato, ya que un cliente puede tener múltiples contratos activos con ABCall.
-  * Uno a muchos: Entre Incidente y HistorialIncidente, lo que permite rastrear los cambios y acciones realizadas sobre un incidente.
-  * Uno a uno: Entre Incidente y Asesor, que asigna la responsabilidad de resolución a un solo asesor por incidente, lo cual es esencial para mantener un flujo de trabajo ordenado.
