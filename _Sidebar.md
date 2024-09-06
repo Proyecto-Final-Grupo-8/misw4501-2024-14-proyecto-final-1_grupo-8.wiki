@@ -26,15 +26,13 @@
   - [Historias de usuario](https://github.com/user-attachments/files/16743163/2.Historias.Usuarios.docx)
   - [Estrategia de pruebas](https://github.com/user-attachments/files/16743166/3.Estrategia.de.pruebas.docx)
   - [Frameworks y ambientes](https://github.com/user-attachments/files/16743186/4.Frameworks.docx)
-  - [Escenarios de Calidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Escenarios-de-Calidad)
-  - [Historias de Usuario Arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Historias-de-Arquitectura)
-
 
 </details>
 
 <details>
   <summary>Semana 4</summary>
 
+  - [Historias de Usuario Arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Historias-de-Arquitectura)
   - [Modelos de Arquitectura, Patrones y Experimentos:](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Arquitectura-General-del-Sistema)
     - [Comunicación Asincrona](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Comunicaci%C3%B3n-As%C3%ADncrona)
     - [Escalabilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Escalabilidad)
