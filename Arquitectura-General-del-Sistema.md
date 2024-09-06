@@ -35,13 +35,47 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 ## Vista Funcional
 ![Diagrama1](https://github.com/user-attachments/assets/79a15ded-bbb4-4d26-bd68-2b259a301b67)
 
-
 ### Justificación de decisiones
-* Uso de Microservicios: ABCall busca ofrecer servicios personalizados a diferentes tipos de clientes (Emprendedor, Empresario, Empresario Plus), cada uno con necesidades específicas. La arquitectura basada en microservicios permite dividir el sistema en componentes autónomos, cada uno responsable de una función particular, como gestión de incidentes, facturación, o telemercadeo. Esto facilita la personalización, escalabilidad y el manejo eficiente de las diferentes cargas de trabajo, como la gestión simultánea de llamadas entrantes, correos, y chatbots.
+* La decisión de dividir las funcionalidades del sistema en microservicios permite escalabilidad, resiliencia y un despliegue independiente de cada componente. ABCall maneja servicios críticos, como la gestión de llamadas, correos y facturación, lo que justifica la necesidad de microservicios independientes, donde cada uno se puede actualizar, mantener y escalar sin afectar al sistema global. Esto es especialmente útil para gestionar la carga de trabajo variable en componentes como "gestorLlamadas" y "gestorCorreos".
 
-* API Gateway: Dado que ABCall necesita integrar múltiples canales de comunicación (teléfono, correo, app móvil, chatbot), un API Gateway centraliza y unifica el acceso a los microservicios, permitiendo una gestión coherente de la autenticación, autorización, y enrutamiento de solicitudes. Esto es crucial para mantener la integridad y consistencia de las interacciones entre los clientes y el sistema, además de facilitar la integración con APIs REST y GraphQL mencionadas en el proyecto.
+* Uso de un API Gateway El API Gateway centraliza todas las comunicaciones entre los artefactos frontales (app móvil y portal web) y los microservicios en el backend. Esta decisión arquitectónica tiene los siguientes beneficios:
 
-* Desacoplamiento de Servicios: Al tener servicios desacoplados, cada microservicio puede escalar de manera independiente según la demanda específica de su funcionalidad. Esto es vital para ABCall, especialmente en situaciones de alta carga, como en la gestión de picos de llamadas o en el procesamiento de datos de incidentes en tiempo real.
+* * Seguridad y control: El API Gateway gestiona la autenticación y autorización, asegurando que solo los usuarios autorizados accedan a los microservicios.
+* * Simplificación del cliente: Los usuarios (app móvil y portal web) interactúan con un único punto de entrada, sin necesidad de conocer la ubicación o estructura de los microservicios, lo que simplifica las llamadas desde las interfaces y optimiza el tráfico.
+
+* * Balanceo de carga y manejo de tráfico: Permite distribuir las solicitudes de manera eficiente entre los diferentes microservicios y puede manejar situaciones de alta concurrencia.
+
+
+3. Desacoplamiento de servicios por dominios de negocio
+Justificación: Los microservicios están diseñados y desacoplados en función de dominios específicos del negocio, lo que sigue el principio de "separación de responsabilidades". Cada microservicio maneja una parte específica del negocio:
+gestorLlamadas y gestorCorreos: Manejan la comunicación entrante de diferentes canales, permitiendo la atención a solicitudes y PQRs de clientes de manera eficiente.
+gestorIncidentes: Centraliza la gestión de incidentes, recibiendo inputs tanto de llamadas como correos y gestionando su ciclo de vida. Esto asegura que las operaciones críticas se mantengan separadas y especializadas.
+gestorMensajes y gestorAnalistas: Los mensajes automatizados y los analistas que gestionan los incidentes cuentan con servicios separados, lo que permite que cada uno opere y se optimice de manera independiente.
+gestorFacturación: Se encarga exclusivamente de la facturación, permitiendo que las transacciones financieras estén claramente separadas de la lógica de negocio relacionada con la gestión de clientes y la resolución de incidentes.
+gestorContrato y gestorClientes: Son responsables de la administración de los contratos y clientes, respectivamente, manteniendo un modelo de datos claramente segmentado.
+El desacoplamiento facilita la flexibilidad y la evolución del sistema, permitiendo a ABCall agregar o modificar servicios sin afectar el sistema completo.
+
+4. Uso de interfaces (colaboradores)
+Justificación: En el diagrama, cada microservicio interactúa a través de interfaces (círculos azules). Esto indica el uso de contratos claros para la comunicación entre servicios. Estas interfaces son cruciales para mantener el desacoplamiento y asegurar que los cambios en la implementación interna de un servicio no afecten a los demás.
+API REST y mensajería asíncrona: Es probable que las interfaces estén implementadas usando estándares como API REST, que permite una comunicación sencilla y eficaz entre microservicios. Además, la mensajería asíncrona podría utilizarse en algunos casos, como en la gestión de incidentes, para evitar bloqueos cuando un incidente está siendo procesado.
+5. Uso de colas (ColaSolicitudes)
+Justificación: El servicio ColaSolicitudes actúa como un buffer o middleware que gestiona las solicitudes entrantes y las distribuye entre los microservicios correspondientes (como gestorIncidentes, gestorAnalistas y gestorFacturación). Las colas proporcionan:
+Tolerancia a fallos y resiliencia: Si un servicio está temporalmente inactivo o saturado, las solicitudes se encolan y se procesan cuando el servicio esté disponible. Esto evita la pérdida de datos o fallos en la experiencia del usuario.
+Procesamiento asíncrono: Algunas operaciones, como la creación de incidentes o la facturación, pueden manejarse de manera asíncrona. Las colas permiten que estas operaciones no bloqueen el flujo del sistema, mejorando el rendimiento.
+Escalabilidad: Las colas permiten que el sistema maneje picos de tráfico, distribuyendo las solicitudes a lo largo del tiempo y evitando la sobrecarga de los microservicios.
+6. Uso de artefactos independientes para app móvil y portal web
+Justificación: El sistema distingue entre las interfaces de usuario, representadas como artefactos separados: appMóvil y portalWeb. Esta separación asegura que:
+Independencia de plataforma: Las interacciones desde la app móvil y el portal web están desacopladas, permitiendo diferentes tecnologías o versiones de cliente sin afectar el backend.
+Experiencia de usuario específica: Cada interfaz está optimizada para el tipo de dispositivo en el que corre, ya sea una aplicación móvil o un sitio web, mejorando la usabilidad y experiencia del cliente.
+7. Gestión de notificaciones y mensajería
+Justificación: El microservicio gestorMensajes probablemente se encarga de manejar todas las notificaciones y comunicaciones hacia los clientes, tanto en forma de mensajes de texto, correos electrónicos o incluso notificaciones push para la app móvil. Tener este servicio dedicado permite:
+Desacoplamiento de la lógica de notificación: La lógica de negocio no está directamente asociada con cómo se notifican los eventos o incidentes, lo que facilita cambiar o ampliar los canales de notificación sin alterar otros componentes.
+Optimización del envío de mensajes: Se puede asegurar que los mensajes lleguen de manera oportuna y eficiente, gestionando la carga de comunicaciones independientemente de la carga de otros servicios.
+8. Gestión y análisis de incidentes (gestorIncidentes y gestorAnalistas)
+Justificación: gestorIncidentes y gestorAnalistas son servicios clave para la operación de ABCall. Se justifica su separación en dos microservicios distintos debido a:
+Especialización: gestorIncidentes se encarga de la gestión y seguimiento de incidentes, mientras que gestorAnalistas se especializa en la investigación y análisis de estos, permitiendo un manejo más eficiente de incidentes complejos o críticos.
+Escalabilidad: Al separar la creación y gestión básica de incidentes (gestorIncidentes) del análisis en profundidad (gestorAnalistas), es más fácil escalar cada servicio según sus necesidades particulares. Por ejemplo, gestorIncidentes podría requerir mayor escalabilidad en horas de alto tráfico, mientras que gestorAnalistas se enfoca más en incidentes específicos que requieren análisis profundo.
+
 
 ## Vista Despliegue
 ![Diagrama2](https://github.com/user-attachments/assets/86430706-0f36-4661-8d3f-2038fd6a2a78)
