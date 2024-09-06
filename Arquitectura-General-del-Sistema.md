@@ -77,7 +77,7 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
 
   * Facilidad de despliegue y actualización: Los contenedores permiten realizar actualizaciones y despliegues más rápidos y eficientes, sin afectar a otros componentes del sistema. Esto es particularmente importante en un entorno en el que las actualizaciones deben ser continuas.
 
-Uso de la nube para los microservicios:  Se sugiere que los servicios se despliegan en la nube, lo cual es ideal para garantizar la disponibilidad y escalabilidad del sistema. Algunos beneficios clave de esta decisión incluyen:
+* Uso de la nube para los microservicios:  Se sugiere que los servicios se despliegan en la nube, lo cual es ideal para garantizar la disponibilidad y escalabilidad del sistema. Algunos beneficios clave de esta decisión incluyen:
 
   * Elasticidad: La infraestructura en la nube permite que los recursos se ajusten dinámicamente a las necesidades del sistema.
   * Disponibilidad global: Al estar en la nube, los servicios pueden desplegarse en múltiples regiones geográficas, mejorando la latencia y proporcionando alta disponibilidad para los clientes de diferentes zonas.
