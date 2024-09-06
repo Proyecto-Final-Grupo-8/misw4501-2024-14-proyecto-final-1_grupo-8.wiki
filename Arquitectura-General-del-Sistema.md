@@ -33,7 +33,8 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 
 
 ## Vista Funcional
-![Untitled (11)](https://github.com/user-attachments/assets/b3ae52b4-2897-4942-b3ab-06bf0e764010)
+![Diagrama1](https://github.com/user-attachments/assets/79a15ded-bbb4-4d26-bd68-2b259a301b67)
+
 
 ### Justificación de decisiones
 * Uso de Microservicios: ABCall busca ofrecer servicios personalizados a diferentes tipos de clientes (Emprendedor, Empresario, Empresario Plus), cada uno con necesidades específicas. La arquitectura basada en microservicios permite dividir el sistema en componentes autónomos, cada uno responsable de una función particular, como gestión de incidentes, facturación, o telemercadeo. Esto facilita la personalización, escalabilidad y el manejo eficiente de las diferentes cargas de trabajo, como la gestión simultánea de llamadas entrantes, correos, y chatbots.
@@ -43,7 +44,8 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 * Desacoplamiento de Servicios: Al tener servicios desacoplados, cada microservicio puede escalar de manera independiente según la demanda específica de su funcionalidad. Esto es vital para ABCall, especialmente en situaciones de alta carga, como en la gestión de picos de llamadas o en el procesamiento de datos de incidentes en tiempo real.
 
 ## Vista Despliegue
-![Untitled (12)](https://github.com/user-attachments/assets/779c23da-69b2-4b30-9842-c7361f36c705)
+![Diagrama2](https://github.com/user-attachments/assets/86430706-0f36-4661-8d3f-2038fd6a2a78)
+
 ### Justificación de decisiones
 * Uso de Contenedores: ABCall requiere una infraestructura que soporte la escalabilidad y alta disponibilidad, dado que el sistema debe estar disponible 24/7 y manejar grandes volúmenes de datos, incluidas grabaciones de llamadas almacenadas por 10 años. Desplegar los microservicios en contenedores facilita el escalado horizontal, la portabilidad entre entornos (desarrollo, prueba, producción) y asegura que cada microservicio se ejecute en un entorno aislado, minimizando las dependencias y conflictos.
 
@@ -53,7 +55,7 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
 
 
 ## Vista de Información
-![Untitled (12)](https://github.com/user-attachments/assets/7608ca4e-086c-4207-b08c-0b3b88e3400b)
+![Diagrama3](https://github.com/user-attachments/assets/76c70e86-e2d8-4059-92b6-f6af6c4e1bd5)
 
 ### Justificación de decisiones
 
