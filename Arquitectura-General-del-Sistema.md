@@ -69,12 +69,30 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
 ![Diagrama2](https://github.com/user-attachments/assets/86430706-0f36-4661-8d3f-2038fd6a2a78)
 
 ### Justificación de decisiones
-* Uso de Contenedores: ABCall requiere una infraestructura que soporte la escalabilidad y alta disponibilidad, dado que el sistema debe estar disponible 24/7 y manejar grandes volúmenes de datos, incluidas grabaciones de llamadas almacenadas por 10 años. Desplegar los microservicios en contenedores facilita el escalado horizontal, la portabilidad entre entornos (desarrollo, prueba, producción) y asegura que cada microservicio se ejecute en un entorno aislado, minimizando las dependencias y conflictos.
+* Microservicios distribuidos en contenedores: El uso de microservicios y su despliegue en contenedores proporciona una infraestructura flexible, escalable y fácil de gestionar. Cada contenedor encapsula un servicio independiente, lo que permite:
 
-* Despliegue en la Nube: La nube ofrece a ABCall la elasticidad necesaria para manejar fluctuaciones en la carga de trabajo, lo que es esencial dado que la empresa espera crecer un 15% anual en los próximos cinco años, especialmente en el segmento Empresario Plus. La nube también proporciona mecanismos para la alta disponibilidad y recuperación ante desastres, lo cual es crítico para mantener el servicio sin interrupciones.
+  * Escalabilidad: Cada servicio puede escalarse de manera independiente según las demandas del sistema. Por ejemplo, servicios como "gestorLlamadas" o "gestorCorreos" pueden tener más réplicas si la carga de trabajo lo requiere, mientras que otros servicios pueden permanecer en menor escala.
 
-* Comunicación TCP/IP entre Contenedores: Utilizar TCP/IP para la comunicación entre contenedores asegura una interoperabilidad estándar entre servicios, lo que facilita la integración de nuevos servicios y la comunicación eficiente entre los componentes distribuidos del sistema. Esto es clave para soportar la variedad de servicios ofrecidos, desde el manejo de PQRs hasta la implementación de IA y aprendizaje automático.
+  * Aislamiento: Los contenedores proporcionan un entorno aislado para cada servicio, lo que minimiza el impacto de errores o fallos en un servicio sobre el resto del sistema.
 
+  * Facilidad de despliegue y actualización: Los contenedores permiten realizar actualizaciones y despliegues más rápidos y eficientes, sin afectar a otros componentes del sistema. Esto es particularmente importante en un entorno en el que las actualizaciones deben ser continuas.
+
+Uso de la nube para los microservicios:  Se sugiere que los servicios se despliegan en la nube, lo cual es ideal para garantizar la disponibilidad y escalabilidad del sistema. Algunos beneficios clave de esta decisión incluyen:
+
+  * Elasticidad: La infraestructura en la nube permite que los recursos se ajusten dinámicamente a las necesidades del sistema.
+  * Disponibilidad global: Al estar en la nube, los servicios pueden desplegarse en múltiples regiones geográficas, mejorando la latencia y proporcionando alta disponibilidad para los clientes de diferentes zonas.
+  * Reducción de costos: Los servicios en la nube permiten pagar por los recursos utilizados, lo que ofrece flexibilidad para adaptarse a las cargas de trabajo sin incurrir en grandes costos fijos.
+
+* mDespliegue de los microservicios en contenedores específicos: Cada servicio está desplegado en su propio contenedor, como se ve en la estructura modular del diagrama. Los microservicios dentro de cada contenedor gestionan funcionalidades específicas del negocio, 
+
+Se justifica su despliegue en contenedores separados para que las colas y el procesamiento de incidentes puedan gestionarse de forma independiente, permitiendo una mayor tolerancia a fallos y un manejo eficiente de la carga asíncrona.
+
+* Uso de TCP/IP para la comunicación
+  El uso de TCP/IP como protocolo de comunicación entre contenedores garantiza una comunicación eficiente y confiable entre los servicios distribuidos en la nube. 
+
+  TCP/IP es adecuado para garantizar que los datos se transmiten de manera confiable entre los servicios, asegurando que las transacciones críticas (como las relacionadas con facturación o incidentes) se completen con éxito.
+
+  TCP/IP es un estándar ampliamente soportado, lo que facilita la integración de los servicios tanto dentro del entorno de ABCall como con sistemas externos.
 
 ## Vista de Información
 ![Diagrama3](https://github.com/user-attachments/assets/76c70e86-e2d8-4059-92b6-f6af6c4e1bd5)
