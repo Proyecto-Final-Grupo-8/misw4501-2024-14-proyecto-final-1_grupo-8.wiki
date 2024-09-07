@@ -52,34 +52,34 @@ El servicio AWS está integrado para proporcionar almacenamiento y procesamiento
 
 |Item|Descripción|
 |---------|-----------|
-|Titulo del Experimento||
-|Resultados Esperados||
-|Recursos Requeridos||
-|Elementos de Arquitectura Involucrados||
-|Esfuerzo Estimado||
+|Titulo del Experimento|Validación de la Disponibilidad 24x7 en el Sistema ABCall utilizando Monitor de Detección de Fallas y Escalabilidad Automática|
+|Resultados Esperados|Se espera que el sistema mantenga una disponibilidad del 99.99% durante el año, con detección automática de fallos y recuperación rápida sin intervención manual.|
+|Recursos Requeridos|AWS para infraestructura en la nube, Monitor para detección de fallos, herramientas de simulación de carga, personal técnico para pruebas.|
+|Elementos de Arquitectura Involucrados|Monitor, API Gateway, GestorIncidentes, AWS (servicios de almacenamiento y backups), GestorFacturación, otros microservicios críticos (GestorLlamadas).|
+|Esfuerzo Estimado|Aproximadamente 2 semanas|
 
 |Item|Descripción|
 |-----|-----|
-|Punto de sensibilidad||
-|Historia de arquitectura||
-|Nivel de incertidumbre||
+|Punto de sensibilidad|La capacidad del Monitor para detectar fallas en tiempo real y activar mecanismos de recuperación automática en menos de 5 minutos.|
+|Historia de arquitectura|Como Arquitecto del servicio API Gateway, cuando el API no registra la confirmación del Gestor de Incidentes, dado que ocurre un fallo en el microservicio, quiero que el sistema redirija automáticamente las solicitudes a otra instancia para mantener la disponibilidad del servicio. Esto debe suceder con un tiempo de recuperación menor o igual a 1 minuto.|
+|Nivel de incertidumbre|Bajo a Medio: Dependencia en la correcta configuración del Monitor y los mecanismos de failover. Confianza en los servicios de AWS para la recuperación de datos.|
 
 
 |Patrones de Arquitectura Asociados al Experimento|Descripción|
 |-----|-----|
-|Detección de Fallas Monitor||
+|Detección de Fallas Monitor|Patrón de arquitectura que permite detectar fallas en tiempo real y activar la recuperación sin intervención manual.|
 
 
 
 |Tácticas de Arquitectura asociadas al experimento|Descripción|
 |-----|-----|
-|Redundancia||
-|Automático||
+|Redundancia|Réplicas de microservicios críticos como GestorIncidentes y backups automáticos.|
+|Automático|Recuperación automática activada por el Monitor sin intervención humana.|
 
 ### Listado de compones (Microservicios) Involucrados en el experimento
 |Microservicio| Propósito y comportamiento esperado|Tecnología Asociada|
 |----|----|----|
-|GestorIncidentes|||
-|Monitor|||
-|Backup & Replicas|||
+|GestorIncidentes|Gestionar la creación, seguimiento y resolución de incidentes reportados por los usuarios. Debe estar disponible 24x7 y responder en menos de 5 minutos en caso de fallo.|AWS|
+|Monitor|Supervisar los microservicios críticos, realizar chequeos de salud y activar mecanismos de recuperación automática.|AWS|
+|Backup & Replicas|Asegurar la redundancia de datos y la capacidad de restaurar el sistema en caso de fallo utilizando copias de seguridad y réplicas.|AWS|
 
