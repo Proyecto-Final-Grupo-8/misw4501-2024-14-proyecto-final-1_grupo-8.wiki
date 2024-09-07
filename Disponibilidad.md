@@ -93,9 +93,7 @@ Estos servicios garantizan que los incidentes puedan ser registrados a través d
 
 | Patrones de Arquitectura Asociados al Experimento | Descripción |
 |-----|-----|
-| **Cola de Mensajes (Message Queue)** | |
-| **Circuit Breaker** ||
-| **Escalado Horizontal (Horizontal Scaling)** ||
+|||
 
 ---
 
