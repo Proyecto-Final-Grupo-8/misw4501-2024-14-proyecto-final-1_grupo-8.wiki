@@ -36,7 +36,7 @@
   - [Modelos de Arquitectura, Patrones y Experimentos:](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Arquitectura-General-del-Sistema)
     - [Comunicación Asincrona](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Comunicaci%C3%B3n-As%C3%ADncrona)
     - [Escalabilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Escalabilidad)
-    - [Recuperación Ante Fallos](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Recuperaci%C3%B3n-Ante-Fallos)
+    - [Disponibilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Recuperaci%C3%B3n-Ante-Fallos)
     - [Seguridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Seguridad)
   - [Refinamiento Estrategia de pruebas](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Estrategia-de-Pruebas)
   
