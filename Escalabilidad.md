@@ -28,18 +28,18 @@ Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de a
 
 | **Item**                            | **Descripción**                                                                                                                                                    |
 |-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Título del Experimento**          | Prueba de Escalabilidad del API Gateway                                                                                                                             |
-| **Propósito del Experimento**       | Validar que el API Gateway pueda manejar 5000 consultas por minuto durante eventos de alta demanda sin comprometer el tiempo de respuesta.                           |
+| **Título del Experimento**          | Prueba de Escalabilidad del servicio de llamadas                                                                                                                             |
+| **Propósito del Experimento**       | Validar que el servicio de llamadas pueda manejar 5000 consultas por minuto durante eventos de alta demanda sin comprometer el tiempo de respuesta.                           |
 | **Resultados Esperados**            | El sistema debe mantener un tiempo de respuesta inferior a 3 segundos bajo una carga de hasta 5000 consultas por minuto, con escalabilidad automática según la demanda. |
 | **Recursos Requeridos**             | - Entorno de pruebas en la nube<br>- Herramientas de monitoreo<br>- Simuladores de carga (JMeter)<br>- Personal técnico para configuración y ejecución de pruebas |
-| **Elementos de Arquitectura Involucrados** | - API Gateway<br>- Load Balancer<br>- Clúster de Microservicios<br>- Auto Scaling Group<br>- Servicios de Monitoreo (Prometheus, Grafana)                            |
-| **Esfuerzo Estimado**               | Aproximadamente 3 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, análisis de resultados y ajustes necesarios en la infraestructura. |
+| **Elementos de Arquitectura Involucrados** |- Load Balancer<br>- Microservicio de Llamadas<br>- Auto Scaling Group<br>- Servicios de Monitoreo (Prometheus, Grafana)                            |
+| **Esfuerzo Estimado**               | Aproximadamente 2 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, análisis de resultados y ajustes necesarios en la infraestructura. |
 
 ---
 
 | **Item**                        | **Descripción**                                                                                                                                                      |
 |----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Punto de sensibilidad**        | Capacidad del API Gateway de manejar grandes volúmenes de tráfico sin degradar el rendimiento ni aumentar la latencia.                                               |
+| **Punto de sensibilidad**        | Capacidad del servicio de llamadas de manejar grandes volúmenes de tráfico sin degradar el rendimiento ni aumentar la latencia.                                               |
 | **Historia de arquitectura**     | El sistema debe soportar picos de hasta 5000 consultas por minuto, manteniendo un tiempo de respuesta inferior a 3 segundos.                                        |
 | **Nivel de incertidumbre**       | - Comportamiento del API Gateway bajo picos extremos<br>- Impacto en la latencia y uso de recursos<br>- Capacidad del balanceador de carga en la distribución dinámica |
 
@@ -47,8 +47,8 @@ Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de a
 
 | **Patrones de Arquitectura Asociados al Experimento** | **Descripción**                                                                                                                                                |
 |------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Microservicios**                                   | Permiten escalar individualmente cada servicio según la demanda, manteniendo el API Gateway como un punto central de entrada para la distribución de tráfico.    |
-| **Balanceo de Carga**                                | Distribuye la carga entre los microservicios disponibles para evitar cuellos de botella en el API Gateway.                                                      |
+| **Microservicios**                                   | Permiten escalar individualmente el servicio de llamadas según la demanda.    |
+| **Balanceo de Carga**                                | Distribuye la carga entre el servicio de llamadas para evitar cuellos de botella en el API Gateway.                                                      |
 | **Autoescalado**                                     | Ajusta automáticamente la cantidad de recursos en función de la carga, asegurando que el sistema mantenga la estabilidad.                                       |
 
 ---
