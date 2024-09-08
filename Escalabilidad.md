@@ -1,5 +1,3 @@
-El objetivo principal es diseñar una infraestructura robusta que pueda manejar hasta 500 llamadas por minuto sin degradar el servicio, mediante la implementación de autoescalado y pruebas de carga exhaustivas. A continuación, se presentan los diferentes diagramas que describen la arquitectura desde varias perspectivas, junto con la planificación de las pruebas de arquitectura necesarias para validar la solución.
-
 ## Vista Funcional
 ![image](https://github.com/user-attachments/assets/a00dc008-8b0e-4ffe-b3f0-71f3d75fcbb7)
 
