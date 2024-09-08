@@ -105,3 +105,40 @@ Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosa
 | **gestorFacturacion1, gestorFacturacion2, gestorFacturacion3** | Procesan las solicitudes de facturación de manera simultánea, devolviendo resultados que son validados por el componente de Voting. Las instancias defectuosas se suspenden automáticamente. | Flask, Docker, PostgreSQL |
 | **gestorClientes** | Proporciona los datos del cliente requeridos para el proceso de facturación, asegurando que las solicitudes se completen sin problemas. | Flask, PostgreSQL |
 
+### Listado de Contenedores
+
+| Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
+|----------|-----------------------------------------|---------------------|
+| **API Gateway** | Centraliza las solicitudes entrantes, enrutándolas a los microservicios apropiados y manejando el encolamiento cuando sea necesario | Nginx, Flask, AWS |
+| **Cola de Solicitudes** | Almacena solicitudes de manera asíncrona, asegurando que se procesen en orden y sin sobrecarga para los microservicios | RabbitMQ, Kafka |
+| **Receptor** | Distribuye las solicitudes de facturación entre las tres instancias y coordina el proceso de votación para garantizar la consistencia de los resultados | Flask, Docker |
+| **gestorFacturación 1, 2, 3** | Procesan las solicitudes de facturación simultáneamente, devolviendo resultados que son comparados para asegurar la integridad | Flask, Docker |
+| **gestorClientes, gestorContrato, gestorUsuarios, gestorComercial** | Microservicios que gestionan datos relacionados con clientes, contratos y operaciones comerciales, proporcionando información requerida para el proceso de facturación | Flask, PostgreSQL, Docker |
+
+---
+
+### Ficha Resumen de Tecnología
+
+| Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento) | Justificación |
+|----------------------------------------------------------|------------------------------------------------------|
+| **Lenguajes de programación** | Python (Flask) | Se utiliza Python con Flask para el desarrollo de microservicios debido a su simplicidad y extensibilidad. |
+| **Plataforma de despliegue** | Docker, Kubernetes, AWS | Permite la escalabilidad y la gestión eficiente de contenedores, lo que es crucial para probar la resiliencia y escalabilidad del sistema bajo carga. |
+| **Bases de datos** | PostgreSQL | Base de datos relacional robusta y ampliamente usada para manejar datos estructurados de clientes, contratos y operaciones financieras. |
+| **Herramientas de análisis** | AWS Console | Se usan para monitorear el rendimiento del sistema, como los tiempos de respuesta, el uso de recursos y la salud de los microservicios bajo carga. |
+| **Librerías** | Celery, SQLAlchemy | Celery para gestionar las tareas asíncronas y SQLAlchemy para la interacción con las bases de datos. |
+| **Frameworks de desarrollo** | Flask | Flask es el principal framework ligero para el desarrollo de los microservicios debido a su flexibilidad y compatibilidad con otros componentes del sistema. |
+
+---
+
+### Distribución de Actividades
+
+| Integrante | Tareas a realizar | Esfuerzo Estimado (Horas) |
+|--------|-------------------|----------------------------|
+| David Salamanca | Configuración de entornos y contenedores Docker para despliegue de los microservicios | 6 |
+| Julio Cardenas  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
+| Julio Cardenas  | Configuración del sistema de monitoreo con AWS| 4 |
+| Diego Correa | Implementación del componente Voting en el servicio Receptor para validar la consistencia | 8 |
+| David Salamanca | Pruebas de recuperación automática de instancias defectuosas y failover | 5 |
+| Daniela Baez | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | 5 |
+| Daniela Baez | Documentación del experimento y conclusiones | 4 |
+
