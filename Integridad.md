@@ -8,7 +8,7 @@ El estilo de arquitectura adoptado es Microservicios desplegados en contenedores
 ![Proyecto Final-Page-1](https://github.com/user-attachments/assets/107e698d-4faf-4de7-b8d8-219292217152)
 
 ### Justificación:
-* Enfoque de Consenso con el Componente Voting: El componente Voting revisa las respuestas de las tres instancias del servicio de facturación. Este es un claro enfoque de consenso (similar a técnicas utilizadas en sistemas distribuidos como el algoritmo Paxos o Raft) para asegurar que la decisión final sobre una solicitud sea correcta y consistente en todas las instancias.
+* Enfoque de Consenso con el Componente Voting: El componente Voting revisa las respuestas de las tres instancias del servicio de facturación. Este es un claro enfoque de consenso para asegurar que la decisión final sobre una solicitud sea correcta y consistente en todas las instancias.
 
 * Garantía de consistencia fuerte: Al asegurar que las tres instancias procesan la misma solicitud y luego compararlas, el sistema garantiza que cualquier error en una instancia sea detectado rápidamente. Si las respuestas son idénticas, se confirma la corrección de los datos, pero si una instancia responde de manera diferente, se detecta inmediatamente la discrepancia.
 
