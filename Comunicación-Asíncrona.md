@@ -23,7 +23,7 @@ Este enfoque asegura que ABCall puede manejar picos de carga, realizar operacion
 
 * Fiabilidad total: Este enfoque asegura que el sistema detecte cualquier error en tiempo real, lo cual es particularmente útil en sistemas que no pueden tolerar la inconsistencia o la corrupción de datos, como en el caso de la facturación.
 
-Detección de errores en paralelo: Todas las instancias están siempre activas, lo que permite una rápida detección de problemas y asegura que el sistema funcione correctamente incluso si hay fallos en una instancia.
+* Detección de errores en paralelo: Todas las instancias están siempre activas, lo que permite una rápida detección de problemas y asegura que el sistema funcione correctamente incluso si hay fallos en una instancia.
 
 * Resiliencia frente a fallos: Dado que las tres instancias están activas y procesan cada solicitud, el sistema es extremadamente resiliente frente a fallos. Si una instancia falla, las otras dos aún pueden confirmar la consistencia.
 Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosas, el sistema permite a los equipos de soporte intervenir antes de que un error afecte gravemente a las operaciones.
