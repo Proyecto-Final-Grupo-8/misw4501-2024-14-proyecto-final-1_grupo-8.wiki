@@ -56,24 +56,3 @@ Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de a
 | **Escalabilidad Horizontal**                         | Incrementar el número de instancias de microservicios para manejar mayores volúmenes de tráfico sin afectar el rendimiento del sistema.                           |
 | **Monitoreo y Observabilidad**                       | Implementación de herramientas de monitoreo que rastrean el rendimiento del sistema en tiempo real, identificando cuellos de botella y activando el autoescalado.  |
 | **Autoescalado**                                     | Configuración de contenedores para escalar automáticamente el número de contenedores del API Gateway y los microservicios según la carga de trabajo actual.         |
-
----
-
-### **Prueba de Arquitectura 2: Rendimiento y Latencia en el Autoescalado**
-
-| **Item**                            | **Descripción**                                                                                                                                                    |
-|-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Título del Experimento**          | Prueba de Rendimiento y Latencia bajo Autoescalado                                                                                                                  |
-| **Propósito del Experimento**       | Validar que el sistema mantenga un tiempo de respuesta inferior a 3 segundos durante el autoescalado, bajo un tráfico de hasta 5000 consultas por minuto.           |
-| **Resultados Esperados**            | El sistema debe escalar automáticamente y mantener un tiempo de respuesta inferior a 3 segundos, sin interrupción del servicio ni degradación de la experiencia del usuario. |
-| **Recursos Requeridos**             | - Herramientas de monitoreo (Prometheus, Grafana)<br>- Simuladores de carga (JMeter, Locust)<br>- Entorno de pruebas en Kubernetes<br>- Personal técnico para configuración |
-| **Elementos de Arquitectura Involucrados** | - API Gateway<br>- Load Balancer<br>- Clúster de Microservicios<br>- Auto Scaling Group<br>- Servicios de Monitoreo (Prometheus, Grafana)                            |
-| **Esfuerzo Estimado**               | Aproximadamente 2 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, y análisis de resultados.                                         |
-
----
-
-| **Item**                        | **Descripción**                                                                                                                                                      |
-|----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Punto de sensibilidad**        | Impacto del autoescalado en la latencia del sistema cuando el tráfico aumenta rápidamente.                                                                           |
-| **Historia de arquitectura**     | El sistema debe mantener un tiempo de respuesta inferior a 3 segundos, incluso cuando la infraestructura se escale automáticamente para manejar el tráfico creciente. |
-| **Nivel de incertidumbre**       | - Comportamiento del sistema bajo tráfico masivo<br>- Efecto del escalado en la latencia durante el ajuste de recursos<br>- Capacidad del monitoreo en la activación del autoescalado |
