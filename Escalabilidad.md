@@ -6,7 +6,7 @@
 - Este diseño permite que el servicio de llamadas se escale hasta N veces, garantizando que se puedan manejar picos de tráfico sin afectar el rendimiento.
 
 ## Vista de Despliegue
-![image](https://github.com/user-attachments/assets/36c56cfa-88b0-4f33-b259-d28433d67d91)
+![image](https://github.com/user-attachments/assets/df8f4c4f-118b-4849-a59d-ced3d63952f8)
 
 ### Justificación
 - **El balanceador de carga** se despliega en un nodo separado para recoger todas las solicitudes, garantizando que pueda funcionar independientemente y manejar grandes volúmenes de tráfico.
