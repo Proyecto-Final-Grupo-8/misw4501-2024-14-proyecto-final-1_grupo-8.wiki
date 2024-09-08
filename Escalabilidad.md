@@ -13,10 +13,12 @@
 - **El servicio de llamada**s también se despliega en un nodo independiente, lo que permite que este servicio se auto escale sin depender de otros componentes o sobrecargar el nodo del balanceador. 
 
 ## Vista de Información
-![image](https://github.com/user-attachments/assets/aa41ed9b-a413-4603-b782-06eea8a545ab)
+![image](https://github.com/user-attachments/assets/b268e4ec-b9f3-41e9-800b-7543135727f2)
 
 ### Justificación
-- El **API Gateway** actúa como un intermediario central, recibiendo las solicitudes tanto de dispositivos móviles como del portal web, y gestionando la comunicación con los microservicios a través del **balanceador de carga**. El balanceador distribuye las solicitudes entre los microservicios, como el gestor de llamadas, incidentes, correos y facturación. Además, un componente de **monitorización** está encargado de verificar continuamente el rendimiento del sistema, permitiendo ajustes automáticos y escalabilidad en caso de aumentos en la demanda. Esto asegura que el sistema maneje eficientemente las solicitudes, manteniendo el rendimiento y la disponibilidad.
+- El diagrama se enfoca en cómo el sistema ABCall maneja la escalabilidad automática. El balanceador de carga distribuye las solicitudes entre las instancias del gestor de llamadas, mientras que el monitor detecta picos de tráfico y activa el autoescalado, creando nuevas instancias según sea necesario.
+
+- Este mecanismo de autoescalado garantiza que el sistema pueda crecer de forma horizontal, adaptándose a aumentos en la demanda y asegurando que el rendimiento no se degrade, manteniendo tiempos de respuesta óptimos.
 
 ## Pruebas de Arquitectura
 
