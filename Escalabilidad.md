@@ -1,22 +1,22 @@
 El objetivo principal es diseñar una infraestructura robusta que pueda manejar hasta 500 llamadas por minuto sin degradar el servicio, mediante la implementación de autoescalado y pruebas de carga exhaustivas. A continuación, se presentan los diferentes diagramas que describen la arquitectura desde varias perspectivas, junto con la planificación de las pruebas de arquitectura necesarias para validar la solución.
 
 ## Vista Funcional
-![image](https://github.com/user-attachments/assets/51ce519c-8181-45b6-8fae-f7323738630e)
+![image](https://github.com/user-attachments/assets/a00dc008-8b0e-4ffe-b3f0-71f3d75fcbb7)
 
 ### Justificación
-- El balanceador de carga es un componente clave que permite manejar un gran volumen de llamadas al sistema. Estas llamadas son gestionadas por el microservicio de gestión de llamadas, que está continuamente monitoreado y se autoescalará automáticamente según sea necesario para asegurar un rendimiento óptimo y una alta disponibilidad del servicio.
+- El **API Gateway** centraliza las solicitudes que son distribuidas por el **balanceador de carga** entre los microservicios. Estos microservicios, monitoreados constantemente, se **autoescalan** según la demanda para garantizar un **rendimiento óptimo** y la **disponibilidad** del servicio en todo momento.
 
 ## Vista de Despliegue
 ![image](https://github.com/user-attachments/assets/af8ee21c-4a3a-471d-bbb4-56692dba6b40)
 
 ### Justificación
-- El diagrama de despliegue muestra que el servicio "gestorLlamadas" está desplegado en contenedores separados dentro de la nube. Esta arquitectura es ideal para asegurar que el servicio pueda escalar de manera independiente, manejando un gran volumen de solicitudes sin afectar negativamente a los demás servicios del sistema.
+- El **balanceador de carga** distribuye las solicitudes entre los microservicios desplegados en contenedores. Cada microservicio está alojado en su propio contenedor para garantizar **aislamiento** y **escalabilidad**. El **API Gateway** actúa como el punto de entrada para las solicitudes desde dispositivos móviles y web, mientras que el componente de **monitorización** asegura el **autoescalado** automático para mantener un rendimiento óptimo del sistema bajo alta demanda.
 
 ## Vista de Información
-![image](https://github.com/user-attachments/assets/30d22069-39b0-455b-8241-ba24374274d7)
+![image](https://github.com/user-attachments/assets/aa41ed9b-a413-4603-b782-06eea8a545ab)
 
 ### Justificación
-- El diagrama de información muestra cómo los diferentes componentes del sistema "ABCall" interactúan para gestionar las llamadas. En este flujo, el servicio "API Gateway" recibe las solicitudes provenientes del artefacto "Móvil" y las direcciona al "Balanceador de Carga". Este balanceador, a su vez, distribuye las solicitudes entre los servicios "gestorLlamadas", asegurando que cada uno maneje una parte del tráfico de manera equilibrada y eficiente. Esta estructura permite una gestión eficiente de la información y asegura que el sistema pueda escalar según la demanda, manteniendo un rendimiento óptimo.
+- El **API Gateway** actúa como un intermediario central, recibiendo las solicitudes tanto de dispositivos móviles como del portal web, y gestionando la comunicación con los microservicios a través del **balanceador de carga**. El balanceador distribuye las solicitudes entre los microservicios, como el gestor de llamadas, incidentes, correos y facturación. Además, un componente de **monitorización** está encargado de verificar continuamente el rendimiento del sistema, permitiendo ajustes automáticos y escalabilidad en caso de aumentos en la demanda. Esto asegura que el sistema maneje eficientemente las solicitudes, manteniendo el rendimiento y la disponibilidad.
 
 ## Pruebas de Arquitectura
 
