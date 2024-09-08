@@ -34,7 +34,7 @@
 
   - [Historias de Usuario Arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Historias-de-Arquitectura)
   - [Modelos de Arquitectura, Patrones y Experimentos:](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Arquitectura-General-del-Sistema)
-    - [Comunicación Asincrona](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Comunicaci%C3%B3n-As%C3%ADncrona)
+    - [Integridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Integridad)
     - [Escalabilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Escalabilidad)
     - [Disponibilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Recuperaci%C3%B3n-Ante-Fallos)
     - [Seguridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Seguridad)
