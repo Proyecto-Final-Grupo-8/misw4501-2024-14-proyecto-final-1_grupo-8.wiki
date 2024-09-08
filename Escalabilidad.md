@@ -1,14 +1,16 @@
 ## Vista Funcional
-![image](https://github.com/user-attachments/assets/a00dc008-8b0e-4ffe-b3f0-71f3d75fcbb7)
+![image](https://github.com/user-attachments/assets/925dfc43-fa98-4666-9f8a-564c6b140a23)
 
 ### Justificación
-- El **API Gateway** centraliza las solicitudes que son distribuidas por el **balanceador de carga** entre los microservicios. Estos microservicios, monitoreados constantemente, se **autoescalan** según la demanda para garantizar un **rendimiento óptimo** y la **disponibilidad** del servicio en todo momento.
+- El **balanceador de carga** distribuye las solicitudes entrantes entre las instancias del **servicio de llamadas** y asegura que ninguna instancia sea sobrecargada.
+Este diseño permite que el servicio de llamadas se escale hasta N veces, garantizando que se puedan manejar picos de tráfico sin afectar el rendimiento.
 
 ## Vista de Despliegue
-![image](https://github.com/user-attachments/assets/af8ee21c-4a3a-471d-bbb4-56692dba6b40)
+![image](https://github.com/user-attachments/assets/36c56cfa-88b0-4f33-b259-d28433d67d91)
 
 ### Justificación
-- El **balanceador de carga** distribuye las solicitudes entre los microservicios desplegados en contenedores. Cada microservicio está alojado en su propio contenedor para garantizar **aislamiento** y **escalabilidad**. El **API Gateway** actúa como el punto de entrada para las solicitudes desde dispositivos móviles y web, mientras que el componente de **monitorización** asegura el **autoescalado** automático para mantener un rendimiento óptimo del sistema bajo alta demanda.
+- **El balanceador de carga** se despliega en un nodo separado para recoger todas las solicitudes, garantizando que pueda funcionar independientemente y manejar grandes volúmenes de tráfico.
+- **El servicio de llamada**s también se despliega en un nodo independiente, lo que permite que este servicio se auto escale sin depender de otros componentes o sobrecargar el nodo del balanceador. 
 
 ## Vista de Información
 ![image](https://github.com/user-attachments/assets/aa41ed9b-a413-4603-b782-06eea8a545ab)
