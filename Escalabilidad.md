@@ -3,7 +3,7 @@
 
 ### Justificación
 - El **balanceador de carga** distribuye las solicitudes entrantes entre las instancias del **servicio de llamadas** y asegura que ninguna instancia sea sobrecargada.
-Este diseño permite que el servicio de llamadas se escale hasta N veces, garantizando que se puedan manejar picos de tráfico sin afectar el rendimiento.
+- Este diseño permite que el servicio de llamadas se escale hasta N veces, garantizando que se puedan manejar picos de tráfico sin afectar el rendimiento.
 
 ## Vista de Despliegue
 ![image](https://github.com/user-attachments/assets/36c56cfa-88b0-4f33-b259-d28433d67d91)
