@@ -26,7 +26,9 @@ Ambiente:  El sistema está en operación en un entorno de producción.
 Para garantizar la seguridad de los usuarios se deseo implemntar el patron Autenticación y Autorización con el objetivo de diferenciar cuales son los usuarios que estan permitidos. Este patrón garantiza que solo los usuarios autenticados puedan acceder al sistema. La autenticación confirma la identidad del usuario, lo cual es crucial para evitar accesos no autorizados. Sin una autenticación adecuada, cualquier usuario podría potencialmente acceder a recursos confidenciales.
 
 ## Vista Funcional
-![Entrega Semana 4 1](https://github.com/user-attachments/assets/c4f1a756-6ae7-4430-9f95-c1caa88eaede)
+
+![Diagramas Arquitectura Proyecto Final (1)](https://github.com/user-attachments/assets/2c499fa5-6265-476e-95ae-3cade27312c8)
+
 
 ### Justificación:
 * Validación de Entrada: Al tener un servicio que es el encargado de la autentica de los usuarios garantizamos que la táctica de microservicios sea diferenciada al.
@@ -35,12 +37,16 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 * Este patrón es especialmente útil en situaciones de alta demanda o cuando los microservicios tienen que procesar operaciones intensivas que no pueden ser resueltas inmediatamente. Para ABCall, esto asegura que las solicitudes de los usuarios, como la creación de incidentes o la verificación de facturación, sean manejadas de manera eficiente y sin sobrecargar el sistema.
 
 ## Vista Despliegue
-![Entrega Semana 42](https://github.com/user-attachments/assets/f1dce879-b08b-4fce-842a-a3adeda747da)
+![Diagramas Arquitectura Proyecto Final (2)](https://github.com/user-attachments/assets/f0205d5c-197d-47bb-a563-cba416c11248)
+
+
 
 - El diagrama de despliegue muestra que el componente de validación está desplegada en la nube. Con esto se puede ver que el Gateway se comunica directamente con el componente de validación haciendo que no tenga comunicación directa con los demás componentes si estos no estan debidamente autorizados.
 
 ## Vista Información
-![Entrega Semana 43](https://github.com/user-attachments/assets/33e9f5a2-b19d-4051-9e21-8240adea8c4d)
+![Diagramas Arquitectura Proyecto Final (3)](https://github.com/user-attachments/assets/e7c7a7b7-6917-49fd-a3a5-daead0cc1c08)
+
+
 
 - El componente de validación asegura que que responde con los tokens correspondientes cuando las credenciales fueron suministrados y estas son validas. 
 - El componente de validación 
