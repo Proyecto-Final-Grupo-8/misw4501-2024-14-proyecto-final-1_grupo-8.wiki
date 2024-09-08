@@ -7,9 +7,27 @@ Este enfoque asegura que ABCall puede manejar picos de carga, realizar operacion
 ![Proyecto Final-Page-1](https://github.com/user-attachments/assets/107e698d-4faf-4de7-b8d8-219292217152)
 
 ### Justificación:
-* ColaSolicitudes: La introducción de un servicio de cola de solicitudes nos ayuda para manejar la comunicación asincrónica. Este patrón permite desacoplar los microservicios, facilitando que las solicitudes sean gestionadas de manera eficiente y en orden, sin necesidad de que el emisor y receptor estén activos al mismo tiempo.
+* Enfoque de Consenso con el Componente Voting: El componente Voting revisa las respuestas de las tres instancias del servicio de facturación. Este es un claro enfoque de consenso (similar a técnicas utilizadas en sistemas distribuidos como el algoritmo Paxos o Raft) para asegurar que la decisión final sobre una solicitud sea correcta y consistente en todas las instancias.
 
-* Este patrón es especialmente útil en situaciones de alta demanda o cuando los microservicios tienen que procesar operaciones intensivas que no pueden ser resueltas inmediatamente. Para ABCall, esto asegura que las solicitudes de los usuarios, como la creación de incidentes o la verificación de facturación, sean manejadas de manera eficiente y sin sobrecargar el sistema.
+* Garantía de consistencia fuerte: Al asegurar que las tres instancias procesan la misma solicitud y luego compararlas, el sistema garantiza que cualquier error en una instancia sea detectado rápidamente. Si las respuestas son idénticas, se confirma la corrección de los datos, pero si una instancia responde de manera diferente, se detecta inmediatamente la discrepancia.
+
+* Protección contra errores silenciosos: Este enfoque previene que errores o fallos de software en una de las instancias puedan pasar desapercibidos. En lugar de confiar en una única instancia, el sistema requiere consenso, lo que asegura que no se utilice información incorrecta.
+
+* Suspensión de la Instancia Defectuosa: Si el componente Voting detecta que una de las respuestas es incorrecta, esa instancia se suspende automáticamente y entra en un estado de mantenimiento.
+
+* Aislamiento de fallos: Esta táctica asegura que las instancias defectuosas no continúen procesando solicitudes incorrectamente. El aislamiento de fallos es crucial para mantener la integridad del sistema y evitar que los errores se propaguen.
+
+* Recuperación proactiva: Al poner la instancia en mantenimiento, el sistema puede trabajar en resolver el problema sin comprometer el flujo general de operaciones. Además, se puede emplear un sistema de monitorización automática que intente restaurar la instancia cuando esté lista, garantizando que el sistema vuelva a su capacidad completa lo antes posible.
+
+* Redundancia sin Balanceo de Carga: En lugar de utilizar el balanceo de carga tradicional, donde diferentes instancias se encargan de solicitudes de manera individual, el enfoque aquí es que las tres instancias procesen todas las solicitudes. Aunque este enfoque tiene un mayor costo de procesamiento, es extremadamente robusto en términos de consistencia.
+
+* Fiabilidad total: Este enfoque asegura que el sistema detecte cualquier error en tiempo real, lo cual es particularmente útil en sistemas que no pueden tolerar la inconsistencia o la corrupción de datos, como en el caso de la facturación.
+
+Detección de errores en paralelo: Todas las instancias están siempre activas, lo que permite una rápida detección de problemas y asegura que el sistema funcione correctamente incluso si hay fallos en una instancia.
+
+* Resiliencia frente a fallos: Dado que las tres instancias están activas y procesan cada solicitud, el sistema es extremadamente resiliente frente a fallos. Si una instancia falla, las otras dos aún pueden confirmar la consistencia.
+Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosas, el sistema permite a los equipos de soporte intervenir antes de que un error afecte gravemente a las operaciones.
+
 
 ## Vista Despliegue
 ![Proyecto Final-Page-1 (1)](https://github.com/user-attachments/assets/7fe24003-e0c2-4b50-bdab-18d08b21834b)
