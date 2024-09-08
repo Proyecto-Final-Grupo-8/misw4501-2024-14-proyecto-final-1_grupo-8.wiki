@@ -18,44 +18,62 @@
 
 ## Pruebas de Arquitectura
 
-| Item                             | Descripción                                                                                                                                                  |
-|----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Título del Experimento**       | Prueba de Escalabilidad y Resiliencia del Sistema de Gestión de Llamadas                                                                                      |
-| **Propósito del Experimento**    | Validar la capacidad del sistema para manejar picos de tráfico de hasta 500 llamadas por minuto sin degradación en el rendimiento del servicio.               |
-| **Resultados Esperados**         | El sistema debe mantener un tiempo de respuesta inferior a 200ms bajo una carga de hasta 500 llamadas por minuto, con escalabilidad automática según la demanda. |
-| **Recursos Requeridos**          | - Entorno de pruebas en la nube<br>- Herramientas de monitoreo<br>- Simuladores de carga (JMeter)|
-| **Elementos de Arquitectura Involucrados** | - Load Balancer<br>- Servidores de Aplicación<br>- Clúster de Microservicios<br>- Clúster de Bases de Datos<br>- Auto Scaling Group<br>- Servicios de Monitoreo |
-| **Esfuerzo Estimado**            | Aproximadamente 2 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, análisis de resultados, y ajustes necesarios en la infraestructura.|
+Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de arquitectura **HA002**, enfocada en la **escalabilidad** del sistema para manejar hasta 5000 consultas por minuto, manteniendo un tiempo de respuesta por debajo de 3 segundos durante eventos de alta demanda.
 
 ---
 
-| Item                        | Descripción                                                                                                                                                  |
-|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Punto de sensibilidad**   | Capacidad del sistema de autoescalarse eficientemente bajo cargas máximas y de ajustarse dinámicamente a la demanda sin degradación de servicio.               |
-| **Historia de arquitectura**| El sistema ha sido diseñado para soportar cargas de hasta 300 llamadas por minuto, pero este experimento busca validar la escalabilidad a 500 llamadas por minuto. |
-| **Nivel de incertidumbre**  | - Comportamiento del autoescalado bajo cargas extremas<br>- Impacto en la latencia de las llamadas durante el escalado<br>- Capacidad de monitoreo para reaccionar adecuadamente a picos de tráfico. |
+### **Prueba de Arquitectura**
+
+| **Item**                            | **Descripción**                                                                                                                                                    |
+|-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Título del Experimento**          | Prueba de Escalabilidad del API Gateway                                                                                                                             |
+| **Propósito del Experimento**       | Validar que el API Gateway pueda manejar 5000 consultas por minuto durante eventos de alta demanda sin comprometer el tiempo de respuesta.                           |
+| **Resultados Esperados**            | El sistema debe mantener un tiempo de respuesta inferior a 3 segundos bajo una carga de hasta 5000 consultas por minuto, con escalabilidad automática según la demanda. |
+| **Recursos Requeridos**             | - Entorno de pruebas en la nube<br>- Herramientas de monitoreo<br>- Simuladores de carga (JMeter)<br>- Personal técnico para configuración y ejecución de pruebas |
+| **Elementos de Arquitectura Involucrados** | - API Gateway<br>- Load Balancer<br>- Clúster de Microservicios<br>- Auto Scaling Group<br>- Servicios de Monitoreo (Prometheus, Grafana)                            |
+| **Esfuerzo Estimado**               | Aproximadamente 3 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, análisis de resultados y ajustes necesarios en la infraestructura. |
 
 ---
 
-| Patrones de Arquitectura Asociados al Experimento | Descripción                                                                                                                                                  |
-|---------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Microservicios**                                | Arquitectura compuesta por servicios pequeños e independientes que se comunican a través de APIs, permitiendo escalar de forma granular según la demanda.      |
-| **Circuit Breaker**                               | Patrón que previene que una falla en un microservicio se propague a otros, manteniendo la estabilidad del sistema bajo carga elevada.                          |
-| **Autoescalado**                   | Uso de autoescalado de contenedores, añadiendo o removiendo instancias de servicios según la carga en tiempo real.                |
+| **Item**                        | **Descripción**                                                                                                                                                      |
+|----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Punto de sensibilidad**        | Capacidad del API Gateway de manejar grandes volúmenes de tráfico sin degradar el rendimiento ni aumentar la latencia.                                               |
+| **Historia de arquitectura**     | El sistema debe soportar picos de hasta 5000 consultas por minuto, manteniendo un tiempo de respuesta inferior a 3 segundos.                                        |
+| **Nivel de incertidumbre**       | - Comportamiento del API Gateway bajo picos extremos<br>- Impacto en la latencia y uso de recursos<br>- Capacidad del balanceador de carga en la distribución dinámica |
 
 ---
 
-| Tácticas de Arquitectura Asociadas al Experimento | Descripción                                                                                                                                                  |
-|---------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Escalabilidad Horizontal**                      | Incrementar el número de instancias de microservicios y servidores para manejar mayores volúmenes de tráfico sin afectar el rendimiento del sistema.          |
-| **Tolerancia a Fallos**                           | Implementar estrategias como la replicación de datos y el uso de balanceadores de carga para asegurar que el sistema continúe operando incluso en caso de fallos.|
-| **Monitoreo y Observabilidad**                    | Implementación de herramientas de monitoreo que rastrean el rendimiento del sistema en tiempo real, identificando cuellos de botella y activando el autoescalado.|
-| **Autoescalado**                                  | Configuración de grupos de autoescalado en Kubernetes para ajustar automáticamente el número de contenedores en función de la carga de trabajo actual.          |
+| **Patrones de Arquitectura Asociados al Experimento** | **Descripción**                                                                                                                                                |
+|------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Microservicios**                                   | Permiten escalar individualmente cada servicio según la demanda, manteniendo el API Gateway como un punto central de entrada para la distribución de tráfico.    |
+| **Balanceo de Carga**                                | Distribuye la carga entre los microservicios disponibles para evitar cuellos de botella en el API Gateway.                                                      |
+| **Autoescalado**                                     | Ajusta automáticamente la cantidad de recursos en función de la carga, asegurando que el sistema mantenga la estabilidad.                                       |
 
 ---
 
-| Microservicio               | Propósito y Comportamiento Esperado                                                                                                              | Tecnología Asociada                    |
-|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-| **Gestión de Llamadas**     | Procesar, enrutar y gestionar las llamadas entrantes y salientes, garantizando que se mantenga el tiempo de respuesta bajo carga extrema.         | **Lenguaje:** Python<br>**Framework:** Flask  |
-| **Notificaciones**          | Manejar el envío de notificaciones relacionadas con las llamadas y otros eventos del sistema, asegurando la entrega oportuna durante picos de carga. | **Lenguaje:** Python<br>**Framework:** Flask<br>**Servicios:** AWS |
-| **Auto Scaling Group**      | Aumentar o disminuir el número de instancias de microservicios en función de la demanda, garantizando que los recursos sean adecuados en todo momento. | **Tecnología:** Kubernetes|
+| **Tácticas de Arquitectura Asociadas al Experimento** | **Descripción**                                                                                                                                                  |
+|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Escalabilidad Horizontal**                         | Incrementar el número de instancias de microservicios para manejar mayores volúmenes de tráfico sin afectar el rendimiento del sistema.                           |
+| **Monitoreo y Observabilidad**                       | Implementación de herramientas de monitoreo que rastrean el rendimiento del sistema en tiempo real, identificando cuellos de botella y activando el autoescalado.  |
+| **Autoescalado**                                     | Configuración de contenedores para escalar automáticamente el número de contenedores del API Gateway y los microservicios según la carga de trabajo actual.         |
+
+---
+
+### **Prueba de Arquitectura 2: Rendimiento y Latencia en el Autoescalado**
+
+| **Item**                            | **Descripción**                                                                                                                                                    |
+|-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Título del Experimento**          | Prueba de Rendimiento y Latencia bajo Autoescalado                                                                                                                  |
+| **Propósito del Experimento**       | Validar que el sistema mantenga un tiempo de respuesta inferior a 3 segundos durante el autoescalado, bajo un tráfico de hasta 5000 consultas por minuto.           |
+| **Resultados Esperados**            | El sistema debe escalar automáticamente y mantener un tiempo de respuesta inferior a 3 segundos, sin interrupción del servicio ni degradación de la experiencia del usuario. |
+| **Recursos Requeridos**             | - Herramientas de monitoreo (Prometheus, Grafana)<br>- Simuladores de carga (JMeter, Locust)<br>- Entorno de pruebas en Kubernetes<br>- Personal técnico para configuración |
+| **Elementos de Arquitectura Involucrados** | - API Gateway<br>- Load Balancer<br>- Clúster de Microservicios<br>- Auto Scaling Group<br>- Servicios de Monitoreo (Prometheus, Grafana)                            |
+| **Esfuerzo Estimado**               | Aproximadamente 2 semanas, incluyendo la configuración del entorno, ejecución de pruebas de carga, y análisis de resultados.                                         |
+
+---
+
+| **Item**                        | **Descripción**                                                                                                                                                      |
+|----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Punto de sensibilidad**        | Impacto del autoescalado en la latencia del sistema cuando el tráfico aumenta rápidamente.                                                                           |
+| **Historia de arquitectura**     | El sistema debe mantener un tiempo de respuesta inferior a 3 segundos, incluso cuando la infraestructura se escale automáticamente para manejar el tráfico creciente. |
+| **Nivel de incertidumbre**       | - Comportamiento del sistema bajo tráfico masivo<br>- Efecto del escalado en la latencia durante el ajuste de recursos<br>- Capacidad del monitoreo en la activación del autoescalado |
