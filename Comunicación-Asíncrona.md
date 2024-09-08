@@ -33,18 +33,32 @@ Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosa
 ![Proyecto Final-Page-1 (1)](https://github.com/user-attachments/assets/7fe24003-e0c2-4b50-bdab-18d08b21834b)
 
 ### Justificación:
-* El diagrama de despliegue muestra que ColaSolicitudes está desplegada en un contenedor separado en la nube. Esta separación es adecuada para asegurar que la cola pueda escalar independientemente y manejar un gran volumen de solicitudes sin impactar negativamente en los otros servicios.
- 
-* Además, el despliegue de cada microservicio en su propio contenedor asegura un alto grado de aislamiento y escalabilidad, lo cual es esencial para manejar la carga variable en un sistema como ABCall que maneja múltiples canales de comunicación.
+
+* Uso de Contenedores en la Nube: El uso de contenedores en la nube proporciona escalabilidad, flexibilidad y portabilidad. Al contener cada microservicio en un contenedor: 
+  * Despliegue independiente: Cada microservicio puede ser desplegado, actualizado y escalado de forma independiente. Esto es crítico para un sistema distribuido como este, donde distintos servicios pueden tener diferentes necesidades de recursos.
+  * Escalabilidad: Al estar desplegado en la nube, el sistema puede escalar fácilmente los servicios de acuerdo a la demanda. Esto es especialmente importante para manejar picos de solicitudes de facturación al final de mes.
+  * Aislamiento: Los contenedores aseguran que los microservicios estén aislados, evitando conflictos entre ellos y permitiendo que diferentes versiones o configuraciones coexistan en el mismo entorno.
+
+* Agrupación en Contenedores por Funcionalidad: La agrupación de los microservicios dentro de contenedores separados según su funcionalidad refuerza la modularidad y simplifica la administración de los recursos.
+
+* Contenedor para gestorFacturacion: La agrupación de las tres instancias del servicio de facturación dentro de un único contenedor (sub-sistema) facilita la gestión centralizada de estas instancias. Aunque todas las instancias procesan la misma solicitud simultáneamente, agruparlas en un contenedor permite un manejo más eficiente de los recursos y facilita la sincronización interna.
+
+* Contenedores específicos para otros microservicios: Los servicios como gestorClientes, gestorContrato, gestorComercial y gestorUsuarios están en un contenedor separado que agrupa las funcionalidades relacionadas con la gestión de los clientes y contratos. Esto permite una gestión eficiente y asegura que estos servicios no se vean afectados por el procesamiento intensivo de solicitudes de facturación.
+
+* Servicio Receptor dentro del Contenedor de Facturación: El Receptor está ubicado en el mismo contenedor que los servicios de facturación, lo cual es una decisión lógica para centralizar la funcionalidad de facturación en un solo entorno.
+
+* Comunicación eficiente: Al estar en el mismo contenedor, el Receptor puede comunicarse con las instancias de facturación con baja latencia, lo que mejora el rendimiento general del sistema.
+
+* Mecanismo de consenso: Este diseño permite que el Receptor ejecute el componente Voting en tiempo real para validar las respuestas de las instancias de facturación y garantizar la consistencia, minimizando posibles retrasos.
+
+* Comunicación a través de TCP/IP: La comunicación entre contenedores se realiza a través de TCP/IP, un protocolo confiable que garantiza la entrega correcta de los mensajes entre servicios.
 
 
 ## Vista de Información
 ![Proyecto Final-Page-1 (2)](https://github.com/user-attachments/assets/0490b294-4f7b-4ed9-8148-b67a50bae493)
 
-### Justificación:
-* Los servicios como gestorMensajes y gestorAnalistas están conectados a la cola, lo que les permite procesar las solicitudes de manera asíncrona. Esto es importante para ABCall, ya que permite manejar las notificaciones y análisis sin bloquear las operaciones principales, mejorando así la eficiencia y la capacidad de respuesta del sistema.
 
-## Pruebas de Arquitectura
+# Pruebas de Arquitectura
 
 | Item | Descripción |
 |---------|-----------|
