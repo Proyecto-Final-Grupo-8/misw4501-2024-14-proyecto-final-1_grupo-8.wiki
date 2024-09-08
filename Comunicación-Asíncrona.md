@@ -109,8 +109,8 @@ Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosa
 
 | Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
 |----------|-----------------------------------------|---------------------|
-| **API Gateway** | Centraliza las solicitudes entrantes, enrutándolas a los microservicios apropiados y manejando el encolamiento cuando sea necesario | Nginx, Flask, AWS |
-| **Cola de Solicitudes** | Almacena solicitudes de manera asíncrona, asegurando que se procesen en orden y sin sobrecarga para los microservicios | RabbitMQ, Kafka |
+| **API Gateway** | Centraliza las solicitudes entrantes, enrutándolas a los microservicios apropiados y manejando el encolamiento cuando sea necesario | Flask, AWS |
+| **Cola de Solicitudes** | Almacena solicitudes de manera asíncrona, asegurando que se procesen en orden y sin sobrecarga para los microservicios | AWS|
 | **Receptor** | Distribuye las solicitudes de facturación entre las tres instancias y coordina el proceso de votación para garantizar la consistencia de los resultados | Flask, Docker |
 | **gestorFacturación 1, 2, 3** | Procesan las solicitudes de facturación simultáneamente, devolviendo resultados que son comparados para asegurar la integridad | Flask, Docker |
 | **gestorClientes, gestorContrato, gestorUsuarios, gestorComercial** | Microservicios que gestionan datos relacionados con clientes, contratos y operaciones comerciales, proporcionando información requerida para el proceso de facturación | Flask, PostgreSQL, Docker |
