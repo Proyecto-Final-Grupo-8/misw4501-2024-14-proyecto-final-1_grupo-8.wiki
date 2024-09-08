@@ -4,7 +4,7 @@ Con el objetivo de beneficiar la comunicación entre los diferentes servicios y 
 Este enfoque asegura que ABCall puede manejar picos de carga, realizar operaciones críticas en segundo plano, y mejorar la experiencia del usuario al reducir la latencia percibida.
 
 ## Vista Funcional
-![E1](https://github.com/user-attachments/assets/f1d7835f-8a94-470f-9d5a-5a02b503d804)
+![Proyecto Final-Page-1](https://github.com/user-attachments/assets/107e698d-4faf-4de7-b8d8-219292217152)
 
 ### Justificación:
 * ColaSolicitudes: La introducción de un servicio de cola de solicitudes nos ayuda para manejar la comunicación asincrónica. Este patrón permite desacoplar los microservicios, facilitando que las solicitudes sean gestionadas de manera eficiente y en orden, sin necesidad de que el emisor y receptor estén activos al mismo tiempo.
@@ -12,7 +12,7 @@ Este enfoque asegura que ABCall puede manejar picos de carga, realizar operacion
 * Este patrón es especialmente útil en situaciones de alta demanda o cuando los microservicios tienen que procesar operaciones intensivas que no pueden ser resueltas inmediatamente. Para ABCall, esto asegura que las solicitudes de los usuarios, como la creación de incidentes o la verificación de facturación, sean manejadas de manera eficiente y sin sobrecargar el sistema.
 
 ## Vista Despliegue
-![E2](https://github.com/user-attachments/assets/4d4c8b77-302f-4bd9-b695-436261395655)
+![Proyecto Final-Page-1 (1)](https://github.com/user-attachments/assets/7fe24003-e0c2-4b50-bdab-18d08b21834b)
 
 ### Justificación:
 * El diagrama de despliegue muestra que ColaSolicitudes está desplegada en un contenedor separado en la nube. Esta separación es adecuada para asegurar que la cola pueda escalar independientemente y manejar un gran volumen de solicitudes sin impactar negativamente en los otros servicios.
@@ -21,7 +21,7 @@ Este enfoque asegura que ABCall puede manejar picos de carga, realizar operacion
 
 
 ## Vista de Información
-![E3](https://github.com/user-attachments/assets/f4451f67-9b75-4ce2-a8b6-7ca5a05a5861)
+![Proyecto Final-Page-1 (2)](https://github.com/user-attachments/assets/0490b294-4f7b-4ed9-8148-b67a50bae493)
 
 ### Justificación:
 * Los servicios como gestorMensajes y gestorAnalistas están conectados a la cola, lo que les permite procesar las solicitudes de manera asíncrona. Esto es importante para ABCall, ya que permite manejar las notificaciones y análisis sin bloquear las operaciones principales, mejorando así la eficiencia y la capacidad de respuesta del sistema.
