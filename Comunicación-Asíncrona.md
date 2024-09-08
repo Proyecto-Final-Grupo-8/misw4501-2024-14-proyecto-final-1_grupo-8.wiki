@@ -62,36 +62,36 @@ Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosa
 
 | Item | Descripción |
 |---------|-----------|
-| **Título del Experimento** | Validación de la Eficiencia y Escalabilidad de la Comunicación Asincrónica en ABCall utilizando Colas de Solicitudes |
-| **Propósito del experimento** | Evaluar la capacidad del sistema ABCall para manejar grandes volúmenes de solicitudes y operaciones críticas en un entorno distribuido mediante la implementación de comunicación asincrónica con colas de solicitudes. Se busca determinar si esta arquitectura soporta el crecimiento esperado y mejora la eficiencia del sistema. |
-| **Resultados Esperados** | Se espera que el sistema maneje eficientemente un aumento del 30% en la carga de trabajo sin degradación significativa en el rendimiento. Las solicitudes deberían ser encoladas y procesadas sin pérdida de datos, y los tiempos de respuesta de las operaciones críticas deberían mantenerse dentro de los SLAs definidos (por ejemplo, respuesta en menos de 2 segundos para solicitudes críticas). |
-| **Recursos Requeridos** | Infraestructura de nube para despliegue de contenedores, herramientas de monitoreo de rendimiento (como Prometheus, Grafana), simuladores de carga (como JMeter), y acceso a los logs del sistema para análisis de errores y latencia. |
-| **Elementos de Arquitectura Involucrados** | API Gateway, Cola de Solicitudes, Microservicios involucrados en la gestión de incidentes, facturación y clientes, infraestructura de contenedores, y bases de datos. |
-| **Esfuerzo Estimado** | 2 semanas, incluyendo la configuración del entorno, desarrollo de los scripts de prueba, ejecución de las pruebas y análisis de resultados. |
+| **Título del Experimento** | Validación de la Consistencia y Recuperación Automática en el Sistema de Facturación Distribuido de ABCall |
+| **Propósito del experimento** | Evaluar la capacidad del sistema para mantener la consistencia y la resiliencia bajo alta carga, al procesar las solicitudes de facturación de manera simultánea en las tres instancias de facturación. Se busca determinar si el componente de **Voting** asegura la consistencia de los resultados y si las instancias defectuosas son suspendidas y recuperadas correctamente. |
+| **Resultados Esperados** | Se espera que las tres instancias de facturación procesen las solicitudes de manera consistente, y que el componente de **Voting** suspenda automáticamente cualquier instancia defectuosa para evitar datos corruptos. Además, se espera que el sistema continúe operando de manera correcta y se recupere sin interrupciones significativas. |
+| **Recursos Requeridos** | Infraestructura en la nube para desplegar contenedores (Kubernetes o Docker Swarm), herramientas de monitoreo como Prometheus y Grafana, simuladores de carga como Gatling o JMeter, y acceso a los logs de los microservicios para evaluar la consistencia de los resultados y la gestión de fallos. |
+| **Elementos de Arquitectura Involucrados** | Sub-sistema de gestorFacturación (incluyendo las tres instancias y el componente Receptor con Voting), API Gateway, Cola de Solicitudes, microservicios de gestorClientes, gestorContrato y gestorComercial. |
+| **Esfuerzo Estimado** | 3 semanas, incluyendo la configuración del entorno, desarrollo de las pruebas de carga, simulación de fallos y análisis de la recuperación automática. |
 
 ---
 
 | Item | Descripción |
 |-----|-----|
-| **Punto de sensibilidad** | La capacidad del sistema para manejar un incremento significativo en la carga de trabajo (número de solicitudes y operaciones concurrentes) sin degradación en los tiempos de respuesta o pérdida de datos. |
-| **Historia de arquitectura** |  |
-| **Nivel de incertidumbre** | Medio. Si bien la arquitectura de microservicios es sólida, la implementación de la cola de solicitudes y la escalabilidad de la infraestructura en la nube bajo alta carga presentan desafíos que deben ser validados. |
+| **Punto de sensibilidad** | La capacidad del sistema para asegurar la consistencia en los resultados de las tres instancias de facturación bajo carga pesada y manejar la suspensión y recuperación automática de instancias defectuosas. |
+| **Historia de arquitectura** | Como Arquitecto del sistema de facturación, quiero asegurarme de que el sistema procese las solicitudes de facturación en paralelo en tres instancias, validando la consistencia con el componente **Voting** y suspendiendo automáticamente cualquier instancia defectuosa para mantener la integridad de los datos. |
+| **Nivel de incertidumbre** | Medio-Alto. Aunque la arquitectura en paralelo es robusta, el componente **Voting** y la gestión de suspensión y recuperación de instancias aún no han sido probados bajo una carga significativa o en un entorno de producción. |
 
 ---
 
 | Patrones de Arquitectura Asociados al Experimento | Descripción |
 |-----|-----|
-| **Cola de Mensajes (Message Queue)** | Permite el desacoplamiento de servicios y la gestión de operaciones asincrónicas, lo que mejora la resiliencia y escalabilidad del sistema al manejar grandes volúmenes de solicitudes sin sobrecargar los servicios backend. |
-| **Circuit Breaker** | Evita que los fallos de un servicio se propaguen al resto del sistema al desactivar temporalmente las llamadas a servicios que están fallando. Esto es crucial en la validación de la resiliencia del sistema cuando se introducen patrones de comunicación asincrónica. |
-| **Escalado Horizontal (Horizontal Scaling)** | Aumenta la capacidad del sistema mediante la adición de más instancias de microservicios en respuesta a la carga. Este patrón es fundamental para validar que el sistema puede manejar el crecimiento esperado en ABCall. |
+| **Patrón de Consenso (Voting)** | Asegura que el sistema tome decisiones consistentes al comparar los resultados de varias instancias de facturación y suspender aquellas que generen respuestas incorrectas, manteniendo así la integridad de los datos. |
+| **Failover Activo** | Garantiza que las instancias de facturación defectuosas se suspendan automáticamente y entren en mantenimiento, mientras que las otras continúan operando sin interrupciones. |
+| **Escalado Horizontal** | Aumenta la capacidad de procesamiento del sistema mediante la adición de instancias redundantes de los microservicios de facturación, lo que asegura que el sistema pueda manejar una mayor carga sin pérdida de rendimiento o consistencia. |
 
 ---
 
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
 |-----|-----|
-| **Gestión de colas** | Implementar y probar la gestión eficiente de colas para asegurar que las solicitudes se procesen en orden y que el sistema pueda manejar reintentos y fallos sin pérdida de datos. |
-| **Monitoreo y alertas** | Configurar sistemas de monitoreo y alertas para detectar cuellos de botella, tiempos de espera excesivos y fallos en el procesamiento de colas. Esto es crítico para mantener la operatividad y la calidad del servicio. |
-| **Balanceo de carga** | Utilizar balanceadores de carga para distribuir equitativamente las solicitudes entre los servicios y evitar la saturación de un único punto. Esta táctica es esencial para garantizar la estabilidad bajo alta carga. |
+| **Gestión de fallos y recuperación automática** | Implementar y verificar que las instancias defectuosas se suspendan automáticamente al fallar el consenso, y que se puedan recuperar sin intervención manual, manteniendo la operatividad del sistema. |
+| **Validación y verificación de resultados (Voting)** | Verificar que el componente **Voting** compare los resultados de las tres instancias de facturación y suspenda cualquier instancia que devuelva resultados inconsistentes, garantizando la consistencia total. |
+| **Monitoreo continuo** | Configurar sistemas de monitoreo para verificar el estado de las instancias de facturación, alertar sobre cualquier fallo y medir la velocidad de recuperación automática. |
 
 ---
 
@@ -99,9 +99,9 @@ Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosa
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |----|----|----|
-| **API Gateway** | Actúa como punto de entrada principal, gestionando y enrutando las solicitudes a los microservicios correspondientes, asegurando que las solicitudes se encolen adecuadamente cuando sea necesario. | AWS, Flask |
-| **ColaSolicitudes** | Gestiona la cola de solicitudes, asegurando que las operaciones se procesen de manera ordenada y sin pérdidas, incluso bajo alta carga. | AWS, Flask|
-| **gestorIncidentes** | Procesa las solicitudes relacionadas con la creación, seguimiento y resolución de incidentes. Debe manejar correctamente las solicitudes encoladas y escalar en función de la carga. | Docker, Flask, AWS |
-| **gestorFacturacion** | Gestiona las operaciones de facturación, asegurando la integridad de los cálculos y la generación de facturas en tiempo real o casi real. | Docker, Flask, AWS  |
-| **gestorClientes** | Administra la información del cliente y maneja solicitudes de actualización o consulta de datos, garantizando que las operaciones se completen sin problemas, incluso cuando se procesan asincrónicamente. | Docker, Flask, AWS, Postgres |
+| **API Gateway** | Gestiona las solicitudes entrantes, las enruta hacia el servicio de Receptor y asegura que las respuestas se manejen de manera correcta. | AWS, Flask |
+| **ColaSolicitudes** | Organiza las solicitudes para su procesamiento asíncrono, asegurando que las operaciones de facturación se procesen sin sobrecargar los microservicios. | RabbitMQ, Kafka |
+| **Receptor** | Recibe las solicitudes de facturación, las envía a las tres instancias de facturación y ejecuta el proceso de votación para asegurar la consistencia de los resultados. | Docker, Python |
+| **gestorFacturacion1, gestorFacturacion2, gestorFacturacion3** | Procesan las solicitudes de facturación de manera simultánea, devolviendo resultados que son validados por el componente de Voting. Las instancias defectuosas se suspenden automáticamente. | Flask, Docker, PostgreSQL |
+| **gestorClientes** | Proporciona los datos del cliente requeridos para el proceso de facturación, asegurando que las solicitudes se completen sin problemas. | Flask, PostgreSQL |
 
