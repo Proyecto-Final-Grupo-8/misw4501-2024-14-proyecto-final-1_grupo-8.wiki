@@ -1,4 +1,8 @@
+La estrategia se basa en garantizar la consistencia fuerte y la resiliencia del sistema de facturación distribuido, manejando solicitudes simultáneas y asegurando que las respuestas sean validadas y consistentes. Se enfoca en la tolerancia a fallos, donde las instancias defectuosas se suspenden y recuperan automáticamente sin afectar el procesamiento general del sistema. 
 
+Patrón de Arquitectura: El patrón clave es el de votacion mediante el uso del componente Voting, donde las tres instancias del servicio de facturación procesan la misma solicitud y el sistema valida la consistencia de los resultados. Además, se utiliza el patrón de Failover Activo para suspender automáticamente las instancias defectuosas y permitir que las demás continúen operando.
+
+El estilo de arquitectura adoptado es Microservicios desplegados en contenedores en la nube. Cada microservicio está aislado en su propio contenedor, permitiendo la escalabilidad independiente y despliegue flexible. Se utilizan contenedores para orquestar los servicios, garantizando modularidad y resiliencia en un entorno distribuido.
 
 ## Vista Funcional
 ![Proyecto Final-Page-1](https://github.com/user-attachments/assets/107e698d-4faf-4de7-b8d8-219292217152)
