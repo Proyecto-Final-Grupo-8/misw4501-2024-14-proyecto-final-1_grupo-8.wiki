@@ -1,7 +1,8 @@
 ## Patron de Monitor 
 
 ## Vista Funcional
-![image](https://github.com/user-attachments/assets/f1af7e66-3a08-4470-bc47-06aae79b6eb6)
+![Proyecto Final-Page-1 (3)](https://github.com/user-attachments/assets/9581d044-df88-43fe-ab41-280704f2d8eb)
+
 
 ### Justificación:
 El diagrama funcional muestra una arquitectura orientada a la alta disponibilidad del sistema en caso de fallos en el Gestor de Incidentes, utilizando balanceo de carga y redirección automática de solicitudes. Esta vista funcional está alineada con la historia de usuario que requiere que el sistema redirija automáticamente las solicitudes cuando no se registra una confirmación del servicio Gestor de Incidentes, manteniendo la disponibilidad con un tiempo de recuperación menor o igual a 1 minuto.
@@ -24,7 +25,8 @@ El diagrama muestra tres instancias del Gestor de Incidentes. Esta redundancia e
 Esto asegura que el sistema pueda seguir procesando solicitudes sin interrupciones significativas, cumpliendo con el tiempo de recuperación requerido.
 
 ## Vista Despliegue
-![image](https://github.com/user-attachments/assets/b717ae08-d013-4337-8765-59ca71f9eeaf)
+![Proyecto Final-Page-1 (4)](https://github.com/user-attachments/assets/ec603b20-ccc0-4c7b-9a56-ecc06d97ad36)
+
 
 ### Justificación:
 El diagrama de despliegue refleja una arquitectura distribuida en la nube diseñada para garantizar alta disponibilidad y escalabilidad. La infraestructura utiliza contenedores para aislar y administrar cada microservicio de forma independiente, garantizando una recuperación rápida y una distribución eficiente de la carga en caso de fallos.
