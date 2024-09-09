@@ -74,7 +74,7 @@ Mantenimiento proactivo: Al suspender automáticamente las instancias defectuosa
 
 | Item | Descripción |
 |-----|-----|
-| **Punto de sensibilidad** | La capacidad del sistema para asegurar la consistencia en los resultados de las tres instancias de facturación bajo carga pesada y manejar la suspensión y recuperación automática de instancias defectuosas. |
+| **Punto de sensibilidad** | Garantizar la consistencia al 100% y sin corrupción de la información|
 | **Historia de arquitectura** | Como Arquitecto del sistema de facturación, cuando se genera una facturación a fin de mes, dado que la operación es normal, quiero que el sistema genere la facturación sin pérdida de datos para garantizar la consistencia al 100% y sin corrupción de la información. Esto debe suceder con consistencia total sin pérdida de información. |
 | **Nivel de incertidumbre** | Medio-Alto. Aunque la arquitectura en paralelo es robusta, el componente **Voting** y la gestión de suspensión y recuperación de instancias aún no han sido probados bajo una carga significativa o en un entorno de producción. |
 
