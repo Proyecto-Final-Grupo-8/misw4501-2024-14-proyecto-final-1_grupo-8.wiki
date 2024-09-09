@@ -43,7 +43,7 @@ Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de a
 |----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Punto de sensibilidad**        | Capacidad del servicio de llamadas de manejar grandes volúmenes de tráfico sin degradar el rendimiento ni aumentar la latencia.                                               |
 | **Historia de arquitectura**     | Como una empresa cliente, cuando se presenta un aumento masivo de consultas y transacciones en eventos especiales, dado que la operación es normal pero de alta demanda, quiero que el sistema maneje hasta 5000 consultas por minuto al servicio de llamadas sin afectar el rendimiento para mantener la continuidad del servicio. Esto debe suceder con un tiempo de respuesta por debajo de 3 segundos.                                        |
-| **Nivel de incertidumbre**       | - Comportamiento del API Gateway bajo picos extremos<br>- Impacto en la latencia y uso de recursos<br>- Capacidad del balanceador de carga en la distribución dinámica |
+| **Nivel de incertidumbre**       | **Moderado**<br>- Comportamiento del API Gateway bajo picos extremos<br>- Impacto en la latencia y uso de recursos<br>- Capacidad del balanceador de carga en la distribución dinámica |
 
 ---
 
@@ -84,6 +84,6 @@ Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de a
 | Julio Cardenas  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
 | Julio Cardenas  | Configuración del sistema de monitoreo con AWS| 4 |
 | Diego Correa | Implementación de Load Balancer y contenedores docker en AWS para el auto escalado | 9 |
-| David Salamanca | Pruebas de recuperación automática de instancias defectuosas y failover | 5 |
+| David Salamanca | Pruebas para validar que el balanceador de carga genera nuevas instancias para el servicio de llamadas | 5 |
 | Daniela Baez | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | 5 |
 | Daniela Baez | Documentación del experimento y conclusiones | 4 |
