@@ -1,4 +1,4 @@
-> **Nota:** Los diagrmas presentados no muestran el total de los componentes, se enfocan en los elementos que se verian afectados o involucrados.
+> **Nota:** Los diagramas presentados no muestran el total de los componentes, se enfocan en los elementos que se verian afectados o involucrados.
 
 La estrategia se basa en garantizar la consistencia fuerte y la resiliencia del sistema de facturación distribuido, manejando solicitudes simultáneas y asegurando que las respuestas sean validadas y consistentes. Se enfoca en la tolerancia a fallos, donde las instancias defectuosas se suspenden y recuperan automáticamente sin afectar el procesamiento general del sistema. 
 
