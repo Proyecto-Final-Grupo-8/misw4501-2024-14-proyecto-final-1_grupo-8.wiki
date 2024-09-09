@@ -1,4 +1,4 @@
-> **Nota:** Los diagrmas presentados no muestran el total de los componentes, se enfocan en los elementos que se verian afectados o involucrados.
+> **Nota:** Los diagramas presentados no muestran el total de los componentes, se enfocan en los elementos que se verian afectados o involucrados.
 
 # Patron Autenticación y Autorización
 
