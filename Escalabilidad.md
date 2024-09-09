@@ -42,7 +42,7 @@ Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de a
 | **Item**                        | **Descripción**                                                                                                                                                      |
 |----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Punto de sensibilidad**        | Capacidad del servicio de llamadas de manejar grandes volúmenes de tráfico sin degradar el rendimiento ni aumentar la latencia.                                               |
-| **Historia de arquitectura**     | El sistema debe soportar picos de hasta 5000 consultas por minuto, manteniendo un tiempo de respuesta inferior a 3 segundos.                                        |
+| **Historia de arquitectura**     | Como una empresa cliente, cuando se presenta un aumento masivo de consultas y transacciones en eventos especiales, dado que la operación es normal pero de alta demanda, quiero que el sistema maneje hasta 5000 consultas por minuto al servicio de llamadas sin afectar el rendimiento para mantener la continuidad del servicio. Esto debe suceder con un tiempo de respuesta por debajo de 3 segundos.                                        |
 | **Nivel de incertidumbre**       | - Comportamiento del API Gateway bajo picos extremos<br>- Impacto en la latencia y uso de recursos<br>- Capacidad del balanceador de carga en la distribución dinámica |
 
 ---
@@ -83,7 +83,7 @@ Aquí tienes las **pruebas de arquitectura** correspondientes a la historia de a
 | David Salamanca | Configuración de entornos y contenedores Docker para despliegue de los microservicios | 6 |
 | Julio Cardenas  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
 | Julio Cardenas  | Configuración del sistema de monitoreo con AWS| 4 |
-| Diego Correa | Implementación del componente Voting en el servicio Receptor para validar la consistencia | 8 |
+| Diego Correa | Implementación de Load Balancer y contenedores docker en AWS para el auto escalado | 9 |
 | David Salamanca | Pruebas de recuperación automática de instancias defectuosas y failover | 5 |
 | Daniela Baez | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | 5 |
 | Daniela Baez | Documentación del experimento y conclusiones | 4 |
