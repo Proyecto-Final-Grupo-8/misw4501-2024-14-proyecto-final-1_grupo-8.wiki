@@ -117,4 +117,16 @@ Estos servicios garantizan que los incidentes puedan ser registrados a través d
 | **Balanceador de Carga** | Redirigir automáticamente las solicitudes a instancias del Gestor de Incidentes disponibles. | AWS |
 | **Gestor de Incidentes (3 Instancias)** | Gestionar los incidentes reportados por los usuarios. En caso de fallo, las solicitudes deben ser redirigidas a otra instancia activa.| AWS |
 
+---
 
+
+### Distribución de Actividades
+
+| Integrante | Tareas a realizar | Esfuerzo Estimado (Horas) |
+|--------|-------------------|----------------------------|
+| Julio Cardenas| Creacion de microservicios y base de datos | 8 |
+| David Salamanca  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
+| Julio Cardenas  | Configurar despliegue en AWs con la imágenes de Docker de los microservicios | 4 |
+| Diego Correa | Pruebas de validacion de informacion y disponibilidad de los servicios | 8 |
+| Daniela Baez | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | 5 |
+| Daniela Baez | Documentación del experimento y conclusiones | 4 |
