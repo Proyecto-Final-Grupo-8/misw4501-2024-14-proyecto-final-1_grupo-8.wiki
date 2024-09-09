@@ -1,4 +1,4 @@
-> **Nota:** Los diagrmas presentados no muestran el total de los componentes, se enfocan en los elementos que se verian afectados o involucrados.
+> **Nota:** Los diagramas presentados no muestran el total de los componentes, se enfocan en los elementos que se verian afectados o involucrados.
 
 ## Patron de Monitor 
 La estrategia del experimento se basa en garantizar la alta disponibilidad y la recuperación automática del servicio de gestión de incidentes, enfocándose en la capacidad del sistema para redirigir solicitudes automáticamente en caso de fallos, asegurando que los usuarios no experimenten interrupciones en el servicio. El objetivo es mantener la resiliencia del sistema al distribuir las solicitudes entre instancias redundantes y asegurar que, en caso de falla, las solicitudes sean redirigidas en menos de 1 minuto.
