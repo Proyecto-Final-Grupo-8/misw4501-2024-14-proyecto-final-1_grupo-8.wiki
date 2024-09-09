@@ -1,4 +1,4 @@
-
+## Arquitectura General del sistema
 ### Estilo de Arquitectura: Microservicios
 El estilo de arquitectura basado en microservicios ha sido elegido debido a varias razones clave:
 
@@ -126,7 +126,7 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
 * UsuarioCliente: UsuarioCliente es una clase que representa a los usuarios finales que interactúan con los servicios de ABCall en nombre del ClienteABC. Esta distinción permite que diferentes usuarios dentro de una organización cliente puedan realizar diferentes solicitudes o gestionar los contratos y servicios de manera independiente.
 
 ## Base de Datos y Estrategia de replicacion
-# Estrategia de Base de Datos General con Esquemas por Microservicio
+
 * Centralización de Datos:  Al tener una base de datos general, todos los datos se almacenan en un único lugar, lo que facilita la gestión y el mantenimiento de los datos. Esto simplifica el acceso y la administración de los mismos, proporcionando una visión centralizada del estado del sistema, esto es crucial para los servicios de facturación, contratos, clientes, y usuarios, donde los datos deben ser consistentes y accesibles de manera eficiente por varios microservicios.
 
 * Esquemas Específicos por Microservicio: Al definir un esquema específico para cada microservicio, se mantiene el aislamiento lógico de los datos pertenecientes a cada servicio. Esto asegura que cada microservicio tenga un control claro sobre sus propios datos, sin interferir con otros microservicios, lo que sigue el principio de responsabilidad única. El gestorFacturación puede tener su propio esquema que almacene las facturas y registros financieros, mientras que el gestorClientes tiene un esquema separado que almacena la información de los clientes. Esto evita conflictos y asegura que cada microservicio pueda evolucionar su base de datos de manera independiente sin afectar a otros.
@@ -139,6 +139,7 @@ Flexibilidad para la Replicación y Backup:
 Al tener una base de datos central con esquemas separados, es posible aplicar estrategias de replicación selectivas, replicando solo los esquemas que son críticos o tienen un alto volumen de operaciones.
 
 ![Proyecto Final-Page-1 (5)](https://github.com/user-attachments/assets/88d8b08a-06ab-4117-aa70-78708776d459)
+
 # Justificación 
 * Componentes de Base de Datos y Base de Datos (Replica): El uso de una base de datos principal y una base de datos réplica asegura alta disponibilidad y resiliencia de los datos. Este enfoque es común en sistemas que manejan grandes volúmenes de información crítica, como ABCall.
 
