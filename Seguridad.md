@@ -86,6 +86,6 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 | Julio Cardenas| Creacion de microservicios y base de datos | 8 |
 | David Salamanca  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
 | Julio Cardenas  | Configurar despliegue en AWs con la imágenes de Docker de los microservicios | 4 |
-| Diego Correa | Implementación del componente Voting en el servicio Receptor para validar la consistencia | 8 |
+| Diego Correa | Pruebas de validacion de informacion y disponibilidad de los servicios | 8 |
 | Daniela Baez | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | 5 |
 | Daniela Baez | Documentación del experimento y conclusiones | 4 |
