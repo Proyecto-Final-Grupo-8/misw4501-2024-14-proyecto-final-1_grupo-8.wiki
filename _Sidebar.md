@@ -30,7 +30,7 @@
 </details>
 
 <details>
-  <summary>Semana 4</summary>
+  <summary>Semana 4 y Semana 5</summary>
 
   - [Historias de Usuario Arquitectura](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Historias-de-Arquitectura)
   - [Modelos de Arquitectura, Patrones y Experimentos:](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Arquitectura-General-del-Sistema)
