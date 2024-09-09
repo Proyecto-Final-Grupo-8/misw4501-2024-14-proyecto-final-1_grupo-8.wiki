@@ -1,3 +1,5 @@
+> **Nota:** Los diagrmas presentados no muestran el total de los componentes, se enfocan en los elementos que se verian afectados o involucrados.
+
 ## Vista Funcional
 ![Untitled](https://github.com/user-attachments/assets/4fea4816-5f65-431a-b95b-1c4e13051e87)
 
