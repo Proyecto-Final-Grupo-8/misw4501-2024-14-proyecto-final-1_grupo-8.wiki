@@ -1,19 +1,19 @@
 ## Vista Funcional
-![image](https://github.com/user-attachments/assets/925dfc43-fa98-4666-9f8a-564c6b140a23)
+![Untitled](https://github.com/user-attachments/assets/4fea4816-5f65-431a-b95b-1c4e13051e87)
 
 ### Justificación
 - El **balanceador de carga** distribuye las solicitudes entrantes entre las instancias del **servicio de llamadas** y asegura que ninguna instancia sea sobrecargada.
 - Este diseño permite que el servicio de llamadas se escale hasta N veces, garantizando que se puedan manejar picos de tráfico sin afectar el rendimiento.
 
 ## Vista de Despliegue
-![image](https://github.com/user-attachments/assets/48ace30f-bbca-4863-a6ac-114c42d1386b)
+![Untitled](https://github.com/user-attachments/assets/12919e54-b81d-4f24-9801-ff4b06e65c6a)
 
 ### Justificación
 - **El balanceador de carga** se despliega en un nodo separado para recoger todas las solicitudes, garantizando que pueda funcionar independientemente y manejar grandes volúmenes de tráfico.
 - **El servicio de llamada**s también se despliega en un nodo independiente, lo que permite que este servicio se auto escale sin depender de otros componentes o sobrecargar el nodo del balanceador. 
 
 ## Vista de Información
-![image](https://github.com/user-attachments/assets/b268e4ec-b9f3-41e9-800b-7543135727f2)
+![Untitled](https://github.com/user-attachments/assets/984c42af-dd87-467c-8bae-287465797df8)
 
 ### Justificación
 - El diagrama se enfoca en cómo el sistema ABCall maneja la escalabilidad automática. El balanceador de carga distribuye las solicitudes entre las instancias del gestor de llamadas, mientras que el monitor detecta picos de tráfico y activa el autoescalado, creando nuevas instancias según sea necesario.
