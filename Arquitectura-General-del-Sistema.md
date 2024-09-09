@@ -124,3 +124,55 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
 * Oportunidad de negocio: La clase OportunidadNegocio representa posibles oportunidades que ABCall puede identificar en función de la interacción con sus clientes, como la ampliación de contratos o la venta de servicios adicionales. Esta entidad está relacionada con los UsuariosCliente para definir qué usuarios han generado oportunidades de negocio, lo cual es útil para los procesos de ventas y marketing de la empresa.
 
 * UsuarioCliente: UsuarioCliente es una clase que representa a los usuarios finales que interactúan con los servicios de ABCall en nombre del ClienteABC. Esta distinción permite que diferentes usuarios dentro de una organización cliente puedan realizar diferentes solicitudes o gestionar los contratos y servicios de manera independiente.
+
+## Base de Datos y Estrategia de replicacion
+# Estrategia de Base de Datos General con Esquemas por Microservicio
+* Centralización de Datos:  Al tener una base de datos general, todos los datos se almacenan en un único lugar, lo que facilita la gestión y el mantenimiento de los datos. Esto simplifica el acceso y la administración de los mismos, proporcionando una visión centralizada del estado del sistema, esto es crucial para los servicios de facturación, contratos, clientes, y usuarios, donde los datos deben ser consistentes y accesibles de manera eficiente por varios microservicios.
+
+* Esquemas Específicos por Microservicio: Al definir un esquema específico para cada microservicio, se mantiene el aislamiento lógico de los datos pertenecientes a cada servicio. Esto asegura que cada microservicio tenga un control claro sobre sus propios datos, sin interferir con otros microservicios, lo que sigue el principio de responsabilidad única. El gestorFacturación puede tener su propio esquema que almacene las facturas y registros financieros, mientras que el gestorClientes tiene un esquema separado que almacena la información de los clientes. Esto evita conflictos y asegura que cada microservicio pueda evolucionar su base de datos de manera independiente sin afectar a otros.
+
+* Escalabilidad y Rendimiento: Al utilizar esquemas específicos, es posible optimizar las consultas y operaciones para cada microservicio según sus necesidades particulares. Esto mejora el rendimiento general, ya que se pueden implementar índices, restricciones y optimizaciones específicas para los datos que maneja cada microservicio. Los microservicios que tienen operaciones intensivas en lectura, como el gestorClientes, pueden optimizar su esquema para lecturas rápidas, mientras que servicios con operaciones intensivas en escritura, como el gestorFacturación, pueden priorizar la eficiencia en escritura y el manejo de transacciones.
+
+* Mantenimiento y Consistencia: Una base de datos centralizada pero con esquemas separados facilita la gestión de consistencia de los datos y permite realizar tareas de mantenimiento de manera más eficiente. Las tareas de copia de seguridad, restauración y replicación pueden enfocarse en partes específicas de la base de datos. Esto también facilita el monitoreo de la integridad de los datos y permite establecer reglas de integridad referencial específicas dentro de cada esquema, minimizando el riesgo de corrupción de datos.
+Flexibilidad para la Replicación y Backup:
+
+Al tener una base de datos central con esquemas separados, es posible aplicar estrategias de replicación selectivas, replicando solo los esquemas que son críticos o tienen un alto volumen de operaciones.
+
+![Proyecto Final-Page-1 (5)](https://github.com/user-attachments/assets/88d8b08a-06ab-4117-aa70-78708776d459)
+# Justificación 
+* Componentes de Base de Datos y Base de Datos (Replica): El uso de una base de datos principal y una base de datos réplica asegura alta disponibilidad y resiliencia de los datos. Este enfoque es común en sistemas que manejan grandes volúmenes de información crítica, como ABCall.
+
+  * Consistencia de Datos: La base de datos principal gestiona las operaciones en tiempo real, mientras que la réplica mantiene una copia sincronizada. Esto asegura que, en caso de que la base de datos principal falle o se vea comprometida, la réplica pueda asumir la operación sin pérdida de datos.
+  * Rendimiento: La base de datos réplica también puede servir como un medio para distribuir la carga de lectura, mejorando el rendimiento general del sistema.
+
+* Componente Sincronizador: El sincronizador es el responsable de garantizar que los datos entre la base de datos principal y la réplica se mantengan sincronizados en todo momento.
+  * Prevención de Inconsistencias: Dado que los microservicios en ABCall necesitan acceso a datos precisos y consistentes, el sincronizador garantiza que cualquier cambio en la base de datos principal se replique correctamente y sin errores en la base de datos réplica.
+
+  * Desempeño en Alta Carga: El sincronizador asegura que la replicación de datos ocurra de manera eficiente y asíncrona, reduciendo el impacto en el rendimiento durante los momentos de alta carga.
+
+* Copia de Registros: La copia de registros asegura que los datos críticos (como los registros de transacciones, incidentes y facturación) se repliquen de manera confiable entre la base de datos principal y la réplica.
+
+  * Resiliencia: Este enfoque refuerza la capacidad de recuperación del sistema, ya que asegura que haya copias de respaldo de los datos en caso de fallos o pérdidas de integridad en la base de datos principal.
+
+  * Alta Disponibilidad: Al mantener copias sincronizadas, se asegura que los datos siempre estén disponibles para los usuarios o los microservicios, minimizando el tiempo de inactividad.
+
+![Proyecto Final-Page-1 (6)](https://github.com/user-attachments/assets/63e5b955-16bd-420f-9dca-a21e128ee6fa)
+
+# Justificación 
+* Uso de Nodos Diferentes para la Base de Datos y la Réplica: Colocar la base de datos principal y la base de datos réplica en nodos diferentes dentro de la nube es una decisión clave para garantizar la disponibilidad y la resiliencia del sistema.
+  * Tolerancia a Fallos: Al distribuir las bases de datos en nodos separados, el sistema garantiza que si uno de los nodos falla, la réplica pueda seguir operando en el nodo alternativo. Esto minimiza la pérdida de datos y asegura una rápida recuperación.
+
+  * Aislamiento de Componentes: Esta separación también asegura que los fallos en uno de los nodos no afecten al otro, lo que mejora la confiabilidad del sistema.
+
+* Sincronización de Datos a través de TCP/IP: La comunicación entre los nodos mediante TCP/IP asegura una transmisión de datos confiable y eficiente.
+  * Confiabilidad: TCP/IP es un protocolo estándar y altamente confiable que asegura que los datos se transfieran correctamente entre los nodos, minimizando la pérdida de paquetes y asegurando que las bases de datos se mantengan en sincronía.
+  * Escalabilidad: TCP/IP facilita la escalabilidad del sistema al permitir que nuevos nodos o servicios se conecten fácilmente a la red existente sin interrumpir el flujo de datos.
+
+* Componente Sincronizador dentro de un Nodo Propio: El componente Sincronizador está desplegado en el mismo nodo que la base de datos principal, asegurando que la sincronización ocurra de manera rápida y eficiente.
+  * Baja Latencia: Al estar en el mismo nodo que la base de datos principal, el sincronizador puede aplicar cambios con baja latencia, mejorando la velocidad de la replicación.
+
+  * Aislamiento del Sincronizador: Si bien está en el mismo nodo, el sincronizador opera como un componente separado, lo que le permite manejar las operaciones de replicación sin interferir en el funcionamiento normal de la base de datos.
+
+ * Sistema Microservicios ABCall: El sistema de microservicios de ABCall se despliega en un nodo separado, lo que asegura que los microservicios y las bases de datos puedan escalar de manera independiente.
+
+  * Escalabilidad Independiente: Al mantener los microservicios en un nodo separado, el sistema puede escalar los servicios según la demanda sin verse afectado por las operaciones de las bases de datos.
