@@ -17,7 +17,7 @@
 
 | **Código** | **Descripción** |
 |--------|-------------|
-| HA002  | Como una empresa cliente, cuando se presenta un aumento masivo de consultas y transacciones en eventos especiales, dado que la operación es normal pero de alta demanda, quiero que el sistema maneje hasta 5000 consultas por minuto sin afectar el rendimiento para mantener la continuidad del servicio. Esto debe suceder con un tiempo de respuesta por debajo de 3 segundos. |
+| HA002  | Como una empresa cliente, cuando se presenta un aumento masivo de consultas y transacciones en eventos especiales, dado que la operación es normal pero de alta demanda, quiero que el sistema maneje hasta 5000 consultas por minuto al servicio de llamadas sin afectar el rendimiento para mantener la continuidad del servicio. Esto debe suceder con un tiempo de respuesta por debajo de 3 segundos. |
 
 | **Elemento** | **Análisis** |
 |----------|----------|
