@@ -4,7 +4,7 @@ Para garantizar la seguridad de los usuarios se deseo implemntar el patron Auten
 
 ## Vista Funcional
 
-![Diagramas Arquitectura Proyecto Final (1)](https://github.com/user-attachments/assets/2c499fa5-6265-476e-95ae-3cade27312c8)
+![Diagramas Arquitectura Proyecto Final (4)](https://github.com/user-attachments/assets/bd813d74-8045-4630-85b4-b11d6b02268a)
 
 
 ### Justificación:
@@ -83,10 +83,9 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 
 | Integrante | Tareas a realizar | Esfuerzo Estimado (Horas) |
 |--------|-------------------|----------------------------|
-| David Salamanca | Configuración de entornos y contenedores Docker para despliegue de los microservicios | 6 |
-| Julio Cardenas  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
-| Julio Cardenas  | Configuración del sistema de monitoreo con AWS| 4 |
+| Julio Cardenas| Creacion de microservicios y base de datos | 8 |
+| David Salamanca  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
+| Julio Cardenas  | Configurar despliegue en AWs con la imágenes de Docker de los microservicios | 4 |
 | Diego Correa | Implementación del componente Voting en el servicio Receptor para validar la consistencia | 8 |
-| David Salamanca | Pruebas de recuperación automática de instancias defectuosas y failover | 5 |
 | Daniela Baez | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | 5 |
 | Daniela Baez | Documentación del experimento y conclusiones | 4 |
