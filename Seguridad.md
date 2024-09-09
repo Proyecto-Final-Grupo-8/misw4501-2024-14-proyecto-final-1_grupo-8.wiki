@@ -45,7 +45,7 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 |Item|Descripción|
 |-----|-----|
 |Punto de sensibilidad|Seguridad del flujo de autenticación y autorización, especialmente la integridad del JWT y la correcta verificación de permisos en cada capa del sistema.|
-|Historia de arquitectura|- hu003: Autenticaci%C3%B3n de Usuarios<br> - hu005: Implementaci%C3%B3n de Separaci%C3%B3n de Datos <br>|
+|Historia de arquitectura|- hu001: Autenticacion de Usuarios<br>|
 |Nivel de incertidumbre|Moderado. La arquitectura está implementada, pero se deben probar todos los posibles puntos de fallo, especialmente en la validación de tokens y el manejo de sesiones expiradas.|
 
 
