@@ -1,8 +1,8 @@
 ## Patron de Monitor 
+La estrategia del experimento se basa en garantizar la alta disponibilidad y la recuperación automática del servicio de gestión de incidentes, enfocándose en la capacidad del sistema para redirigir solicitudes automáticamente en caso de fallos, asegurando que los usuarios no experimenten interrupciones en el servicio. El objetivo es mantener la resiliencia del sistema al distribuir las solicitudes entre instancias redundantes y asegurar que, en caso de falla, las solicitudes sean redirigidas en menos de 1 minuto.
 
 ## Vista Funcional
 ![Proyecto Final-Page-1 (3)](https://github.com/user-attachments/assets/9581d044-df88-43fe-ab41-280704f2d8eb)
-
 
 ### Justificación:
 El diagrama funcional muestra una arquitectura orientada a la alta disponibilidad del sistema en caso de fallos en el Gestor de Incidentes, utilizando balanceo de carga y redirección automática de solicitudes. Esta vista funcional está alineada con la historia de usuario que requiere que el sistema redirija automáticamente las solicitudes cuando no se registra una confirmación del servicio Gestor de Incidentes, manteniendo la disponibilidad con un tiempo de recuperación menor o igual a 1 minuto.
@@ -47,7 +47,7 @@ La Cola de Incidentes también está desplegada en un contenedor independiente y
 La Cola de Incidentes almacena temporalmente las solicitudes hasta que los servicios estén listos para procesarlas, asegurando que ninguna solicitud se pierda.
 
 ## Vista de Información
-![image](https://github.com/user-attachments/assets/3b88aabd-08f5-49d1-a986-fa6cbe14006f)
+![Experimento](https://github.com/user-attachments/assets/3e238533-2ddf-434b-b93b-e76071e6ed20)
 
 ### Justificación:
 El diagrama de información refleja cómo se manejan y distribuyen las solicitudes e incidentes dentro del sistema de ABCall. La arquitectura está diseñada para garantizar que las solicitudes de los usuarios sean procesadas de manera eficiente, incluso en situaciones de alta carga o cuando uno de los microservicios críticos, como el Gestor de Incidentes, experimenta fallos. La ColaSolicitudes y el Monitor juegan un papel clave en la gestión y control de las solicitudes, asegurando la disponibilidad y la recuperación rápida en caso de fallos.
@@ -76,36 +76,43 @@ Estos servicios garantizan que los incidentes puedan ser registrados a través d
 
 | Item | Descripción |
 |---------|-----------|
-| **Título del Experimento** ||
-| **Propósito del experimento** ||
-| **Resultados Esperados** ||
-| **Recursos Requeridos** ||
-| **Elementos de Arquitectura Involucrados** ||
+| **Título del Experimento** |Validación de Redirección Automática de Solicitudes en caso de Fallo del Gestor de Incidentes|
+| **Propósito del experimento** |Validar que el sistema puede redirigir automáticamente las solicitudes al Gestor de Incidentes a otra instancia disponible cuando ocurre un fallo, con un tiempo de recuperación menor a 1 minuto, manteniendo la alta disponibilidad del servicio.|
+| **Resultados Esperados** |Se espera que el API Gateway redirija las solicitudes automáticamente a otra instancia del Gestor de Incidentes en menos de 1 minuto tras el fallo, sin pérdida de datos o interrupción visible para los usuarios.|
+| **Recursos Requeridos** |Herramientas de monitorización, entornos en la nube (AWS, contenedores), scripts de simulación de fallos, equipo técnico para implementar pruebas y monitorizar los resultados|
+| **Elementos de Arquitectura Involucrados** |API Gateway, ColaSolicitudes, Monitor, Balanceador de Carga, Gestor de Incidentes (3 instancias)|
 | **Esfuerzo Estimado** | 2 semanas, incluyendo la configuración del entorno, desarrollo de los scripts de prueba, ejecución de las pruebas y análisis de resultados. |
 
 ---
 
 | Item | Descripción |
 |-----|-----|
-| **Punto de sensibilidad** ||
+| **Punto de sensibilidad** |El tiempo de respuesta del Monitor para detectar el fallo del Gestor de Incidentes y la capacidad del Balanceador de Carga para redirigir las solicitudes a otra instancia en menos de 1 minuto.|
 | **Historia de arquitectura** | HA005: Como Arquitecto del servicio API Gateway, cuando el API no registra la confirmación del Gestor de Incidentes, dado que ocurre un fallo en el microservicio, quiero que el sistema redirija automáticamente las solicitudes a otra instancia para mantener la disponibilidad del servicio. Esto debe suceder con un tiempo de recuperación menor o igual a 1 minuto. |
-| **Nivel de incertidumbre** ||
+| **Nivel de incertidumbre** |Medio: Existe incertidumbre en la capacidad de redirigir las solicitudes a otra instancia del Gestor de Incidentes dentro del límite de tiempo de 1 minuto en situaciones de alta carga o múltiples fallos.|
 
 ---
 
 | Patrones de Arquitectura Asociados al Experimento | Descripción |
 |-----|-----|
-|||
+| **Detección de Fallas Monitor** |El patrón de Monitor supervisa continuamente los microservicios críticos, como el Gestor de Incidentes, y activa el balanceo de carga para redirigir las solicitudes a otra instancia cuando detecta un fallo.|
 
 ---
 
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
 |-----|-----|
-| | |
+| **Redundancia** | Uso de múltiples instancias del Gestor de Incidentes para asegurar que, en caso de fallo, otras instancias puedan asumir las solicitudes sin interrupciones.|
+| **Automático** | Activación automática del proceso de failover mediante el Balanceador de Carga sin intervención manual, garantizando que la redirección de las solicitudes ocurra en tiempo real.|
 ---
 
 ### Listado de componentes (Microservicios) Involucrados en el experimento
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |----|----|----|
-| | |
+| **API Gateway** | Actuar como punto de entrada para todas las solicitudes de los usuarios y redirigirlas al Gestor de Incidentes. | AWS |
+| **ColaSolicitudes** | Mantener las solicitudes en cola para ser procesadas por las instancias disponibles del Gestor de Incidentes. | AWS |
+| **Monitor** | Detectar fallos en las instancias del Gestor de Incidentes y activar el balanceo de carga para redirigir las solicitudes. | AWS |
+| **Balanceador de Carga** | Redirigir automáticamente las solicitudes a instancias del Gestor de Incidentes disponibles. | AWS |
+| **Gestor de Incidentes (3 Instancias)** | Gestionar los incidentes reportados por los usuarios. En caso de fallo, las solicitudes deben ser redirigidas a otra instancia activa.| AWS |
+
+
