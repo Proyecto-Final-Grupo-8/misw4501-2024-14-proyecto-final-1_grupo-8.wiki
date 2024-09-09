@@ -65,3 +65,28 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 |GestorClientes|Procesa las solicitudes del cliente, asegurándose de que el usuario tenga permisos para realizar las acciones solicitadas. Valida los tokens JWT antes de acceder a los recursos.| Lenguaje: Python Framework: Flask|
 |User Information Storage|Accede a los datos en la base de datos solo si el token JWT ha sido validado y el usuario tiene permisos adecuados.|MySQL , SQLite, Postgress|
 
+
+### Ficha Resumen de Tecnología
+
+| Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento) | Justificación |
+|----------------------------------------------------------|------------------------------------------------------|
+| **Lenguajes de programación** | Python (Flask) | Se utiliza Python con Flask para el desarrollo de microservicios debido a su simplicidad y extensibilidad. |
+| **Plataforma de despliegue** | Docker, Kubernetes, AWS | Permite la escalabilidad y la gestión eficiente de contenedores, lo que es crucial para probar la resiliencia y escalabilidad del sistema bajo carga. |
+| **Bases de datos** | PostgreSQL | Base de datos relacional robusta y ampliamente usada para manejar datos estructurados de clientes, contratos y operaciones financieras. |
+| **Herramientas de análisis** | AWS Console | Se usan para monitorear el rendimiento del sistema, como los tiempos de respuesta, el uso de recursos y la salud de los microservicios bajo carga. |
+| **Librerías** | Celery, SQLAlchemy | Celery para gestionar las tareas asíncronas y SQLAlchemy para la interacción con las bases de datos. |
+| **Frameworks de desarrollo** | Flask | Flask es el principal framework ligero para el desarrollo de los microservicios debido a su flexibilidad y compatibilidad con otros componentes del sistema. |
+
+---
+
+### Distribución de Actividades
+
+| Integrante | Tareas a realizar | Esfuerzo Estimado (Horas) |
+|--------|-------------------|----------------------------|
+| David Salamanca | Configuración de entornos y contenedores Docker para despliegue de los microservicios | 6 |
+| Julio Cardenas  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
+| Julio Cardenas  | Configuración del sistema de monitoreo con AWS| 4 |
+| Diego Correa | Implementación del componente Voting en el servicio Receptor para validar la consistencia | 8 |
+| David Salamanca | Pruebas de recuperación automática de instancias defectuosas y failover | 5 |
+| Daniela Baez | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | 5 |
+| Daniela Baez | Documentación del experimento y conclusiones | 4 |
