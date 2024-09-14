@@ -2,23 +2,23 @@
 
 El experimento fue diseñado con docker para facilitar el despliegue y ejecución de todos los componentes.
 
-Paso a Paso:
-1. Usando git clone el repositorio:
+### **Paso a Paso:**
+### 1. Usando git clone el repositorio:
 ```git
 git clone https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8.git
 ```
 
-2. Seleccione el directorio "Experimento_Voting"
+### 2. Seleccione el directorio "Experimento_Voting"
 ```CMD
  cd Experimento_Voting
 ```
 
-3. Despliegue los contenedores de Docker
+### 3. Despliegue los contenedores de Docker
 ```CMD
 docker-compose up --build
 ```
 
-4. La aplicación se desplegara localmente en el puerto 5000, lo que nos permite empezar a enviar solicitudes HTTP:
+### 4. La aplicación se desplegara localmente en el puerto 5000, lo que nos permite empezar a enviar solicitudes HTTP:
 
 Enviando un requerimiento de tipo POST : http://localhost:5000/SolicitudFactura/{{$randomInt}} y con una configuration especifica del body podemos simular multiples comportamientos:
 
@@ -53,6 +53,12 @@ Enviando un requerimiento de tipo POST : http://localhost:5000/SolicitudFactura/
  ```JSON
  {
      "Comportamiento":"Falla GestorFacturacion1, GestorFacturacion2 y GestorFacturacion3"
+ }
+
+ * Simular el comportamiento Correcto del sistema
+ ```JSON
+ {
+     "Comportamiento":""
  }
  ```
 
