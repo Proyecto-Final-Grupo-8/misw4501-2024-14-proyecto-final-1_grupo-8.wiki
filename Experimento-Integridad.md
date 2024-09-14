@@ -20,3 +20,34 @@ docker-compose up --build
 
 4. La aplicación se desplegara localmente en el puerto 5000, lo que nos permite empezar a enviar solicitudes HTTP:
 
+
+6. Despliegue los contenedores de Docker
+```JSON
+
+# Simular el fallo en el Gestor de Facturación 1
+{
+    "Comportamiento":"Falla GestorFacturacion1"
+}
+
+# Simular el fallo en el Gestor de Facturación 1
+{
+    "Comportamiento":"Falla GestorFacturacion1"
+}
+
+# Simular el fallo en el Gestor de Facturación 1
+{
+    "Comportamiento":"Falla GestorFacturacion1"
+}
+
+# Simular el fallo en el Gestor de Facturación 1
+{
+    "Comportamiento":"Falla GestorFacturacion1"
+}
+
+# Simular el fallo en el Gestor de Facturación 1
+{
+    "Comportamiento":"Falla GestorFacturacion1"
+}
+
+
+```
