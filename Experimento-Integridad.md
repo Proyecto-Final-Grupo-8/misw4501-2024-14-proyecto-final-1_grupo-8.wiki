@@ -14,6 +14,9 @@ git clone https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8.
 ```
 
 3. Despliegue los contenedores de Docker
-```Docker
+```CMD
 docker-compose up --build
 ```
+
+4. La aplicación se desplegara localmente en el puerto 5000, lo que nos permite empezar a enviar solicitudes HTTP:
+
