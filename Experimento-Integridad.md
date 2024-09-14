@@ -54,7 +54,7 @@ Enviando un requerimiento de tipo POST : http://localhost:5000/SolicitudFactura/
  {
      "Comportamiento":"Falla GestorFacturacion1, GestorFacturacion2 y GestorFacturacion3"
  }
-
+ ```
  * Simular el comportamiento Correcto del sistema
  ```JSON
  {
