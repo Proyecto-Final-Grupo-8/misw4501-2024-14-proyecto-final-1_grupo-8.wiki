@@ -1,1 +1,7 @@
 ## Ejecución del Experimento
+
+El experimento fue diseñado con docker para facilitar el despliegue y ejecución de todos los componentes.
+
+Paso a Paso:
+1. Usando git clone el repositorio:
+´git clone https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8.git´
