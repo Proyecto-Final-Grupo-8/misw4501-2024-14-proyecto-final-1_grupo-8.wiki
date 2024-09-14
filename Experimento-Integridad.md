@@ -24,30 +24,29 @@ docker-compose up --build
 6. Despliegue los contenedores de Docker
 ```JSON
 
-# Simular el fallo en el Gestor de Facturación 1
+// Simular el fallo en el Gestor de Facturación 1
 {
     "Comportamiento":"Falla GestorFacturacion1"
 }
 
-# Simular el fallo en el Gestor de Facturación 1
+// Simular el fallo en el Gestor de Facturación 2
 {
-    "Comportamiento":"Falla GestorFacturacion1"
+    "Comportamiento":"Falla GestorFacturacion2"
 }
 
-# Simular el fallo en el Gestor de Facturación 1
+// Simular el fallo en el Gestor de Facturación 3
 {
-    "Comportamiento":"Falla GestorFacturacion1"
+    "Comportamiento":"Falla GestorFacturacion3"
 }
 
-# Simular el fallo en el Gestor de Facturación 1
+// Simular el fallo en varios  Gestores de Facturación
 {
-    "Comportamiento":"Falla GestorFacturacion1"
+    "Comportamiento":"Falla GestorFacturacion1 y GestorFacturacion2"
 }
 
-# Simular el fallo en el Gestor de Facturación 1
+// Simular el fallo en el todo el sistema
 {
-    "Comportamiento":"Falla GestorFacturacion1"
+    "Comportamiento":"Falla GestorFacturacion1, GestorFacturacion2 y GestorFacturacion3"
 }
-
 
 ```
