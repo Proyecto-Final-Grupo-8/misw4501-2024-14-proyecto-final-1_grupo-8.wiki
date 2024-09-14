@@ -9,4 +9,5 @@ git clone https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8.
 ```
 
 2. Seleccione el directorio "Experimento_Voting"
-``` cd Experimento_Voting
+```CMD
+ cd Experimento_Voting
