@@ -19,8 +19,7 @@ docker-compose up --build
 ```
 
 4. La aplicación se desplegara localmente en el puerto 5000, lo que nos permite empezar a enviar solicitudes HTTP:
-
- Enviando un requerimiento de tipo POST : http://localhost:5000/SolicitudFactura/{{$randomInt}} y con una configuration especifica del body podemos simular multiples comportamientos:
+Enviando un requerimiento de tipo POST : http://localhost:5000/SolicitudFactura/{{$randomInt}} y con una configuration especifica del body podemos simular multiples comportamientos:
 
  * Simular el fallo en el Gestor de Facturación 1
  ```JSON
