@@ -62,3 +62,19 @@ Enviando un requerimiento de tipo POST : http://localhost:5000/SolicitudFactura/
  }
  ```
 
+Para consultar que el sistema esta funcionando podemos enviar una solicitud de tipo GET: http://localhost:5000/
+ ```JSON
+{
+    "message": "API Funcionando"
+}
+ ```
+Pasar consultar el resultado del proceso de la colaSolicitudes, enviar una solicitud de tipo GET : http://localhost:5000/ConsultaTarea/<<id_Tarea>> utilizando el ID de la tarea recibido en la solicitud POST.
+ ```JSON
+{
+    "message": "Solicitud enviada",
+    "task_id": "70ff66ec-cd3d-43b5-80ed-8e4b9bcda162"
+}
+ ```
+
+
+
