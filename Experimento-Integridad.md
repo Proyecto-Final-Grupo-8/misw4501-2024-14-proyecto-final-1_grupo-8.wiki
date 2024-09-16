@@ -1,3 +1,5 @@
+> **Nota:** Todo el codigo correspondiente al experimento se encuentra en el repositorio.
+
 | Tareas a realizar | Estado |Comentario|
 |-------------------|----------------------------|---------------|
 | Configuración de entornos y contenedores Docker para despliegue de los microservicios | Completado |El sistema se encuentra ejecuntado sin problemas|
