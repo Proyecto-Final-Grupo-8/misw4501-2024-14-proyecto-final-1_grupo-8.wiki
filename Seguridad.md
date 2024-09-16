@@ -85,7 +85,7 @@ El servicio de autenticación verifica las credenciales del usuario, genera un J
 
 | Integrante | Tareas a realizar | Esfuerzo Estimado (Horas) |
 |--------|-------------------|----------------------------|
-| Julio Cardenas| Creacion de microservicios y base de datos | 8 |
+| Julio Cardenas | Creacion de microservicios y base de datos | 8 |
 | David Salamanca  | Desarrollo de scripts de prueba de carga utilizando JMeter | 5 |
 | Julio Cardenas  | Configurar despliegue en AWs con la imágenes de Docker de los microservicios | 4 |
 | Diego Correa | Pruebas de validacion de informacion y disponibilidad de los servicios | 8 |
