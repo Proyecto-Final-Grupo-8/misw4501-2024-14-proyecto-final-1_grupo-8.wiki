@@ -2,7 +2,7 @@
 |-------------------|----------------------------|---------------|
 | Configuración de entornos y contenedores Docker para despliegue de los microservicios | Completado |El sistema se encuentra ejecuntado sin problemas|
 | Implementación del componente Voting en el servicio Receptor para validar la consistencia | Completado |Se a completado y generado la lógica para inducir al fallo|
-| Pruebas de validación y comportamiento de las instancias| Completado | Se han pruebas básicas del comportamiento |
+| Pruebas de validación y comportamiento de las instancias| Completado | Se han creado pruebas básicas del comportamiento |
 | Desarrollo de scripts de prueba de carga utilizando JMeter | En desarrollo | |
 | Documentación del experimento y conclusiones | En desarrollo ||
 | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | En desarrollo ||
