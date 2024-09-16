@@ -1,5 +1,13 @@
 > **Nota:** Todo el codigo correspondiente al experimento se encuentra en el repositorio.
 
+## Analisis del experimento de Integridad
+
+Este experimento de arquitectura se centra en validar la consistencia y la capacidad de recuperación automática de un sistema de facturación distribuido, compuesto por microservicios desplegados en contenedores. El objetivo principal es garantizar que el sistema sea capaz de procesar solicitudes simultáneas de facturación de manera consistente a través de tres instancias de microservicios, utilizando un enfoque de votación. Este mecanismo de consenso compara los resultados de las instancias para detectar y suspender automáticamente aquellas que presenten fallos, evitando así la corrupción de datos. El sistema debe mantenerse operativo sin intervención manual, garantizando la integridad de los datos incluso en escenarios de carga alta.
+
+La hipótesis principal es que, bajo condiciones de carga significativa, el sistema será capaz de procesar todas las solicitudes de manera coherente y consistente, utilizando el componente de votación para detectar y suspender instancias defectuosas. Si el componente logra asegurar que las respuestas sean comparadas correctamente y las instancias con fallos se suspendan de manera automática, se confirmará que el enfoque de consenso es eficaz. Además, se espera que las instancias suspendidas se recuperen de manera proactiva sin comprometer el flujo general de operaciones, lo que demostraría la robustez del sistema frente a fallos.
+
+El enfoque de recuperación automática es otro pilar clave del experimento. El sistema debe ser capaz de suspender y recuperar instancias defectuosas sin que esto afecte su operatividad. Esto implica que las instancias defectuosas se detectan, se ponen en mantenimiento y se recuperan sin intervención manual, asegurando que el sistema mantenga su disponibilidad y consistencia. Si este proceso se lleva a cabo de manera fluida, se validará que la arquitectura es adecuada para entornos críticos donde la consistencia de los datos y la alta disponibilidad son esenciales.
+
 | Tareas a realizar | Estado |Comentario|
 |-------------------|----------------------------|---------------|
 | Configuración de entornos y contenedores Docker para despliegue de los microservicios | Completado |El sistema se encuentra ejecuntado sin problemas|
