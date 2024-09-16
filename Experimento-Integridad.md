@@ -76,5 +76,14 @@ Pasar consultar el resultado del proceso de la colaSolicitudes, enviar una solic
 }
  ```
 
+## Pruebas del sistema
 
+Actualmente se continua trabajando en la configuración de las pruebas que nos permita poner a prueba la hipótesis planteada
 
+## Recopilación de Datos
+
+A la espera de los resultado de las pruebas
+
+## Conclusiones
+
+A la espera de los resultado de las pruebas
