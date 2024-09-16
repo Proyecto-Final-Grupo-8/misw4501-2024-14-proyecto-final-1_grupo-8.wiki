@@ -8,6 +8,8 @@ La hipótesis principal es que, bajo condiciones de carga significativa, el sist
 
 El enfoque de recuperación automática es otro pilar clave del experimento. El sistema debe ser capaz de suspender y recuperar instancias defectuosas sin que esto afecte su operatividad. Esto implica que las instancias defectuosas se detectan, se ponen en mantenimiento y se recuperan sin intervención manual, asegurando que el sistema mantenga su disponibilidad y consistencia. Si este proceso se lleva a cabo de manera fluida, se validará que la arquitectura es adecuada para entornos críticos donde la consistencia de los datos y la alta disponibilidad son esenciales.
 
+Este experimento también busca probar la resiliencia del sistema bajo condiciones de carga alta, como las que se pueden experimentar al final de cada mes durante el proceso de facturación. Se espera que, al distribuir las solicitudes de facturación entre tres instancias, el sistema pueda manejar grandes volúmenes de solicitudes sin interrupciones ni pérdida de datos. La arquitectura de microservicios, apoyada en contenedores y mecanismos de consenso, debe permitir una recuperación rápida ante fallos y garantizar que la consistencia de los datos se mantenga en todo momento.
+
 | Tareas a realizar | Estado |Comentario|
 |-------------------|----------------------------|---------------|
 | Configuración de entornos y contenedores Docker para despliegue de los microservicios | Completado |El sistema se encuentra ejecuntado sin problemas|
