@@ -1,3 +1,12 @@
+| Tareas a realizar | Estado |
+|-------------------|----------------------------|
+| Configuración de entornos y contenedores Docker para despliegue de los microservicios | Completado |
+| Implementación del componente Voting en el servicio Receptor para validar la consistencia | Completado |
+| Pruebas de recuperación automática de instancias defectuosas y failover | Completado |
+| Desarrollo de scripts de prueba de carga utilizando JMeter | En desarrollo |
+| Documentación del experimento y conclusiones | En desarrollo |
+| Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | En desarrollo |
+
 ## Ejecución del Experimento
 
 El experimento fue diseñado con docker para facilitar el despliegue y ejecución de todos los componentes.
