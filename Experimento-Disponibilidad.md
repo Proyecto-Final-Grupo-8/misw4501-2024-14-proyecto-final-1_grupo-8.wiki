@@ -1,4 +1,12 @@
 > **Nota:** Todo el codigo correspondiente al experimento se encuentra en el repositorio.
+## Analisis del experimento
+El experimento de disponibilidad busca garantizar que el sistema de gestión de incidentes mantenga alta disponibilidad y recuperación automática en caso de fallos. El objetivo principal es asegurar que, ante cualquier problema con una instancia del microservicio Gestor de Incidentes, las solicitudes se redirijan automáticamente a otra instancia activa en menos de un minuto. Este experimento se centra en mantener la resiliencia del sistema, distribuyendo las solicitudes entre varias instancias redundantes, y asegurando que los usuarios no experimenten interrupciones en el servicio, ni pérdida de datos.
+
+La arquitectura está diseñada con un API Gateway como punto de entrada central, encargado de recibir y redirigir las solicitudes a los microservicios correspondientes, como el Gestor de Incidentes. Para evitar sobrecargas o pérdida de solicitudes, se emplea una Cola de Incidentes, que permite almacenar temporalmente las solicitudes hasta que puedan ser procesadas por el servicio. Además, se utiliza un Monitor conectado a un Balanceador de Carga. El Monitor realiza chequeos constantes de la salud de los microservicios, y en caso de fallo, notifica al Balanceador de Carga para redirigir automáticamente las solicitudes a otra instancia disponible, asegurando así una recuperación rápida y manteniendo la continuidad del servicio.
+
+Este enfoque depende de la redundancia de las instancias del Gestor de Incidentes, con tres instancias desplegadas en contenedores independientes. En caso de fallo de una instancia, las demás pueden continuar operando, procesando las solicitudes redirigidas por el Balanceador de Carga, sin afectar a los usuarios. La arquitectura también está diseñada para estar desplegada en la nube, lo que permite una escalabilidad flexible y la gestión eficiente de los recursos.
+
+El experimento pretende validar que, en caso de fallo, el sistema pueda detectar el problema y redirigir las solicitudes a otra instancia en menos de un minuto. Esto incluye medir el tiempo de respuesta del Monitor para detectar fallos y la eficiencia del Balanceador de Carga para redistribuir las solicitudes. Se espera que el sistema mantenga una alta disponibilidad, incluso en condiciones de alta carga, cumpliendo con los requisitos de tiempo de recuperación sin pérdida de datos ni interrupciones visibles para los usuarios.
 
 
 ### Distribución de Actividades
