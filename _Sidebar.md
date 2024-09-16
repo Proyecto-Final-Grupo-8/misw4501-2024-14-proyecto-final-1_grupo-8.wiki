@@ -46,6 +46,7 @@
   <summary>Semana 6</summary>
 
   - [Experimento Integridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Experimento-Integridad)
+  - [Experimento Seguridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Experimento-Seguridad)
 
 
 </details>
