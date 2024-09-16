@@ -48,7 +48,8 @@
   - [Experimento Integridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Experimento-Integridad)
   - [Experimento Seguridad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Experimento-Seguridad)
   - [Experimento Disponibilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Experimento-Disponibilidad)
-
+  - [Prototipo versión web](https://www.figma.com/proto/bjdnrmLATJPaGxX1EOUM1Q/Proyecto-Final-Mockups?node-id=1-2&t=SDOS8LCELIUL6kdI-1)
+  - [Prototipo versión mobil](https://www.figma.com/proto/bjdnrmLATJPaGxX1EOUM1Q/Proyecto-Final-Mockups?node-id=49-4050&t=ILL5RvIc18d9d2kB-1)
 
 </details>
 
