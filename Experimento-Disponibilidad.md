@@ -23,7 +23,7 @@ El experimento pretende validar que, en caso de fallo, el sistema pueda detectar
 ### Video Explicacion del experimento:
 https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/ES59ctVu6UxLjjndELgMWigBJfljeW7qs_hujz_9x6_WdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=dmsOej
 
-### Prueba # 1 experimento:
+### Prueba # 1:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
 - Estado del sistema: Funcionamiento normal, las 3 Instancias funcionando correctamente.
 
@@ -32,7 +32,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/98a46922-23cb-410e-9047-1463e6b01775)
 ![image](https://github.com/user-attachments/assets/a03cb511-b30a-4243-89f0-89fbf2338b28)
 
-### Prueba # 2 experimento:
+### Prueba # 2:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
 - Estado del sistema: Funcionamiento fallando, 1 instancia falla, 2 Instancias funcionando correctamente.
 
