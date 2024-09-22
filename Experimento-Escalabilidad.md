@@ -34,15 +34,16 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 
 
 ### Prueba # 2:
-- Simulación de estrés del sistema usando JMeter: 200.000 solicitudes.
+- Simulación de estrés del sistema usando JMeter: 20.000 solicitudes por Minuto
 - Estado del sistema: Funcionamiento normal.
 
-![image](https://github.com/user-attachments/assets/c05bb80a-aaa6-476f-aee0-e1f88454f5d9)
-<img width="771" alt="image" src="https://github.com/user-attachments/assets/1bec6342-6d56-45c0-8507-50b61fd63ed8">
-<img width="770" alt="image" src="https://github.com/user-attachments/assets/0005447a-0d27-4223-aec8-4cdcc55779bb">
-![image](https://github.com/user-attachments/assets/6d48405a-5a75-4d57-be11-ca786cb1d017)
-<img width="835" alt="image" src="https://github.com/user-attachments/assets/7803a118-e089-4d56-85c3-75c0b36f1281">
-<img width="832" alt="image" src="https://github.com/user-attachments/assets/7b178577-517c-4eed-b541-8ae67b8c928a">
+![image](https://github.com/user-attachments/assets/88e730d7-30b2-45e8-a947-1c569a99c095)
+![image](https://github.com/user-attachments/assets/81cb52a1-fd19-4ebd-904c-a109d7e7f2ee)
+![image](https://github.com/user-attachments/assets/b7aa109f-59f6-4e74-83b7-4e7aa9a26b2e)
+![image](https://github.com/user-attachments/assets/088105fb-eda3-45b9-a897-572796039631)
+![image](https://github.com/user-attachments/assets/b18eed42-c7c4-4227-bde5-12ef49332649)
+![image](https://github.com/user-attachments/assets/1f4434e2-28bb-4363-b663-2e61ccd69137)
+
 
 ### Prueba # 3:
 - Simulación de estrés del sistema usando JMeter: 40.000 solicitudes por Minuto
