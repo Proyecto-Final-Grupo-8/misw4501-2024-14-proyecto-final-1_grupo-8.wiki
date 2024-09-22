@@ -50,10 +50,10 @@ Resultados:
 ![image](https://github.com/user-attachments/assets/69394bff-ce46-4732-a50e-bbf14246f462)
 
 Resultados:
-Tiempo promedio de respuesta aumenta (~203 ms), con una mayor variabilidad (GET: 149.25 ms, POST: 134.29 ms).
-Throughput disminuye (~450.2 solicitudes/segundo).
-No se reportan errores, lo que indica que el sistema sigue respondiendo bien a la carga.
-Conclusión: El sistema maneja el fallo de una instancia con una leve degradación del rendimiento, pero sigue operando dentro de márgenes aceptables. El balanceador de carga redistribuye efectivamente las solicitudes entre las instancias restantes.
+* Tiempo promedio de respuesta aumenta (~203 ms), con una mayor variabilidad (GET: 149.25 ms, POST: 134.29 ms).
+* Throughput disminuye (~450.2 solicitudes/segundo).
+* No se reportan errores, lo que indica que el sistema sigue respondiendo bien a la carga.
+* Conclusión: El sistema maneja el fallo de una instancia con una leve degradación del rendimiento, pero sigue operando dentro de márgenes aceptables. El balanceador de carga redistribuye efectivamente las solicitudes entre las instancias restantes.
 
 ### Prueba # 3:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
