@@ -70,7 +70,7 @@ Resultados
 * Comportamiento del sistema: Se activó el autoescalado al superar el umbral de CPU en las instancias, logrando generar hasta 2 nuevas instancias para mantener el rendimiento.
 
 
-Conclusiones
+## Conclusiones
 
 El sistema ha demostrado ser robusto y escalable, manejando cargas mayores de las previstas inicialmente. La hipótesis se valida en su mayoría, pero se identifican oportunidades de mejora en el manejo de cargas extremas y la configuración del autoescalado para mantener tiempos de respuesta óptimos a medida que aumenta el tráfico.
 
@@ -80,7 +80,7 @@ A medida que se incrementa la carga (10,000 y 20,000 solicitudes por minuto), el
 
 El sistema logró activar el auto-escalado de manera eficiente, aunque es posible que bajo cargas más extremas sea necesario ajustar los parámetros de escalado o aumentar el número máximo de instancias permitidas para garantizar la estabilidad y tiempos de respuesta dentro del rango ideal.
 
-Cambios a la arquitectura:
+### Cambios a la arquitectura:
 La arquitectura actual propone partir de una unica instancia y realizar el auto escalado, este proceso tarda al rededor de 1 minuto, lo que puede llegar a generar fallos de respuesta durante el despliegue, se propone aprovechar que los recursos seleccionado superan la capacidad esperada para disminuirlos reduciendo costos o dando la posibilidad a provisionar inicialmente 2 instancias mejorando el performance.
 
 
