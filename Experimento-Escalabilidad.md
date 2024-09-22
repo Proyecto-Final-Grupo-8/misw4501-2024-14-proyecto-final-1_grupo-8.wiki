@@ -26,11 +26,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 - Estado del sistema: Funcionamiento normal.
 
 ![image](https://github.com/user-attachments/assets/e0d7cc9f-af4f-4d67-9a33-90629b44a280)
-![image](https://github.com/user-attachments/assets/c56dc7f0-07fb-4df7-9028-e17db6195102)
-![image](https://github.com/user-attachments/assets/92b7010f-925a-40b8-bcf8-2f03d566bf37)
-![image](https://github.com/user-attachments/assets/23374c63-32e5-4108-84c1-ae0ccc5b4805)
-![image](https://github.com/user-attachments/assets/acc337e0-0cda-480b-b3b5-697d91ac7bff)
-![image](https://github.com/user-attachments/assets/e0cdb6ba-8be5-474d-a891-a74a1cba419d)
+
 
 ### Prueba # 2:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
