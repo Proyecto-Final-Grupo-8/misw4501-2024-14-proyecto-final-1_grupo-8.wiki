@@ -73,15 +73,14 @@ Resultados:
 
 ### Conclusion del experimento:
 
-La arquitectura refuerza parcialmente la hipótesis:
+Las pruebas confirman que el sistema puede redirigir automáticamente las solicitudes a las instancias activas restantes en caso de fallos parciales, manteniendo la alta disponibilidad. En todas las pruebas, el sistema no registró errores en el procesamiento de las solicitudes, lo que valida que las solicitudes se procesan sin pérdida de datos, incluso cuando una o dos instancias fallan.
 
-Las pruebas 1, 2 y 3 validan que el sistema es capaz de redirigir automáticamente las solicitudes en caso de fallo de una o dos instancias, cumpliendo el objetivo de alta disponibilidad. El sistema demostró capacidad de recuperación y mantuvo la continuidad del servicio sin interrupciones perceptibles para el usuario final.
+El sistema demuestra que puede cumplir con el tiempo de recuperación de menos de un minuto cuando una o dos instancias fallan, ya que el balanceador de carga y el monitor redirigen eficientemente las solicitudes. No obstante, los tiempos de respuesta se incrementan a medida que se reduce el número de instancias disponibles, lo que afecta la experiencia del usuario en situaciones de fallo parcial.
 
-Sin embargo, en la prueba 4, donde todas las instancias fallan, el sistema no logra cumplir completamente la hipótesis. Si bien el throughput se mantiene en niveles aceptables, el alto porcentaje de errores y la sobrecarga de la CPU indican que la arquitectura no puede manejar un fallo total del sistema sin pérdida de datos.
+A medida que las instancias fallan, el rendimiento global del sistema (throughput y latencia) se ve afectado de forma proporcional. En la prueba 3, con una sola instancia activa, el throughput se reduce significativamente y los tiempos de respuesta aumentan casi al doble. Esto refuerza la importancia de contar con redundancia en las instancias para garantizar un rendimiento aceptable.
 
-Las pruebas muestran que el tiempo de redirección y recuperación es generalmente rápido, pero la capacidad de responder en menos de un minuto no es totalmente consistente bajo cargas extremas y múltiples fallos. Las pruebas 2 y 3 revelan un aumento en el tiempo de respuesta y un deterioro en el throughput a medida que fallan más instancias, lo que afecta la experiencia del usuario.
+El sistema es resiliente frente a la pérdida de una o dos instancias. El balanceo de carga cumple su función de redirigir las solicitudes de forma eficiente y sin intervención manual, lo que asegura la continuidad del servicio.
 
-La redundancia de instancias funciona bien hasta el fallo de dos instancias. Sin embargo, un fallo total del sistema compromete gravemente la capacidad de recuperación, como se vio en la prueba 4. Esto sugiere que la estrategia actual de redundancia es insuficiente en casos de fallos masivos.
+En las pruebas 2 y 3, el incremento en los tiempos de respuesta se debe principalmente a la reducción de la capacidad de procesamiento disponible. Sin embargo, el sistema sigue procesando todas las solicitudes correctamente.
 
-El balanceo de carga y el autoescalado requieren mejoras:
-Aunque el balanceo de carga redirigió las solicitudes correctamente en las primeras pruebas, la recuperación en la prueba 4 no fue completamente eficiente. El sistema alcanzó límites críticos de CPU y falló en gestionar la carga después de que todas las instancias del Gestor de Incidentes fallaran. Es recomendable ajustar los umbrales de autoescalado y mejorar la capacidad del balanceador para manejar fallos masivos.
+El experimento confirma que el sistema es capaz de cumplir con la hipótesis de alta disponibilidad en situaciones de fallo parcial, validando que las solicitudes son redirigidas correctamente y procesadas sin pérdida de datos. El balanceo de carga, la redundancia de instancias y la capacidad de recuperación automática del sistema son efectivas en casos de fallos de una o dos instancias. 
