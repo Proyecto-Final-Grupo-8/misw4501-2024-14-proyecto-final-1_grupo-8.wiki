@@ -1,0 +1,18 @@
+> **Nota:** Todo el codigo correspondiente al experimento se encuentra en el repositorio.
+## Analisis del experimento
+Este experimento tiene como objetivo evaluar la capacidad del sistema de llamadas para manejar grandes volúmenes de tráfico sin comprometer su rendimiento. El sistema se basa en una arquitectura de microservicios, un balanceador de carga y un mecanismo de autoescalado que permite el crecimiento horizontal en función de la demanda.
+
+Además de verificar que el sistema puede mantener su rendimiento durante picos de tráfico, el experimento busca determinar los límites exactos que disparan el autoescalado y generan nuevas instancias. Esto ayudará a identificar cuántas instancias adicionales son necesarias para mantener un rendimiento óptimo en situaciones de alta demanda.
+
+Hipótesis: El sistema es capaz de gestionar hasta 5000 consultas por minuto, manteniendo un tiempo de respuesta inferior a 3 segundos. El balanceador de carga distribuirá eficazmente las solicitudes entre las instancias del servicio de llamadas, mientras que el autoescalado se activará automáticamente para generar nuevas instancias en función de la carga.
+
+### Distribución de Actividades
+
+| Tareas a realizar | Esfuerzo Estimado (Horas) |
+-------------------|----------------------------|
+| Creacion de microservicios y base de datos | Completado|
+| Configurar despliegue en AWs con la imágenes de Docker de los microservicios | Completado |
+| Desarrollo de scripts de prueba de carga utilizando JMeter | Completado |
+| Pruebas de validacion de informacion y disponibilidad de los servicios | Completado |
+| Documentación del experimento y conclusiones | Completado |
+| Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | Completado |
