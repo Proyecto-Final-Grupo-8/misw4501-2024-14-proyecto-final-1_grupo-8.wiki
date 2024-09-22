@@ -25,10 +25,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 - Estado del sistema: Funcionamiento normal.
 
 ![image](https://github.com/user-attachments/assets/e0d7cc9f-af4f-4d67-9a33-90629b44a280)
-<img width="771" alt="image" src="https://github.com/user-attachments/assets/c56dc7f0-07fb-4df7-9028-e17db6195102">
-<img width="766" alt="image" src="https://github.com/user-attachments/assets/92b7010f-925a-40b8-bcf8-2f03d566bf37">
+![image](https://github.com/user-attachments/assets/c56dc7f0-07fb-4df7-9028-e17db6195102)
+![image](https://github.com/user-attachments/assets/92b7010f-925a-40b8-bcf8-2f03d566bf37)
 ![image](https://github.com/user-attachments/assets/23374c63-32e5-4108-84c1-ae0ccc5b4805)
 ![image](https://github.com/user-attachments/assets/acc337e0-0cda-480b-b3b5-697d91ac7bff)
-<img width="835" alt="image" src="https://github.com/user-attachments/assets/c57d8431-2cda-4449-a59f-f4ce9ec6ad42">
+![image](https://github.com/user-attachments/assets/c57d8431-2cda-4449-a59f-f4ce9ec6ad42)
 
 
