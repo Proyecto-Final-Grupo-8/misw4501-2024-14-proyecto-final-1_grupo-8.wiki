@@ -52,7 +52,7 @@ Resultados:
 Resultados:
 * Tiempos de respuesta: Se mantuvieron dentro de un rango aceptable (92-101 milisegundos), mostrando que el sistema seguía gestionando eficientemente un mayor volumen de tráfico.
 * Uso de recursos: El uso de CPU aumentó significativamente, pero no se alcanzó el umbral del 90% en las instancias existentes, por lo que no se activaron nuevas instancias.
-* Comportamiento del sistema: El sistema siguió operando normalmente sin necesidad de escalar. El balanceador de carga mantuvo un throughput adecuado.
+* Comportamiento del sistema: El sistema siguió operando normalmente, alcanza a lanzar una instancia adicional pero por el tiempo de respuesta no hace uso de ella. El balanceador de carga mantuvo un throughput adecuado.
 
 ### Prueba # 3:
 - Simulación de estrés del sistema usando JMeter: 20.000 solicitudes por Minuto
@@ -68,6 +68,20 @@ Resultados
 * Tiempos de respuesta: Los tiempos medios aumentaron, alcanzando hasta 1588 milisegundos para solicitudes GET, pero permaneciendo dentro del rango aceptable (< 3 segundos).
 * Uso de recursos: El uso de CPU llegó a picos cercanos al 99.8%, lo que activó el autoescalado. Se generaron nuevas instancias, aunque la simulación alcanzó sus límites antes de activar todas las instancias esperadas.
 * Comportamiento del sistema: Se activó el autoescalado al superar el umbral de CPU en las instancias, logrando generar hasta 2 nuevas instancias para mantener el rendimiento.
+
+
+Conclusiones
+
+El sistema ha demostrado ser robusto y escalable, manejando cargas mayores de las previstas inicialmente. La hipótesis se valida en su mayoría, pero se identifican oportunidades de mejora en el manejo de cargas extremas y la configuración del autoescalado para mantener tiempos de respuesta óptimos a medida que aumenta el tráfico.
+
+El sistema es capaz de manejar 5000 solicitudes por minuto con tiempos de respuesta muy por debajo del umbral de 3 segundos, validando la hipótesis para esta carga específica.
+
+A medida que se incrementa la carga (10,000 y 20,000 solicitudes por minuto), el sistema sigue funcionando dentro de los parámetros esperados, aunque con tiempos de respuesta más elevados. El auto-escalado se activó correctamente cuando el uso de CPU superó el 90%, aunque en la prueba final no se alcanzaron las 3 nuevas instancias en su totalidad.
+
+El sistema logró activar el auto-escalado de manera eficiente, aunque es posible que bajo cargas más extremas sea necesario ajustar los parámetros de escalado o aumentar el número máximo de instancias permitidas para garantizar la estabilidad y tiempos de respuesta dentro del rango ideal.
+
+Cambios a la arquitectura:
+La arquitectura actual propone partir de una unica instancia y realizar el auto escalado, este proceso tarda al rededor de 1 minuto, lo que puede llegar a generar fallos de respuesta durante el despliegue, se propone aprovechar que los recursos seleccionado superan la capacidad esperada para disminuirlos reduciendo costos o dando la posibilidad a provisionar inicialmente 2 instancias mejorando el performance.
 
 
 
