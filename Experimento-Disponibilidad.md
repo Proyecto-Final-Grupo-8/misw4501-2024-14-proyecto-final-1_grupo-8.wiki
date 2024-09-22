@@ -33,10 +33,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/a03cb511-b30a-4243-89f0-89fbf2338b28)
 
 Resultados:
-Tiempo promedio de respuesta estable (~134 ms).
-Desviación estándar controlada, con una variabilidad aceptable en los tiempos de respuesta (GET: 128.47 ms, POST: 98.50 ms).
-Throughput alto (668.5 solicitudes/segundo), con 0% de errores.
-Conclusión: El sistema muestra un desempeño óptimo con todas las instancias activas, procesando la carga con latencias bajas y sin errores. Esto valida la eficiencia de la arquitectura cuando está completamente operativa.
+* Tiempo promedio de respuesta estable (~134 ms).
+* Desviación estándar controlada, con una variabilidad aceptable en los tiempos de respuesta (GET: 128.47 ms, POST: 98.50 ms).
+* Throughput alto (668.5 solicitudes/segundo), con 0% de errores.
+* Conclusión: El sistema muestra un desempeño óptimo con todas las instancias activas, procesando la carga con latencias bajas y sin errores. Esto valida la eficiencia de la arquitectura cuando está completamente operativa.
 
 
 ### Prueba # 2:
