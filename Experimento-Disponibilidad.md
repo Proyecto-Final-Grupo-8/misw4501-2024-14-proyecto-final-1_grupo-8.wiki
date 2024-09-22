@@ -19,3 +19,10 @@ El experimento pretende validar que, en caso de fallo, el sistema pueda detectar
 | Pruebas de validacion de informacion y disponibilidad de los servicios | Completado |
 | Documentación del experimento y conclusiones | Completado |
 | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | Completado |
+
+### Video Explicacion del experimento:
+https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/ES59ctVu6UxLjjndELgMWigBJfljeW7qs_hujz_9x6_WdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=dmsOej
+
+### Prueba # 1 experimento:
+- Simulación de estrés del sistema usando JMeter: 100 usuarios interactuando con 2 endpoints, 500 veces para un total de 100.000 solicitudes.
+- Estado del sistema: Funcionamiento normal, las 3 Instancias funcionando correctamente.
