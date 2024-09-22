@@ -28,4 +28,6 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 - Estado del sistema: Funcionamiento normal, las 3 Instancias funcionando correctamente.
 
 ![image](https://github.com/user-attachments/assets/6b2ca5df-03f4-4279-8ddb-bad9e9840416)
+![image](https://github.com/user-attachments/assets/9c974957-2cdb-477e-8a69-b6df54463ec1)
+![image](https://github.com/user-attachments/assets/98a46922-23cb-410e-9047-1463e6b01775)
 ![image](https://github.com/user-attachments/assets/a03cb511-b30a-4243-89f0-89fbf2338b28)
