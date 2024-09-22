@@ -42,6 +42,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/0005447a-0d27-4223-aec8-4cdcc55779bb">
 ![image](https://github.com/user-attachments/assets/6d48405a-5a75-4d57-be11-ca786cb1d017)
 <img width="835" alt="image" src="https://github.com/user-attachments/assets/7803a118-e089-4d56-85c3-75c0b36f1281">
+<img width="832" alt="image" src="https://github.com/user-attachments/assets/7b178577-517c-4eed-b541-8ae67b8c928a">
 
 
 
