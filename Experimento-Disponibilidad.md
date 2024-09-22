@@ -65,11 +65,11 @@ Conclusión: El sistema maneja el fallo de una instancia con una leve degradaci�
 ![image](https://github.com/user-attachments/assets/faf04027-388e-4b68-afe9-8d921a0fcf5d)
 
 Resultados:
-El tiempo de respuesta se incrementa notablemente (GET: 247 ms, POST: 254 ms).
-Mayor variabilidad en tiempos de respuesta (GET: 203.04 ms, POST: 170.67 ms).
-Throughput significativamente más bajo (~372.7 solicitudes/segundo).
-La instancia restante muestra signos de sobrecarga, pero el sistema aún procesa las solicitudes sin errores.
-Conclusión: Aunque el sistema puede funcionar con una sola instancia, la capacidad de procesamiento se reduce drásticamente, lo que resulta en tiempos de respuesta más altos y un throughput bajo. La arquitectura es resiliente, pero la pérdida de dos instancias afecta visiblemente el rendimiento.
+* El tiempo de respuesta se incrementa notablemente (GET: 247 ms, POST: 254 ms).
+* Mayor variabilidad en tiempos de respuesta (GET: 203.04 ms, POST: 170.67 ms).
+* Throughput significativamente más bajo (~372.7 solicitudes/segundo).
+* La instancia restante muestra signos de sobrecarga, pero el sistema aún procesa las solicitudes sin errores.
+* Conclusión: Aunque el sistema puede funcionar con una sola instancia, la capacidad de procesamiento se reduce drásticamente, lo que resulta en tiempos de respuesta más altos y un throughput bajo. La arquitectura es resiliente, pero la pérdida de dos instancias afecta visiblemente el rendimiento.
 
 ### Prueba # 4:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
@@ -81,12 +81,12 @@ Conclusión: Aunque el sistema puede funcionar con una sola instancia, la capaci
 ![image](https://github.com/user-attachments/assets/edd15719-f9c0-45dc-949d-b12b505aa2e9)
 
 Resultados:
-Tiempo promedio de respuesta: GET: 167 ms, POST: 176 ms.
-Alta desviación estándar, con variaciones significativas en los tiempos de respuesta (~152 ms).
-Alto porcentaje de errores (~9.57%).
-La CPU alcanza niveles críticos (~99.7%), con caídas frecuentes, lo que muestra que el sistema está luchando por recuperarse.
+* Tiempo promedio de respuesta: GET: 167 ms, POST: 176 ms.
+* Alta desviación estándar, con variaciones significativas en los tiempos de respuesta (~152 ms).
+* Alto porcentaje de errores (~9.57%).
+* La CPU alcanza niveles críticos (~99.7%), con caídas frecuentes, lo que muestra que el sistema está luchando por recuperarse.
 
-Conclusion del experimento:
+### Conclusion del experimento:
 
 La arquitectura refuerza parcialmente la hipótesis:
 
