@@ -36,10 +36,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
 - Estado del sistema: Funcionamiento fallando, 1 instancia falla, 2 Instancias funcionando correctamente.
 
-<img width="958" alt="image" src="https://github.com/user-attachments/assets/f78c498e-ab6e-47c6-a486-0d75d29d3450">
-<img width="835" alt="image" src="https://github.com/user-attachments/assets/d1a35abd-6c6d-49a4-bff5-aa7d1a362314">
-<img width="779" alt="image" src="https://github.com/user-attachments/assets/89c8ce9d-9d94-4659-bbb1-9ac63565bbfa">
-<img width="767" alt="image" src="https://github.com/user-attachments/assets/e6a103ce-8bde-475e-ba54-9c627d06a2a7">
-<img width="922" alt="image" src="https://github.com/user-attachments/assets/80f390b8-d50e-4660-8a5d-02e4cf1d60f1">
+![image](https://github.com/user-attachments/assets/f78c498e-ab6e-47c6-a486-0d75d29d3450)
+![image](https://github.com/user-attachments/assets/d1a35abd-6c6d-49a4-bff5-aa7d1a362314)
+![image](https://github.com/user-attachments/assets/89c8ce9d-9d94-4659-bbb1-9ac63565bbfa)
+![image](https://github.com/user-attachments/assets/e6a103ce-8bde-475e-ba54-9c627d06a2a7)
+![image](https://github.com/user-attachments/assets/80f390b8-d50e-4660-8a5d-02e4cf1d60f1)
 
 
