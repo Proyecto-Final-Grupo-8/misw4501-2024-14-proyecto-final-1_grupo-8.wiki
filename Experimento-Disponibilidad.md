@@ -31,3 +31,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/9c974957-2cdb-477e-8a69-b6df54463ec1)
 ![image](https://github.com/user-attachments/assets/98a46922-23cb-410e-9047-1463e6b01775)
 ![image](https://github.com/user-attachments/assets/a03cb511-b30a-4243-89f0-89fbf2338b28)
+
+### Prueba # 2 experimento:
+- Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
+- Estado del sistema: Funcionamiento fallando, 1 instancia falla, 2 Instancias funcionando correctamente.
