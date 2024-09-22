@@ -26,6 +26,12 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 - Simulación de estrés del sistema usando JMeter: 5.000 solicitudes por Minuto
 - Estado del sistema: Funcionamiento normal.
 
+![image](https://github.com/user-attachments/assets/d43518f0-e007-42bd-ae22-a7732ab3fda5)
+![image](https://github.com/user-attachments/assets/59f71936-af2c-422f-a975-5e394a1d5903)
+![image](https://github.com/user-attachments/assets/8dd32e7d-b38f-4887-a893-dc6439f8c9be)
+![image](https://github.com/user-attachments/assets/ac7c6f75-a59f-46b2-96ee-ba93e5f6ade4)
+![image](https://github.com/user-attachments/assets/ae7c778a-728b-405f-bf64-4bd840824d8e)
+
 
 
 
