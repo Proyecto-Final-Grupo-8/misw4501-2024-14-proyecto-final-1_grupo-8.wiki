@@ -32,6 +32,13 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/98a46922-23cb-410e-9047-1463e6b01775)
 ![image](https://github.com/user-attachments/assets/a03cb511-b30a-4243-89f0-89fbf2338b28)
 
+Resultados:
+Tiempo promedio de respuesta estable (~134 ms).
+Desviación estándar controlada, con una variabilidad aceptable en los tiempos de respuesta (GET: 128.47 ms, POST: 98.50 ms).
+Throughput alto (668.5 solicitudes/segundo), con 0% de errores.
+Conclusión: El sistema muestra un desempeño óptimo con todas las instancias activas, procesando la carga con latencias bajas y sin errores. Esto valida la eficiencia de la arquitectura cuando está completamente operativa.
+
+
 ### Prueba # 2:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
 - Estado del sistema: Funcionamiento fallando, 1 instancia falla, 2 Instancias funcionando correctamente.
@@ -42,6 +49,11 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/d1a35abd-6c6d-49a4-bff5-aa7d1a362314)
 ![image](https://github.com/user-attachments/assets/69394bff-ce46-4732-a50e-bbf14246f462)
 
+Resultados:
+Tiempo promedio de respuesta aumenta (~203 ms), con una mayor variabilidad (GET: 149.25 ms, POST: 134.29 ms).
+Throughput disminuye (~450.2 solicitudes/segundo).
+No se reportan errores, lo que indica que el sistema sigue respondiendo bien a la carga.
+Conclusión: El sistema maneja el fallo de una instancia con una leve degradación del rendimiento, pero sigue operando dentro de márgenes aceptables. El balanceador de carga redistribuye efectivamente las solicitudes entre las instancias restantes.
 
 ### Prueba # 3:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
@@ -52,6 +64,12 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/20ef8fdb-da37-45f3-8053-e6b186e1ba54)
 ![image](https://github.com/user-attachments/assets/faf04027-388e-4b68-afe9-8d921a0fcf5d)
 
+Resultados:
+El tiempo de respuesta se incrementa notablemente (GET: 247 ms, POST: 254 ms).
+Mayor variabilidad en tiempos de respuesta (GET: 203.04 ms, POST: 170.67 ms).
+Throughput significativamente más bajo (~372.7 solicitudes/segundo).
+La instancia restante muestra signos de sobrecarga, pero el sistema aún procesa las solicitudes sin errores.
+Conclusión: Aunque el sistema puede funcionar con una sola instancia, la capacidad de procesamiento se reduce drásticamente, lo que resulta en tiempos de respuesta más altos y un throughput bajo. La arquitectura es resiliente, pero la pérdida de dos instancias afecta visiblemente el rendimiento.
 
 ### Prueba # 4:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
@@ -62,3 +80,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/8599cc61-09ed-450c-baa3-f3f89425b836)
 ![image](https://github.com/user-attachments/assets/edd15719-f9c0-45dc-949d-b12b505aa2e9)
 
+Resultados:
+Tiempo promedio de respuesta: GET: 167 ms, POST: 176 ms.
+Alta desviación estándar, con variaciones significativas en los tiempos de respuesta (~152 ms).
+Alto porcentaje de errores (~9.57%).
+La CPU alcanza niveles críticos (~99.7%), con caídas frecuentes, lo que muestra que el sistema está luchando por recuperarse.
+
+Conclusion del experimento
