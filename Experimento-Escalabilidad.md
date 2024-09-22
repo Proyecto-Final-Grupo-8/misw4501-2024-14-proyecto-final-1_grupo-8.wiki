@@ -4,7 +4,8 @@ Este experimento tiene como objetivo evaluar la capacidad del sistema de llamada
 
 Además de verificar que el sistema puede mantener su rendimiento durante picos de tráfico, el experimento busca determinar los límites exactos que disparan el autoescalado y generan nuevas instancias. Esto ayudará a identificar cuántas instancias adicionales son necesarias para mantener un rendimiento óptimo en situaciones de alta demanda.
 
-Hipótesis: El sistema es capaz de gestionar hasta 5000 consultas por minuto, manteniendo un tiempo de respuesta inferior a 3 segundos. El balanceador de carga distribuirá eficazmente las solicitudes entre las instancias del servicio de llamadas, mientras que el autoescalado se activará automáticamente para generar nuevas instancias en función de la carga.
+Hipótesis: El sistema es capaz de gestionar hasta 5000 consultas por minuto, manteniendo un tiempo de respuesta inferior a 3 segundos. El balanceador de carga distribuirá eficazmente las solicitudes entre las instancias del servicio de llamadas, mientras que el auto-escalado se activará automáticamente para generar hasta máximo 3 nuevas instancias, al superar el uso de la CPU por instancia del 90%.
+
 
 ### Distribución de Actividades
 
@@ -30,5 +31,11 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/23374c63-32e5-4108-84c1-ae0ccc5b4805)
 ![image](https://github.com/user-attachments/assets/acc337e0-0cda-480b-b3b5-697d91ac7bff)
 ![image](https://github.com/user-attachments/assets/e0cdb6ba-8be5-474d-a891-a74a1cba419d)
+
+### Prueba # 2:
+- Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
+- Estado del sistema: Funcionamiento normal.
+
+![image](https://github.com/user-attachments/assets/7d844e76-74dd-487f-8312-7e60439d7ce5)
 
 
