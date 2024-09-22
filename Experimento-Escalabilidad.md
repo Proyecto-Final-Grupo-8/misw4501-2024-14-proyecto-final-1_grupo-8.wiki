@@ -32,7 +32,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/ac7c6f75-a59f-46b2-96ee-ba93e5f6ade4)
 ![image](https://github.com/user-attachments/assets/ae7c778a-728b-405f-bf64-4bd840824d8e)
 
-
+Resultados:
+* Tiempos de respuesta: Los tiempos promedio estuvieron en el rango de 88-94 milisegundos, muy por debajo del límite de 3 segundos.
+* Uso de recursos: La utilización de CPU y memoria fue moderada, sin alcanzar el umbral del 90% para activar el autoescalado.
+* Comportamiento del sistema: Funcionamiento eficiente, sin necesidad de activar nuevas instancias. El balanceador de carga distribuyó las solicitudes de manera efectiva entre las instancias existentes.
 
 
 ### Prueba # 2:
@@ -46,6 +49,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/d1a60d64-836c-4390-b48c-549d42c6fcda)
 ![image](https://github.com/user-attachments/assets/cd1410fc-b240-4780-b824-300924134576)
 
+Resultados:
+* Tiempos de respuesta: Se mantuvieron dentro de un rango aceptable (92-101 milisegundos), mostrando que el sistema seguía gestionando eficientemente un mayor volumen de tráfico.
+* Uso de recursos: El uso de CPU aumentó significativamente, pero no se alcanzó el umbral del 90% en las instancias existentes, por lo que no se activaron nuevas instancias.
+* Comportamiento del sistema: El sistema siguió operando normalmente sin necesidad de escalar. El balanceador de carga mantuvo un throughput adecuado.
 
 ### Prueba # 3:
 - Simulación de estrés del sistema usando JMeter: 20.000 solicitudes por Minuto
@@ -57,6 +64,10 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/b18eed42-c7c4-4227-bde5-12ef49332649)
 ![image](https://github.com/user-attachments/assets/1f4434e2-28bb-4363-b663-2e61ccd69137)
 
+Resultados
+* Tiempos de respuesta: Los tiempos medios aumentaron, alcanzando hasta 1588 milisegundos para solicitudes GET, pero permaneciendo dentro del rango aceptable (< 3 segundos).
+* Uso de recursos: El uso de CPU llegó a picos cercanos al 99.8%, lo que activó el autoescalado. Se generaron nuevas instancias, aunque la simulación alcanzó sus límites antes de activar todas las instancias esperadas.
+* Comportamiento del sistema: Se activó el autoescalado al superar el umbral de CPU en las instancias, logrando generar hasta 2 nuevas instancias para mantener el rendimiento.
 
 
 
