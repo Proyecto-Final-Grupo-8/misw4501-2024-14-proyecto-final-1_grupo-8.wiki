@@ -36,7 +36,6 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ### Prueba # 2:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
 - Estado del sistema: Funcionamiento normal.
-
-![image](https://github.com/user-attachments/assets/7d844e76-74dd-487f-8312-7e60439d7ce5)
+![image](https://github.com/user-attachments/assets/c05bb80a-aaa6-476f-aee0-e1f88454f5d9)
 
 
