@@ -58,6 +58,7 @@ Resultados:
 ### Prueba # 3:
 - Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
 - Estado del sistema: Funcionamiento fallando, 2 instancias fallan, 1 Instancia funcionando correctamente.
+
 ![image](https://github.com/user-attachments/assets/6b2ca5df-03f4-4279-8ddb-bad9e9840416)
 ![image](https://github.com/user-attachments/assets/d4fe9f81-82ae-4cda-a96c-76cee969006e)
 ![image](https://github.com/user-attachments/assets/50a8efe8-732d-4298-964d-c6268c144cd0)
@@ -71,7 +72,7 @@ Resultados:
 * La instancia restante muestra signos de sobrecarga, pero el sistema aún procesa las solicitudes sin errores.
 * Conclusión: Aunque el sistema puede funcionar con una sola instancia, la capacidad de procesamiento se reduce drásticamente, lo que resulta en tiempos de respuesta más altos y un throughput bajo. La arquitectura es resiliente, pero la pérdida de dos instancias afecta visiblemente el rendimiento.
 
-### Conclusion del experimento:
+## Conclusion del experimento:
 
 Las pruebas confirman que el sistema puede redirigir automáticamente las solicitudes a las instancias activas restantes en caso de fallos parciales, manteniendo la alta disponibilidad. En todas las pruebas, el sistema no registró errores en el procesamiento de las solicitudes, lo que valida que las solicitudes se procesan sin pérdida de datos, incluso cuando una o dos instancias fallan.
 
