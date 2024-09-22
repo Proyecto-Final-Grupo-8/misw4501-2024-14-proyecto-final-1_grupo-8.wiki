@@ -71,21 +71,6 @@ Resultados:
 * La instancia restante muestra signos de sobrecarga, pero el sistema aún procesa las solicitudes sin errores.
 * Conclusión: Aunque el sistema puede funcionar con una sola instancia, la capacidad de procesamiento se reduce drásticamente, lo que resulta en tiempos de respuesta más altos y un throughput bajo. La arquitectura es resiliente, pero la pérdida de dos instancias afecta visiblemente el rendimiento.
 
-### Prueba # 4:
-- Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
-- Estado del sistema: Funcionamiento fallando, todo el sistema falla, entra en estado re recuperación.
-![image](https://github.com/user-attachments/assets/6b2ca5df-03f4-4279-8ddb-bad9e9840416)
-![image](https://github.com/user-attachments/assets/93aed44d-4ec0-4360-85fd-893cc692e5a0)
-![image](https://github.com/user-attachments/assets/6deaf056-f1e7-40b6-9bcf-a648a4e23b97)
-![image](https://github.com/user-attachments/assets/8599cc61-09ed-450c-baa3-f3f89425b836)
-![image](https://github.com/user-attachments/assets/edd15719-f9c0-45dc-949d-b12b505aa2e9)
-
-Resultados:
-* Tiempo promedio de respuesta: GET: 167 ms, POST: 176 ms.
-* Alta desviación estándar, con variaciones significativas en los tiempos de respuesta (~152 ms).
-* Alto porcentaje de errores (~9.57%).
-* La CPU alcanza niveles críticos (~99.7%), con caídas frecuentes, lo que muestra que el sistema está luchando por recuperarse.
-
 ### Conclusion del experimento:
 
 La arquitectura refuerza parcialmente la hipótesis:
