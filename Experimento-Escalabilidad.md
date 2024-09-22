@@ -54,7 +54,6 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 ![image](https://github.com/user-attachments/assets/88e730d7-30b2-45e8-a947-1c569a99c095)
 ![image](https://github.com/user-attachments/assets/81cb52a1-fd19-4ebd-904c-a109d7e7f2ee)
 ![image](https://github.com/user-attachments/assets/b7aa109f-59f6-4e74-83b7-4e7aa9a26b2e)
-![image](https://github.com/user-attachments/assets/088105fb-eda3-45b9-a897-572796039631)
 ![image](https://github.com/user-attachments/assets/b18eed42-c7c4-4227-bde5-12ef49332649)
 ![image](https://github.com/user-attachments/assets/1f4434e2-28bb-4363-b663-2e61ccd69137)
 
