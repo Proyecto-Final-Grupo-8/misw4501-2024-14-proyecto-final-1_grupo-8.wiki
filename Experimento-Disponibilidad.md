@@ -24,5 +24,8 @@ El experimento pretende validar que, en caso de fallo, el sistema pueda detectar
 https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/ES59ctVu6UxLjjndELgMWigBJfljeW7qs_hujz_9x6_WdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=dmsOej
 
 ### Prueba # 1 experimento:
-- Simulación de estrés del sistema usando JMeter: 100 usuarios interactuando con 2 endpoints, 500 veces para un total de 100.000 solicitudes.
+- Simulación de estrés del sistema usando JMeter: 100.000 solicitudes.
 - Estado del sistema: Funcionamiento normal, las 3 Instancias funcionando correctamente.
+
+![image](https://github.com/user-attachments/assets/6b2ca5df-03f4-4279-8ddb-bad9e9840416)
+![image](https://github.com/user-attachments/assets/a03cb511-b30a-4243-89f0-89fbf2338b28)
