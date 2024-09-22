@@ -16,3 +16,6 @@ Hipótesis: El sistema es capaz de gestionar hasta 5000 consultas por minuto, ma
 | Pruebas de validacion de informacion y disponibilidad de los servicios | Completado |
 | Documentación del experimento y conclusiones | Completado |
 | Análisis de resultados y ajustes en la arquitectura según el comportamiento bajo carga | Completado |
+
+### Video Explicación del experimento:
+https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/EQAQ5OKBKmRFozmsK6yoFBgBuy1YOzfcAA5sFUmSgCFXHg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=wjrggW
