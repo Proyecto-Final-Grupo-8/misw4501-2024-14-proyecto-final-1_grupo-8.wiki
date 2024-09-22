@@ -21,7 +21,15 @@ Hipótesis: El sistema es capaz de gestionar hasta 5000 consultas por minuto, ma
 ### Video Explicación del experimento:
 https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/EQAQ5OKBKmRFozmsK6yoFBgBuy1YOzfcAA5sFUmSgCFXHg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=wjrggW
 
+
 ### Prueba # 1:
+- Simulación de estrés del sistema usando JMeter: 5.000 solicitudes por Minuto
+- Estado del sistema: Funcionamiento normal.
+
+
+
+
+### Prueba # 2:
 - Simulación de estrés del sistema usando JMeter: 10.000 solicitudes por Minuto
 - Estado del sistema: Funcionamiento normal.
 
@@ -30,6 +38,8 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/d_salamancaz_uniandes_edu_co/E
 <img width="727" alt="image" src="https://github.com/user-attachments/assets/6d19c445-c014-439e-8113-3d032c102361">
 <img width="842" alt="image" src="https://github.com/user-attachments/assets/6c745ad8-9233-456a-99d4-17d0edb6366a">
 <img width="827" alt="image" src="https://github.com/user-attachments/assets/5c313c14-0a3f-4141-96f4-c6c746f298d3">
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/cd1410fc-b240-4780-b824-300924134576">
+
 
 
 
