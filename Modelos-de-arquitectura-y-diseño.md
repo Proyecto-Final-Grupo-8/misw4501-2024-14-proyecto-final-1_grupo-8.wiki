@@ -108,6 +108,9 @@ La comunicación entre los microservicios se realiza a través de APIs RESTful y
 
 #Frontend
 
+![Proyecto Final-Page-2 (1)](https://github.com/user-attachments/assets/6e382dc4-bca0-4e6b-8c38-ceb3d4119999)
+
+
 El frontend de ABCall está diseñado para ser intuitivo y accesible tanto en dispositivos móviles como en navegadores web. A continuación, se explican los motivos de las decisiones técnicas adoptadas:
 
 ## Aplicación Móvil (appMovil)
