@@ -58,5 +58,5 @@
 
   - [Experimento Disponibilidad](https://github.com/dcorread/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Experimento-Disponibilidad)
   - [Experimento Escalabilidad ](https://github.com/DSalamanca94/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Experimento-Escalabilidad)
-
+  - [Prototipo versión web y mobil](https://www.figma.com/community/file/1417205531080891660/proyecto-final-mockups-v1-1)
 </details>
