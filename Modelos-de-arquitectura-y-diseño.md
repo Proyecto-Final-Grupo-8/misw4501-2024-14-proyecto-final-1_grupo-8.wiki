@@ -1,5 +1,4 @@
 ## Arquitectura General del sistema
-> **Nota:** Este diseño de arquitectura es la base para la implementación de patrones y estrategias, que son detalladas en las otras secciones incluyendo, las hipótesis y planes de prueba.
 
 ### Estilo de Arquitectura: Microservicios
 El estilo de arquitectura basado en microservicios ha sido elegido debido a varias razones clave:
@@ -32,11 +31,33 @@ Al utilizar un API Gateway, se simplifican las llamadas desde los clientes (como
 El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a diferentes necesidades de los clientes, lo que ofrece flexibilidad para manejar múltiples versiones de APIs o realizar integraciones con otros sistemas de manera eficiente.
 
 
+El sistema está diseñado para ser distribuido, con diferentes microservicios que se despliegan en contenedores separados, asegurando resiliencia y escalabilidad en entornos distribuidos. La arquitectura distribuida permite que los componentes del sistema se escalen y desplieguen de manera independiente en diferentes nodos, aumentando la flexibilidad y la capacidad de recuperación.
+
+* Escalabilidad Horizontal: El sistema está diseñado para escalar horizontalmente, añadiendo más instancias de microservicios según la demanda. Esto asegura que pueda manejar grandes volúmenes de tráfico manteniendo un rendimiento óptimo. 
+
+* Alta Disponibilidad: Al contar con múltiples instancias redundantes de cada microservicio, y con balanceadores de carga distribuyendo las solicitudes, se garantiza que el sistema mantenga alta disponibilidad, incluso en caso de fallos parciales. Esto asegura que los usuarios no experimenten interrupciones en el servicio, y que las solicitudes siempre sean atendidas, incluso si uno o varios servicios fallan.
+
+* Resiliencia y Tolerancia a Fallos: La arquitectura emplea múltiples instancias de microservicios y balanceadores de carga, lo que garantiza que el sistema sea resiliente y capaz de manejar fallos parciales, redirigiendo solicitudes a instancias disponibles automáticamente.
 
 ## Vista Funcional
-![Diagrama1](https://github.com/user-attachments/assets/79a15ded-bbb4-4d26-bd68-2b259a301b67)
+![Proyecto Final-Page-2 (4)](https://github.com/user-attachments/assets/68da484a-5118-46e9-847f-602aed8838bd)
 
-### Justificación de decisiones
+### Justificacion:
+* Balanceadores de Carga (CargaLlamadas y CargaIncidentes): Los balanceadores son responsables de distribuir las solicitudes de llamadas e incidentes entre las instancias disponibles, evitando sobrecargas en cualquier microservicio. Esto garantiza que el sistema sea capaz de escalar horizontalmente y manejar picos de tráfico. Al distribuir las llamadas entre gestorLlamadas y los incidentes entre gestorIncidentes, el sistema optimiza la utilización de recursos y asegura una respuesta eficiente.
+
+* Sistema Escalable (gestorLlamadas) Las instancias escalables como gestorLlamadas1 y gestorLlamadasN son fundamentales para gestionar grandes volúmenes de solicitudes de llamadas, adaptándose a la demanda. El uso de múltiples instancias permite que el sistema maneje más consultas simultáneas sin comprometer el rendimiento.
+
+* API Gateway: El API Gateway actúa como punto de acceso centralizado para los clientes (portal web, app móvil) y asegura una gestión eficiente de las solicitudes. Centraliza las peticiones y las distribuye a los microservicios adecuados.Filtra, enruta y gestiona las solicitudes a los microservicios como gestorIncidentes, gestorFacturación, gestorContrato, y gestorUsuarios. También gestiona la autenticación a través del microservicio Autenticador.
+
+* Base de Datos: La base de datos central almacena toda la información clave sobre los incidentes, facturación, contratos y usuarios. Al estar separada de los microservicios, permite un acceso rápido y eficiente a los datos por parte de cada componente.
+
+* Componentes dentro del gestorUsuarios: La división en subcomponentes (gestorClientes, gestorAnalistas, gestorEmpresas) facilita la gestión eficiente de la información relacionada con distintos tipos de usuarios y empresas.Cada componente maneja un tipo específico de usuario, lo que mejora la modularidad del sistema y la facilidad de mantenimiento.
+
+* Servicios de Autenticación: La autenticación es un aspecto crítico para garantizar la seguridad del sistema, asegurando que solo los usuarios autorizados puedan acceder a la información y realizar acciones.
+
+* Interacción con Interfaces Externas (PortalWeb y AppMóvil): Los artefactos PortalWeb y AppMóvil son las interfaces que los usuarios finales utilizan para interactuar con el sistema. Estas interfaces están diseñadas para ser accesibles, intuitivas y permitir una integración fluida con los microservicios a través del API Gateway.
+
+
 * La decisión de dividir las funcionalidades del sistema en microservicios permite escalabilidad, resiliencia y un despliegue independiente de cada componente. ABCall maneja servicios críticos, como la gestión de llamadas, correos y facturación, lo que justifica la necesidad de microservicios independientes, donde cada uno se puede actualizar, mantener y escalar sin afectar al sistema global. Esto es especialmente útil para gestionar la carga de trabajo variable en componentes como "gestorLlamadas" y "gestorCorreos".
 
 * Uso de un API Gateway El API Gateway centraliza todas las comunicaciones entre los artefactos frontales (app móvil y portal web) y los microservicios en el backend. Esta decisión arquitectónica tiene los siguientes beneficios:
@@ -47,17 +68,8 @@ El API Gateway permite transformar las solicitudes y respuestas, adaptándolas a
   * Balanceo de carga y manejo de tráfico: Permite distribuir las solicitudes de manera eficiente entre los diferentes microservicios y puede manejar situaciones de alta concurrencia.
 
 
-* Desacoplamiento de servicios por dominios de negocio: Los microservicios están diseñados y desacoplados en función de dominios específicos del negocio, lo que sigue el principio de "separación de responsabilidades". Cada microservicio maneja una parte específica del negocio:
-
-  * gestorLlamadas y gestorCorreos: Manejan la comunicación entrante de diferentes canales, permitiendo la atención a solicitudes y PQRs de clientes de manera eficiente.
-  * gestorIncidentes: Centraliza la gestión de incidentes, recibiendo inputs tanto de llamadas como correos y gestionando su ciclo de vida. Esto asegura que las operaciones críticas se mantengan separadas y especializadas.
-  * gestorMensajes y gestorAnalistas: Los mensajes automatizados y los analistas que gestionan los incidentes cuentan con servicios separados, lo que permite que cada uno opere y se optimice de manera independiente.
-  * gestorFacturación: Se encarga exclusivamente de la facturación, permitiendo que las transacciones financieras estén claramente separadas de la lógica de negocio relacionada con la gestión de clientes y la resolución de incidentes.
-  * gestorContrato y gestorClientes: Son responsables de la administración de los contratos y clientes, respectivamente, manteniendo un modelo de datos claramente segmentado.
-
 El desacoplamiento facilita la flexibilidad y la evolución del sistema, permitiendo a ABCall agregar o modificar servicios sin afectar el sistema completo.
 
-* Uso de colas: El servicio ColaSolicitudes actúa como un boker que gestiona las solicitudes entrantes y las distribuye entre los microservicios correspondientes (como gestorIncidentes, gestorAnalistas y gestorFacturación). Las colas proporcionan:
   * Tolerancia a fallos y resiliencia: Si un servicio está temporalmente inactivo o saturado, las solicitudes se encolan y se procesan cuando el servicio esté disponible. Esto evita la pérdida de datos o fallos en la experiencia del usuario.
   * Procesamiento asíncrono: Algunas operaciones, como la creación de incidentes o la facturación, pueden manejarse de manera asíncrona. Las colas permiten que estas operaciones no bloqueen el flujo del sistema, mejorando el rendimiento.
   * Escalabilidad: Las colas permiten que el sistema maneje picos de tráfico, distribuyendo las solicitudes a lo largo del tiempo y evitando la sobrecarga de los microservicios.
