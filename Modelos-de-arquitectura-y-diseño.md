@@ -111,7 +111,7 @@ La comunicación entre los microservicios se realiza a través de APIs RESTful y
 
 #Fronted Web
 ## Vista Despliegue
-![Diagrama2](https://github.com/user-attachments/assets/86430706-0f36-4661-8d3f-2038fd6a2a78)
+![Proyecto Final-Page-2 (6)](https://github.com/user-attachments/assets/80c7c01a-9054-447c-b360-a8980f4af1c1)
 
 ### Justificación de decisiones
 * Microservicios distribuidos en contenedores: El uso de microservicios y su despliegue en contenedores proporciona una infraestructura flexible, escalable y fácil de gestionar. Cada contenedor encapsula un servicio independiente, lo que permite:
