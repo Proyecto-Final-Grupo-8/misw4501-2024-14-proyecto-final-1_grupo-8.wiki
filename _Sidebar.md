@@ -61,4 +61,5 @@
   - [Modelos de arquitectura y diseño ajustados](https://github.com/DSalamanca94/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Modelos-de-arquitectura-y-dise%C3%B1o)
   - [Prototipo versión web y mobil](https://www.figma.com/community/file/1417205531080891660/proyecto-final-mockups-v1-1)
   - [Plan de trabajo Proyecto 2](https://github.com/DSalamanca94/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/HU-Version-Final)
+  - [HUs Version Detallada](https://github.com/DSalamanca94/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/HU-Version-Detallada)
 </details>
