@@ -36,8 +36,6 @@
 |`Pequeña`|El tamaño de la historia es adecuado para ser implementado en un sprint.|David Salamanca Zambrano|
 |`Comprobable`|Los criterios de aceptación son verificables a través de pruebas funcionales.|David Salamanca Zambrano|
 
-Aquí tienes la historia de usuario para el **ingreso de issues** en el formato solicitado:
-
 ---
 
 |Identificador|HU03|
@@ -58,8 +56,6 @@ Aquí tienes la historia de usuario para el **ingreso de issues** en el formato 
 |`Pequeña`|La historia es lo suficientemente pequeña como para ser implementada en un sprint.|Julio Cárdenas Sotelo|
 |`Comprobable`|Los criterios de aceptación son verificables y se pueden probar mediante casos de prueba específicos.|Julio Cárdenas Sotelo|
 
-Aquí tienes la historia de usuario para el **registro de clientes con la elección de un plan** en el formato solicitado:
-
 ---
 
 |Identificador|HU04|
@@ -79,10 +75,6 @@ Aquí tienes la historia de usuario para el **registro de clientes con la elecci
 |`Estimable`|Es estimable, ya que los criterios y funcionalidades son claros y medibles.|Daniela Báez Rincón|
 |`Pequeña`|La historia tiene un tamaño adecuado y puede ser completada dentro de un sprint.|Daniela Báez Rincón|
 |`Comprobable`|Los criterios de aceptación son comprobables mediante casos de prueba específicos para la validación del registro y selección de plan.|Daniela Báez Rincón|
-
----
-
-Aquí tienes la historia de usuario para la **búsqueda de usuarios** cuando el rol es de **operario**:
 
 ---
 
