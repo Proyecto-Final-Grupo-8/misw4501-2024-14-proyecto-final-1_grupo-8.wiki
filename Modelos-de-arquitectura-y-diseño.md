@@ -137,7 +137,8 @@ El frontend de ABCall está diseñado para ser intuitivo y accesible tanto en di
 
 
 ## Vista Despliegue
-![Proyecto Final-Page-2 (6)](https://github.com/user-attachments/assets/80c7c01a-9054-447c-b360-a8980f4af1c1)
+![Proyecto Final-Page-2 (7)](https://github.com/user-attachments/assets/dfb89448-0d9a-4f5a-ae1b-5c3a9908bdc4)
+
 
 ### Justificación de decisiones
 * Microservicios distribuidos en contenedores: El uso de microservicios y su despliegue en contenedores proporciona una infraestructura flexible, escalable y fácil de gestionar. Cada contenedor encapsula un servicio independiente, lo que permite:
