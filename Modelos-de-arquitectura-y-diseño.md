@@ -82,6 +82,29 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
 #Backend
 
 
+1. **Desacoplamiento de Funcionalidades**
+   Cada funcionalidad principal del sistema (gestión de llamadas, correos, incidentes, facturación, contratos y clientes) está separada en su propio microservicio. Esto permite que cada servicio sea desarrollado, desplegado y escalado de manera independiente, lo que facilita su mantenimiento y futuras mejoras.
+
+2. **Escalabilidad y Rendimiento**
+   Al dividir las funcionalidades, los microservicios pueden ser escalados de forma independiente según la demanda. Por ejemplo, el gestor de llamadas (que podría recibir más tráfico en momentos pico) puede ser escalado sin necesidad de afectar o modificar otros servicios como el gestor de facturación o contratos. Esto garantiza un uso más eficiente de los recursos del sistema.
+
+3. **Resiliencia**
+   La arquitectura basada en microservicios permite que un fallo en uno de ellos no afecte a todo el sistema. Cada servicio puede ser reiniciado o solucionado de manera aislada, reduciendo el impacto en los usuarios y mejorando la disponibilidad del sistema en su conjunto.
+
+4. **Flexibilidad en la Integración**
+   Esta arquitectura facilita la integración de nuevas tecnologías o la actualización de componentes. Por ejemplo, se pueden mejorar los algoritmos de inteligencia artificial para el análisis de correos en el **gestor de correos**, sin afectar otros microservicios, como el **gestor de llamadas** o **gestor de incidentes**.
+
+### Comunicación entre Microservicios
+
+La comunicación entre los microservicios se realiza a través de APIs RESTful y mensajería asíncrona mediante colas de mensajes (RabbitMQ). Las razones detrás de esta decisión incluyen:
+
+1. **APIs RESTful**
+   Las APIs RESTful permiten una interacción síncrona entre servicios cuando es necesario. Esta elección es estándar en la mayoría de sistemas distribuidos y facilita la interoperabilidad entre distintos servicios y plataformas.
+
+2. **Mensajería Asíncrona**
+   Se utiliza para operaciones que no requieren una respuesta inmediata, mejorando el rendimiento general del sistema al evitar bloqueos. RabbitMQ gestiona estas comunicaciones, asegurando la entrega de mensajes incluso si uno de los microservicios no está disponible temporalmente.
+
+
 #Frontend Móvil
 
 
