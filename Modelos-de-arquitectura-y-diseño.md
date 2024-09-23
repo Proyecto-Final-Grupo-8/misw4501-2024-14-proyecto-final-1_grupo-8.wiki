@@ -106,10 +106,33 @@ La comunicación entre los microservicios se realiza a través de APIs RESTful y
    Se utiliza para operaciones que no requieren una respuesta inmediata, mejorando el rendimiento general del sistema al evitar bloqueos. RabbitMQ gestiona estas comunicaciones, asegurando la entrega de mensajes incluso si uno de los microservicios no está disponible temporalmente.
 
 
-#Frontend Móvil
+#Frontend
+
+El frontend de ABCall está diseñado para ser intuitivo y accesible tanto en dispositivos móviles como en navegadores web. A continuación, se explican los motivos de las decisiones técnicas adoptadas:
+
+## Aplicación Móvil (appMovil)
+
+1. **Optimización para Experiencia de Usuario**
+   La aplicación móvil de ABCall ofrece una interfaz amigable y responsiva para que los clientes puedan interactuar con el sistema de manera eficiente. Permite a los clientes gestionar sus solicitudes, consultar el estado de sus incidentes y recibir notificaciones en tiempo real, todo desde la comodidad de su dispositivo móvil.
+
+2. **Acceso Offline**
+   Se incluye funcionalidad para que ciertas características de la aplicación estén disponibles sin conexión, como la revisión del historial de incidentes o llamadas, lo que mejora la experiencia del usuario en áreas con conectividad limitada.
+
+3. **Uso de Notificaciones Push**
+   Se implementan notificaciones push para alertar a los clientes sobre actualizaciones importantes en sus solicitudes o incidentes abiertos. Esto asegura que los clientes estén siempre informados sin necesidad de abrir la aplicación.
+
+### Aplicación Web
+
+1. **Accesibilidad desde Cualquier Dispositivo**
+   La versión web de la plataforma ofrece una experiencia similar a la aplicación móvil, pero adaptada para funcionar en navegadores modernos. La accesibilidad es clave para permitir que los clientes puedan gestionar sus solicitudes desde cualquier lugar y dispositivo, ya sea un teléfono, una tablet o un computador de escritorio.
+
+2. **Modularidad y Flexibilidad**
+   El frontend está construido de manera modular, permitiendo añadir nuevas funcionalidades sin afectar el rendimiento ni la estabilidad del sistema. Esto facilita la evolución de la plataforma conforme las necesidades de los clientes crecen.
+
+3. **Rendimiento Optimizado**
+   Se emplean técnicas como la carga diferida de componentes (lazy loading) y la minimización de archivos estáticos para garantizar que la plataforma web sea rápida, incluso en conexiones lentas. Esto es esencial para brindar una experiencia de usuario óptima.
 
 
-#Fronted Web
 ## Vista Despliegue
 ![Proyecto Final-Page-2 (6)](https://github.com/user-attachments/assets/80c7c01a-9054-447c-b360-a8980f4af1c1)
 
