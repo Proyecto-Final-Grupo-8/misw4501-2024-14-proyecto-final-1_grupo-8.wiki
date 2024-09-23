@@ -1,5 +1,4 @@
 ## Arquitectura General del sistema
-> **Nota:** Este diseño de arquitectura es la base para la implementación de patrones y estrategias, que son detalladas en las otras secciones incluyendo, las hipótesis y planes de prueba.
 
 ### Estilo de Arquitectura: Microservicios
 El estilo de arquitectura basado en microservicios ha sido elegido debido a varias razones clave:
