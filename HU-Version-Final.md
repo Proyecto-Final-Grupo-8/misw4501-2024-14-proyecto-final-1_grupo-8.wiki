@@ -1,4 +1,4 @@
-|Identificador|HU024|
+|Identificador|HU01|
 |----------------|---------------------------------------|
 |Nombre|Inicio de sesión en el sistema (Login)|
 |Descripción|Como usuario registrado de ABCall, quiero iniciar sesión en el sistema utilizando mis credenciales, para poder acceder a mis incidentes y configuraciones personales de manera segura.|
@@ -18,7 +18,7 @@
 
 ---
 
-|Identificador|HU025|
+|Identificador|HU02|
 |----------------|---------------------------------------|
 |Nombre|Registro de nuevo usuario en el sistema|
 |Descripción|Como nuevo usuario de ABCall, quiero registrarme en el sistema proporcionando mis datos, para poder acceder a la plataforma y comenzar a gestionar incidentes.|
@@ -40,7 +40,7 @@ Aquí tienes la historia de usuario para el **ingreso de issues** en el formato 
 
 ---
 
-|Identificador|HU026|
+|Identificador|HU03|
 |----------------|---------------------------------------|
 |Nombre|Ingreso de Incidentes (Issues)|
 |Descripción|Como usuario de ABCall, quiero ingresar un nuevo incidente en el sistema a través de un formulario, para que el equipo de soporte pueda gestionarlo y solucionarlo lo antes posible.|
@@ -62,7 +62,7 @@ Aquí tienes la historia de usuario para el **registro de clientes con la elecci
 
 ---
 
-|Identificador|HU027|
+|Identificador|HU04|
 |----------------|---------------------------------------|
 |Nombre|Registro de Cliente y Selección de Plan|
 |Descripción|Como cliente de ABCall, quiero registrarme en el sistema y seleccionar un plan de servicio adecuado para mi empresa, para poder utilizar las funcionalidades de la plataforma según mis necesidades.|
@@ -86,7 +86,7 @@ Aquí tienes la historia de usuario para la **búsqueda de usuarios** cuando el 
 
 ---
 
-|Identificador|HU028|
+|Identificador|HU05|
 |----------------|---------------------------------------|
 |Nombre|Búsqueda de Usuarios (Operario)|
 |Descripción|Como operario de ABCall, quiero buscar usuarios en el sistema utilizando diferentes filtros, para poder visualizar rápidamente la información del usuario y gestionar sus solicitudes o incidentes.|
@@ -107,7 +107,7 @@ Aquí tienes la historia de usuario para la **búsqueda de usuarios** cuando el 
 
 ---
 
-|Identificador|HU029|
+|Identificador|HU06|
 |----------------|---------------------------------------|
 |Nombre|Visualización de Información del Cliente (Operario)|
 |Descripción|Como operario de ABCall, quiero ver la información detallada de un cliente, para poder gestionar sus incidentes o solicitudes de manera más eficiente.|
@@ -127,7 +127,7 @@ Aquí tienes la historia de usuario para la **búsqueda de usuarios** cuando el 
 
 ---
 
-|Identificador|HU030|
+|Identificador|HU07|
 |----------------|---------------------------------------|
 |Nombre|Visualización de Issue y Sub-Issues (Operario)|
 |Descripción|Como operario de ABCall, quiero ver la información detallada de un issue y sus sub-issues, para poder gestionar y monitorear el progreso de los incidentes de manera más eficiente.|
@@ -147,7 +147,7 @@ Aquí tienes la historia de usuario para la **búsqueda de usuarios** cuando el 
 
 ---
 
-|Identificador|HU031|
+|Identificador|HU08|
 |----------------|---------------------------------------|
 |Nombre|Visualización de Métricas del Operario|
 |Descripción|Como operario de ABCall, quiero visualizar mis métricas de rendimiento, para poder monitorear mi desempeño en la gestión de incidentes y mejorar mis tiempos de resolución.|
