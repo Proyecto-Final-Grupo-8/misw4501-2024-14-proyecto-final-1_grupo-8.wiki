@@ -79,8 +79,9 @@ El desacoplamiento facilita la flexibilidad y la evolución del sistema, permiti
   * Experiencia de usuario específica: Cada interfaz está optimizada para el tipo de dispositivo en el que corre, ya sea una aplicación móvil o un sitio web, mejorando la usabilidad y experiencia del cliente.
 
 
-#Backend
+# Backend
 
+![Proyecto Final-Page-2](https://github.com/user-attachments/assets/03ab19ad-641d-4c97-9fbd-4af2de9fa672)
 
 1. **Desacoplamiento de Funcionalidades**
    Cada funcionalidad principal del sistema (gestión de llamadas, correos, incidentes, facturación, contratos y clientes) está separada en su propio microservicio. Esto permite que cada servicio sea desarrollado, desplegado y escalado de manera independiente, lo que facilita su mantenimiento y futuras mejoras.
