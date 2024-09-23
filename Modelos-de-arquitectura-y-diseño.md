@@ -2,7 +2,7 @@
 
 ### Estilo de Arquitectura: Microservicios
 El estilo de arquitectura basado en microservicios ha sido elegido debido a varias razones clave:
-
+ 
 * Escalabilidad:
 Cada microservicio puede ser escalado de manera independiente según la demanda. Esto es esencial en un proyecto como ABCall, donde diferentes servicios (como gestorLlamadas, gestorCorreos, gestorFacturacion) pueden tener demandas variables en función de la carga de trabajo de los clientes.
 
