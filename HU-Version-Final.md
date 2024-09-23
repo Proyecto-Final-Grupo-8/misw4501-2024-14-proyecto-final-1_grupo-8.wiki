@@ -1,6 +1,3 @@
-Aquí tienes el detalle de las historias de usuario correspondientes a **web**, **móvil**, y **arquitectura**, junto con su revisión en el formato que hemos estado utilizando:
-
----
 
 ### **Identificador**: HU003
 | **Nombre** | Autenticación de Usuarios (Web y Móvil) |
