@@ -66,6 +66,7 @@
 
 <details>
   <summary>Semana 8</summary>
+
    - [Documento final de arquitectura Proyecto I](https://github.com/DSalamanca94/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Modelos-de-arquitectura-y-dise%C3%B1o)
    - [Historias de usuario detalladas del Sprint 1 del Proyecto Final II]
    - [Presentación del prototipo web/móvil final]
