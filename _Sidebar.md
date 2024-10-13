@@ -72,6 +72,8 @@
    - [Presentación del prototipo web/móvil final](https://www.figma.com/community/file/1417205531080891660/proyecto-final-mockups-v1-1)
    - [Documento de lecciones aprendidas Proyecto I](https://github.com/DSalamanca94/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Documento-de-lecciones-aprendidas-Proyecto-I)
 
+</details>
+
 <details>
   <summary>Semana 1 - Proyecto II</summary>
    - [Evidencias de avance semanal]
