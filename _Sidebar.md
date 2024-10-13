@@ -76,4 +76,4 @@
 
 <details>
   <summary>Semana 1 - Proyecto II</summary>
-   - [Evidencias de avance semanal]
+   - [Evidencias de avance semanal](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Evidencias-de-avance-semanal)
