@@ -48,3 +48,5 @@ Esta línea representa el trabajo que el equipo ha completado hasta el momento.
 ### **Progreso no lineal:** 
 No hubo un progreso constante a lo largo del sprint. Se completó una parte del trabajo al principio del sprint, y luego hubo un periodo de inactividad hasta que finalmente se completaron las actividades qel sprint.
 Comparación con la línea ideal: La línea gris (línea de guía) representa un progreso más suave y constante. Se estuvo por debajo de la línea de guía hasta el final del sprint.
+
+# Releaseburndown chart 
