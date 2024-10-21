@@ -87,3 +87,4 @@
 
    - [Evidencias de cierre sprint](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Evidencias-de-cierre-sprint)
    - [Historias de usuario detalladas del Sprint 2](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Historias-de-usuario-detalladas-del-Sprint-2)
+   - [Pruebas](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Pruebas-Sprint-1)
