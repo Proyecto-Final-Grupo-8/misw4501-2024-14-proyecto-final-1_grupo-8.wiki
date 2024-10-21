@@ -58,4 +58,5 @@ Comparación con la línea ideal: La línea gris (línea de guía) representa un
 # Retrospectiva
 [Miro](https://miro.com/app/board/uXjVLQRGe4E=/?share_link_id=339425080507)
 
-![image](https://github.com/user-attachments/assets/3c9cabae-1e27-4df4-ac42-2911383bb575)
+![image](https://github.com/user-attachments/assets/e10f0f96-5874-4379-8474-29d4a3abe188)
+
