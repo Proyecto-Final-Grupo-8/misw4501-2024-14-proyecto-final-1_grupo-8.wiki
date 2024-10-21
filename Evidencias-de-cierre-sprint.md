@@ -50,3 +50,10 @@ No hubo un progreso constante a lo largo del sprint. Se completó una parte del 
 Comparación con la línea ideal: La línea gris (línea de guía) representa un progreso más suave y constante. Se estuvo por debajo de la línea de guía hasta el final del sprint.
 
 # Releaseburndown chart 
+
+# Codecoverage chart
+
+# Retrospectiva
+[Miro](https://miro.com/app/board/uXjVLQRGe4E=/?share_link_id=339425080507)
+
+![image](https://github.com/user-attachments/assets/3c9cabae-1e27-4df4-ac42-2911383bb575)
