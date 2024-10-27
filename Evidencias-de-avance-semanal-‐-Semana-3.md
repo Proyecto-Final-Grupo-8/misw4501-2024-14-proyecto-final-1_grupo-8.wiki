@@ -15,5 +15,8 @@ La línea de guía (gris) indica cómo debería haber disminuido el trabajo el e
 **Posibles riesgos:** Dado que no se ha completado ningún incidente hasta la fecha actual (27 de octubre), hay un riesgo de no poder finalizar todos los incidentes planeados por ello se debe acelerar el ritmo en los días restantes del sprint.
 
 # Velocity chart
+![image](https://github.com/user-attachments/assets/de8bd53a-bbd0-437f-8895-90c725615a2d)
+
+Este es el velocity chart que nos genera Jira por el momento, al finalizar el sprint 2 nos mostrará la velocidad de este sprint.
 
 # Value chart
