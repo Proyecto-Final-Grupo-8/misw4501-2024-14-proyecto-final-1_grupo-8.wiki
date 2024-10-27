@@ -7,12 +7,13 @@ Esta línea muestra que el sprint comenzó con 60 puntos de historia. El alcance
 ### **Línea gris (Directriz):** 
 Es la línea ideal de progreso. El equipo ha estado trabajando a un ritmo constante, disminuyendo de forma lineal hasta llegar a 0 puntos el último día del sprint.
 
-## Progreso del equipo (Línea verde):
+## Análisis del progreso:
+
 **Retraso respecto a la línea de guía:** 
 La línea de guía (gris) indica cómo debería haber disminuido el trabajo el equipo ha estado resolviendo los incidentes de forma constante. Sin embargo, dado que la línea roja permanece sin cambios, el equipo está por detrás de la línea de guía.
+
 **Posibles riesgos:** Dado que no se ha completado ningún incidente hasta la fecha actual (27 de octubre), hay un riesgo de no poder finalizar todos los incidentes planeados por ello se debe acelerar el ritmo en los días restantes del sprint.
 
-## Análisis del progreso:
 # Velocity chart
 
 # Value chart
