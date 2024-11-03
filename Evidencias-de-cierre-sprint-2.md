@@ -18,21 +18,25 @@ Durante la mayor parte del sprint (del 23 de octubre al 2 de noviembre), la lín
 El 3 de noviembre, la línea roja cae repentinamente a cero, lo que indica que todo el trabajo restante se completó al final del sprint. Esta es una desviación significativa de la trayectoria ideal de reducción de tareas que muestra la línea guía gris, que representa una disminución constante en los puntos de historia si el trabajo se completara de manera constante durante todo el sprint.
 
 # Velocity chart
+![image](https://github.com/user-attachments/assets/32b21cda-5245-4840-86f6-8179d0040960)
 
 ## Barras en el gráfico:
-### **Barra azul (Confirmado):** 
-Representaría el número de puntos de historia planificados o confirmados al inicio del sprint. En este gráfico, no hay barra azul, lo que sugiere que no se definió formalmente una cantidad de puntos confirmados al inicio del sprint o que no se está mostrando por alguna razón.
-### **Barra verde (Completado):** 
+### **Barra gris (Confirmado):**
+Representaría el número de puntos de historia planificados o confirmados al inicio del sprint. 
+### **Barra verde (Completado):**
 Muestra la cantidad de puntos de historia completados al final del sprint. En este gráfico, la barra verde está en 60 puntos de historia, lo que indica que el equipo completó 60 puntos durante el sprint.
 
 ## Análisis del gráfico:
-### **Falta de barra azul (Confirmado):**
-No se muestra una barra azul en este gráfico, lo que puede deberse a que:
-* No se registraron correctamente los puntos de historia confirmados al inicio del sprint.
-* El gráfico solo refleja los puntos completados.
-* Hubo un error de configuración
-### **Barra verde (Completado):** 
-Se completó los puntos de historia durante el sprint, lo cual es un resultado muy positivo, ya que se alcanzó el objetivo.
+### **Sprint 1 (Tablero Sprint 1) :**
+* **Confirmado (Planificado) : **
+No hubo una planificación ni se confirmaron formalmente puntos para el Sprint 1, como lo indica la ausencia de la barra gris.
+* **Completado :**
+La barra verde muestra que se completó aproximadamente 60 puntos de historia a pesar de no haberse confirmado formalmente esta carga de trabajo al comienzo. Esto se debio a que se agregaron o confirmaron tareas durante el sprint o que se realizó el trabajo sin una planificación inicial.
+### **Sprint 2 (Tablero Sprint 2) :**
+* **Confirmado (Planificado) :**
+Para el Sprint 2, se confirmaron alrededor de 60 puntos de historia al inicio, como lo muestra la barra gris.
+* **Completado :**
+La barra verde coincide con la cantidad confirmada, lo cual indica que se completó todo el trabajo planificado. Se ve un sprint más equilibrado en el que se ejecutaron por completo las tareas planificadas.
 
 # Value chart 
 ![image](https://github.com/user-attachments/assets/088cfa9b-d8da-44c2-8e87-68336e6bf7e7)
