@@ -28,31 +28,36 @@ Muestra la cantidad de puntos de historia completados al final del sprint. En es
 
 ## Análisis del gráfico:
 ### **Sprint 1 (Tablero Sprint 1) :**
-* **Confirmado (Planificado) : **
+* **Confirmado (Planificado) :**
+
 No hubo una planificación ni se confirmaron formalmente puntos para el Sprint 1, como lo indica la ausencia de la barra gris.
+
 * **Completado :**
+
 La barra verde muestra que se completó aproximadamente 60 puntos de historia a pesar de no haberse confirmado formalmente esta carga de trabajo al comienzo. Esto se debio a que se agregaron o confirmaron tareas durante el sprint o que se realizó el trabajo sin una planificación inicial.
+
 ### **Sprint 2 (Tablero Sprint 2) :**
 * **Confirmado (Planificado) :**
+
 Para el Sprint 2, se confirmaron alrededor de 60 puntos de historia al inicio, como lo muestra la barra gris.
+
 * **Completado :**
+
 La barra verde coincide con la cantidad confirmada, lo cual indica que se completó todo el trabajo planificado. Se ve un sprint más equilibrado en el que se ejecutaron por completo las tareas planificadas.
 
-# Value chart 
-![image](https://github.com/user-attachments/assets/088cfa9b-d8da-44c2-8e87-68336e6bf7e7)
 
-## Líneas del gráfico:
-### **Línea roja (Alcance del trabajo):** 
-Esta línea muestra que el sprint comenzó con 60 puntos de historia. El alcance del trabajo se mantuvo constante en 60 puntos durante todo el tiempo.
-### **Línea gris (Directriz):** 
-Es la línea ideal de progreso. El equipo ha estado trabajando a un ritmo constante, disminuyendo de forma lineal hasta llegar a 0 puntos el último día del sprint.
-### **Línea verde (Trabajo completado):** 
-Esta línea representa el trabajo que el equipo ha completado hasta el momento.
+# Value chart 
+![image](https://github.com/user-attachments/assets/d40179e4-b3ec-4e45-917b-66f1b8019f87)
 
 ## Análisis del progreso:
-### **Progreso no lineal:** 
-No hubo un progreso constante a lo largo del sprint. Se completó una parte del trabajo al principio del sprint, y luego hubo un periodo de inactividad hasta que finalmente se completaron las actividades qel sprint.
-Comparación con la línea ideal: La línea gris (línea de guía) representa un progreso más suave y constante. Se estuvo por debajo de la línea de guía hasta el final del sprint.
+### **Inicio del Sprint:**
+Al comenzar el sprint, había 7 incidentes por resolver. Esto se muestra con la línea roja en la parte superior, que representa el "trabajo restante" o los incidentes que aún no han sido resueltos.
+### **Progreso Durante el Sprint:**
+Durante casi todo el sprint (del 23 de octubre al 2 de noviembre), la línea roja se mantiene recta en la parte superior, lo cual indica que no se resolvieron incidentes en esos días. Esto significa que no se actualizó el progreso diariamente.
+### **Resolución Final:**
+El 3 de noviembre, la línea roja desciende abruptamente hasta cero. Esto muestra que todos los incidentes fueron resueltos de golpe al final del sprint, en vez de solucionarse poco a poco durante el periodo, debido a que no hubo una actualización diaria del tablero.
+### **Línea Ideal (Gris):**
+La línea gris representa un ritmo de trabajo ideal, en el cual los incidentes se resolverían de forma constante y gradual a lo largo del sprint. Esto permitiría ver una disminución progresiva en la cantidad de incidentes. Sin embargo, la línea roja (real) no sigue este patrón y se mantiene plana hasta el final, lo que indica un retraso en la resolución de incidentes o poca actualización del tablero a lo largo del sprint.
 
 # Releaseburndown chart 
 
