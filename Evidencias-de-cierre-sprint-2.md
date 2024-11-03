@@ -63,10 +63,19 @@ La línea gris representa un ritmo de trabajo ideal, en el cual los incidentes s
 
 # Codecoverage chart
 ## **Codecoverage Chart Web**
-![image](https://github.com/user-attachments/assets/a7b4b053-040b-416d-9b32-e643c173c6e0)
+
 
 # Retrospectiva
 [Miro](https://miro.com/app/board/uXjVLQRGe4E=/?share_link_id=339425080507)
 
-![image](https://github.com/user-attachments/assets/e10f0f96-5874-4379-8474-29d4a3abe188)
+![image](https://github.com/user-attachments/assets/d181e701-ee6c-419d-9605-ddfcfd7ce775)
 
+Como aprendizajes para el proximo sprint tenemo:
+1. **Actualización Diaria de Progreso:**
+Asegurarnos de que todos los miembros del equipo actualicen su trabajo diariamente para reflejar el progreso en tiempo real.
+
+2. **Priorización Efectiva:**
+Revisar y confirmar que todas las tareas prioritarias estén bien definidas desde el inicio del sprint.
+
+3. **Definir los tiempos de entrega de las tareas:**
+Tener tiempos de entrega claros ayuda a establecer expectativas y facilita la planificación. Esto puede mejorar la previsibilidad y la gestión de las tareas dentro del sprint.
