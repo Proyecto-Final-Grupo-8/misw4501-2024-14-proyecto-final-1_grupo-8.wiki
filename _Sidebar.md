@@ -99,10 +99,10 @@
 </details>
 
 <details>
-  <summary>Semana 2 - Proyecto II</summary>
+  <summary>Semana 4 - Proyecto II</summary>
 
    - [Evidencias de cierre sprint](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Evidencias-de-cierre-sprint-2)
    - [Historias de usuario detalladas del Sprint 3](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Historias-de-usuario-detalladas-del-Sprint-3)
-   - [Pruebas]
+   - [Pruebas](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Pruebas-Sprint-2)
 
 </details>
