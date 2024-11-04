@@ -62,8 +62,37 @@ La línea gris representa un ritmo de trabajo ideal, en el cual los incidentes s
 # Releaseburndown chart 
 
 # Codecoverage chart
-## **Codecoverage Chart Web**
+![image](https://github.com/user-attachments/assets/30ef117c-d4a1-4dab-a9fc-9bcc5f82d492)
 
+## **issueDetail**
+### **Statements:** 
+47.91%, lo cual es bajo, indicando que muchas instrucciones en este archivo no están siendo probadas.
+### **Branches:**
+47.91%, con solo el 28.57% de cobertura en ramas, lo cual es bastante bajo y sugiere que las condiciones no se están evaluando exhaustivamente.
+### **Functions:**
+38.46%, indicando que la mayoría de las funciones en este archivo no están cubiertas por pruebas.
+### **Lines:**
+48.9%, en línea con los statements. En general, este archivo tiene la cobertura más baja y debería ser priorizado para mejorar la cobertura de pruebas, especialmente en branches y funciones.
+
+## **login**
+### **Statements:**
+85.18%, una buena cobertura en comparación con los otros archivos.
+### **Branches:**
+75%, lo cual es bastante sólido. Esto muestra que la mayoría de las estructuras condicionales están siendo probadas en diferentes escenarios.
+### **Functions:**
+100%, excelente cobertura de funciones. Todas las funciones en este archivo están cubiertas por pruebas.
+### **Lines:**
+85.18%, consistente con los statements. Este archivo tiene la cobertura más alta entre todos, lo que sugiere que ha sido exhaustivamente probado y es probablemente más confiable.
+
+## **register**
+### **Statements:**
+57.81%, indicando que casi la mitad de las instrucciones no están cubiertas.
+### **Branches:**
+43.47%, bajo en comparación con login, lo que significa que muchas condiciones no están siendo evaluadas.
+### **Functions:**
+83.33%, lo cual es decente, con la mayoría de las funciones cubiertas.
+### **Lines:**
+57.81%, en línea con los statements. Este archivo también tiene margen para mejorar, particularmente en la cobertura de branches y statements.
 
 # Retrospectiva
 [Miro](https://miro.com/app/board/uXjVLQRGe4E=/?share_link_id=339425080507)
