@@ -5,7 +5,7 @@ El Backend del proyecto está estructurado en módulos que organizan modelos, ru
 
 ## 2. Estructura del proyecto:
 
-´´´
+´´´plaintext
 Backend/
 ├── app/
 │   ├── __init__.py
