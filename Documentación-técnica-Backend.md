@@ -65,7 +65,44 @@ Backend/
 └── run.py
 ```
 
-
+```plaintext
+Backend_incidentes/
+├── .coverage
+├── docker-compose.yml
+├── Dockerfile
+├── requirements.txt
+├── run.py
+├── app/
+│   ├── config.py
+│   ├── extensions.py
+│   ├── __init__.py
+│   ├── models/
+│   │   ├── models.py
+│   │   ├── __init__.py
+│   │   ├── __pycache__/
+│   │       ├── models.cpython-310.pyc
+│   │       ├── __init__.cpython-310.pyc
+│   ├── routes/
+│   │   ├── incident_routes.py
+│   │   ├── status_routes.py
+│   │   ├── __init__.py
+│   ├── services/
+│   │   ├── incident_service.py
+│   │   ├── __init__.py
+├── htmlcov/
+│   ├── .gitignore
+│   ├── class_index.html
+│   ├── coverage_html.js
+│   ├── coverage_html.css
+│   ├── index.html
+│   ├── status.json
+├── instance/
+├── migrations/
+├── tests/
+│   ├── __init__.py
+│   ├── test_log_incidents_routes.py
+│   ├── test_status_routes.py
+```
 ## 3. Instalación del proyecto en Local
 Los siguientes pasos le darán un manual para la instalación y pruebas del backend en local. Tenga en cuenta que, para hacer llamados a los diferentes endpoints, deberá contar con Postman o una herramienta similar. El proyecto cuenta con una biblioteca de llamados que pueden serle útil:
 
