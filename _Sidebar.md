@@ -125,7 +125,7 @@
   <summary>Semana 7 - Proyecto II</summary>
 
    - [Evidencias de cierre sprint](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Evidencias-de-cierre-sprint-3)
-   - [Pruebas]()
+   - [Pruebas](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Pruebas-Sprint-3)
    - [Instructivo de usuario para el uso del producto](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Instructivo-de-usuario-para-el-uso-del-producto)
 
 </details>
