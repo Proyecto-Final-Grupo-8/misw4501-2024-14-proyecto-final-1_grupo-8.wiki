@@ -224,12 +224,22 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
  - [Contenedor de google run](https://console.cloud.google.com/run/detail/us-central1/backend/metrics?authuser=2&project=proyecto-final-438201)
  - [Link del despliegue](https://backend-781163639586.us-central1.run.app)
 
+#### Backend Incidentes
+ - [Biblioteca de imagenes](https://console.cloud.google.com/artifacts/docker/proyecto-final-438201/us-central1/bakend-incidents/backendincidentes?authuser=2&project=proyecto-final-438201)
+ - [Contenedor de google run](https://console.cloud.google.com/run/detail/us-central1/backend-incidentes/metrics?authuser=2&project=proyecto-final-438201)
+ - [Link del despliegue](https://backend-incidentes-781163639586.us-central1.run.app)
+
+#### Backend Mails
+ - [Biblioteca de imagenes](https://console.cloud.google.com/artifacts/docker/proyecto-final-438201/us-central1/backend-email/backendemails?authuser=2&project=proyecto-final-438201)
+ - [Contenedor de google run](https://console.cloud.google.com/run/detail/us-central1/backend-emails/metrics?authuser=2&project=proyecto-final-438201)
+ - [Link del despliegue](https://backend-emails-781163639586.us-central1.run.app)
+
 
 ## 5. Base de Dato, Modelos y Tablas
 El proyecto tiene desplegada una base de datos en la nube de google cloud, y las credenciales se encuentran almacenadas en un archivo de secretos en google cloud:
 
-Link base de datos: [https://backend-emails-781163639586.us-central1.run.app](https://backend-emails-781163639586.us-central1.run.app) 
-Link archivo de secretos : [https://console.cloud.google.com/security/secret-manager?referrer=search&authuser=2&project=proyecto-final-438201](https://console.cloud.google.com/security/secret-manager?referrer=search&authuser=2&project=proyecto-final-438201)
+ - Link base de datos: [https://backend-emails-781163639586.us-central1.run.app](https://backend-emails-781163639586.us-central1.run.app) 
+ - Link archivo de secretos : [https://console.cloud.google.com/security/secret-manager?referrer=search&authuser=2&project=proyecto-final-438201](https://console.cloud.google.com/security/secret-manager?referrer=search&authuser=2&project=proyecto-final-438201)
 
 ### 5.1. Modelo User
 **Representa a los usuarios del sistema.**
