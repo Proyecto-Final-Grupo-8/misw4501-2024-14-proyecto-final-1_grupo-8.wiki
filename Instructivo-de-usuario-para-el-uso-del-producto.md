@@ -10,17 +10,26 @@ En esta pantalla el gestor se podra registrar para ingresar a su perfil.
 **Visualización de Indicadores Clave de Rendimiento (KPI):**
 Los cuadros en la parte superior muestran métricas clave como:
 > **Usuarios (Users):** Número total de usuarios y su variación porcentual.
+
 > **Ingresos (Income):** Monto total generado y su variación porcentual.
+
 > **Tasa de conversión (Conversion Rate):** Porcentaje de conversiones.
+
 > **Sesiones (Sessions):** Número de sesiones totales y su cambio porcentual.
+
 Estas métricas permiten al gestor monitorear rápidamente el estado del sistema.
 
 **Gestión de Incidentes (Issues):**
 > **Listado de Incidentess:** Hay una tabla con detalles de incidentes (issues) que incluye:
+
 > **Estado:** Si el incidente está abierto o cerrado.
+
 > **Descripción:** Información sobre cada incidente.
+
 > **Fecha de creación:** Para dar prioridad según su antigüedad.
+
 > **Filtrado por estado:** Un desplegable permite filtrar incidentes según su estado.
+
 > **Acción individual:** Botón "View Detail" en cada fila para ver más detalles o realizar acciones sobre un incidente específico.
 
 **Creación de Nuevos Incidentes:**
@@ -28,6 +37,7 @@ Botón "New" para registrar un nuevo incidente directamente desde esta pantalla.
 
 **Navegación en el Panel de Gestión:**
 > **Gestión de usuarios:** En el menú lateral izquierdo, hay una opción para crear nuevos usuarios ("Crear Usuario").
+
 > **Configuraciones generales:** Desde el menú de "Settings" en la parte superior.
 
 **Cambio de Idioma:**
@@ -46,13 +56,21 @@ En esta pantalla se muestra un formulario para registrar un nuevo usuario en el 
 **Registro de un nuevo usuario:**
 Rellenar los siguientes campos del formulario:
 > **Username:** Nombre de usuario único.
+
 > **Name:** Nombre del usuario.
+
 > **Last Name:** Apellido del usuario.
+
 > **Email:** Dirección de correo electrónico del usuario.
+
 > **Phone:** Número de teléfono del usuario.
+
 > **Customer**: Rol del usuario (probablemente seleccionable desde un menú desplegable).
+
 > **Select a Company:** Seleccionar la empresa asociada al usuario.
+
 > **Password:** Contraseña para la cuenta.
+
 > **Confirm Password:** Confirmación de la contraseña.
 
 **Crear una cuenta nueva:**
@@ -65,20 +83,25 @@ Una vez completados todos los campos, se puede hacer clic en el botón "Create A
 **Visualización de incidentes (My Issues):**
 Una lista a la izquierda muestra todos los incidentes registrados. Cada incidente tiene:
 > Un número.
+
 > Un título o descripción breve.
+
 > Se pueden filtrar los incidentes mediante un desplegable en la parte superior de la lista (All), posiblemente para seleccionar por estado (abierto, cerrado, etc.).
 
 **Detalles de un incidente seleccionado:**
 Al seleccionar un incidente de la lista, los detalles aparecen en el lado derecho, incluyendo:
 > **Estado del problema:** Seleccionable desde un desplegable (por ejemplo, Closed en este caso).
+
 > **Descripción:** Campo editable para actualizar la descripción del problema.
 
 **Edición de incidentes:**
 > Actualizar el estado y la descripción del problema seleccionado.
+
 > Guardar los cambios realizados utilizando el botón "Save Changes".
 
 **Comentarios asociados al incidente:**
 > Ver los comentarios existentes asociados al incidente, junto con información del usuario que los hizo y la fecha/hora.
+
 > Añadir nuevos comentarios en el campo "Add Comment" utilizando el botón "Add Comment".
 
 **Registrar un nuevo incidente:**
