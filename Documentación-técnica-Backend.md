@@ -139,6 +139,8 @@ Los siguientes pasos le darán un manual para la instalación y pruebas del back
 El proyecto cuenta con una biblioteca de llamados que pueden serle útil:
 
 - **Colección de Postman:** [https://www.postman.com/planetary-moon-476982/workspace/proyecto-final/collection/27006702-d1a6ecd0-9b0a-45e0-8297-6b5e6aa78f3e?action=share&creator=27006702](https://www.postman.com/planetary-moon-476982/workspace/proyecto-final/collection/27006702-d1a6ecd0-9b0a-45e0-8297-6b5e6aa78f3e?action=share&creator=27006702)
+-  [Archivo JSON](https://github.com/user-attachments/files/17897009/Proyecto.Final.postman_collection.json)
+
 
 ### 3.1. Requisitos Previos
 1. Sistema Operativo: Windows, macOS o Linux.
