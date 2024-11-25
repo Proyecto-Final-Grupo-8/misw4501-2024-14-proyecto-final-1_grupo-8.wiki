@@ -76,4 +76,73 @@ C:.
         GrapQLProvider.js
 </code></pre>
     <hr>
-    <h2><strong>3. Configuración
+    <h2><strong>3. Configuración de Rutas</strong></h2>
+    <h3><strong>Rutas principales</strong></h3>
+
+    Ruta | Nombre | Componente asociado
+    -- | -- | --
+    /login | Login | Login
+    /register | Register | Register
+    /dashboard | Dashboard | Dashboard
+    /issues/:id | Issue Detail | IssueDetail
+    /control | Dashboards | DashboardAccess
+    /theme/colors | Colors | Colors
+    /theme/typography | Typography | Typography
+
+
+    <h3><strong>Carga dinámica con <code inline="">React.lazy</code></strong></h3>
+    <p>Se utiliza <code inline="">React.lazy</code> para optimizar el rendimiento al cargar componentes grandes de forma
+      dinámica.<br>
+      Ejemplo:</p>
+    <pre><code class="language-javascript">const Dashboard = React.lazy(() =&gt; import('./views/dashboard/Dashboard'));
+const IssueDetail = React.lazy(() =&gt; import('./views/pages/issueDetail/IssueDetail'));
+</code></pre>
+    <hr>
+    <h2><strong>4. Internacionalización</strong></h2>
+    <h3><strong>Biblioteca utilizada:</strong> <code inline="">react-i18next</code></h3>
+    <h3><strong>Archivos de traducción:</strong></h3>
+    <ul>
+      <li><strong>Español:</strong> <code inline="">local/es/translation.json</code></li>
+      <li><strong>Inglés:</strong> <code inline="">local/en/translation.json</code></li>
+    </ul>
+    <h3><strong>Ejemplo de uso en componentes:</strong></h3>
+    <pre><code class="language-javascript">import { useTranslation } from 'react-i18next';
+
+const { t } = useTranslation();
+
+&lt;h1&gt;{t('Bienvenido al Dashboard')}&lt;/h1&gt;;
+</code></pre>
+    <h3><strong>Configuración inicial:</strong></h3>
+    <p>El archivo <code inline="">i18n.js</code> establece los idiomas predeterminados y las opciones de fallback.</p>
+    <hr>
+    <h2><strong>5. Instalación y Configuración</strong></h2>
+    <ol>
+      <li><strong>Instalación del proyecto:</strong>
+        <pre><code class="language-bash">git clone &lt;https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8-MOVILE.git&gt;
+cd &lt;project-directory&gt;
+npm install
+npm start
+</code></pre>
+      </li>
+      <li><strong>Requisitos:</strong> Node.js v16 o superior.</li>
+      <li><strong>Entorno de desarrollo:</strong> Vite.</li>
+    </ol>
+    <hr>
+    <h2><strong>6. Despliegue</strong></h2>
+    <ol>
+      <li><strong>Integración continua:</strong> Configurada mediante GitHub Actions.
+        <ul>
+          <li>El despliegue automático ocurre cuando el commit incluye la palabra <code inline="">deploy</code>.</li>
+        </ul>
+      </li>
+      <li><strong>Endpoint de la API de producción:</strong><br>
+        <code inline="">https://backend-781163639586.us-central1.run.app/api/</code>
+      </li>
+    </ol>
+    <hr>
+  </body>
+
+  </html><!--EndFragment-->
+</body>
+
+</html>
