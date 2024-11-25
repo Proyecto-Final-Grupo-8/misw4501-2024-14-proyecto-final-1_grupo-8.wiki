@@ -81,9 +81,6 @@ Backend_incidentes/
 │   ├── models/
 │   │   ├── models.py
 │   │   ├── __init__.py
-│   │   ├── __pycache__/
-│   │       ├── models.cpython-310.pyc
-│   │       ├── __init__.cpython-310.pyc
 │   ├── routes/
 │   │   ├── incident_routes.py
 │   │   ├── status_routes.py
