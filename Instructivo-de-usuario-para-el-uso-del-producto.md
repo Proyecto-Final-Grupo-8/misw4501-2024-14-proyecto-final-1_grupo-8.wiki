@@ -114,3 +114,48 @@ Botón "New" para registrar un incidente nuevo.
 > Ver el número total de compañías, usuarios, incidentes, y logs en el sistema.
 
 > Analizar las tendencias de actividad a través de gráficos lineales y de torta.
+
+# MOVILE
+## **Login**
+![image](https://github.com/user-attachments/assets/f6e51642-bc31-4482-82d3-dd80111da840)
+
+En esta pantalla el usuario se podra registrar segun las credenciales que se le crearon en WEB para ingresar a su perfil.
+
+## **Visualización de Incidentes**
+![image](https://github.com/user-attachments/assets/66c97b03-e6bf-4c0d-ab8b-5ce278cba939)
+
+
+En esta pantalla de incidentes, el cliente puede observar lo siguiente:
+
+* **Detalle de los Incidentes**
+> Fecha de creación del incidente ("Created Date"):
+
+> Muestra cuándo fue creado cada incidente, permitiendo al cliente llevar un seguimiento temporal.
+
+* **Descripción del incidente ("Description"):**
+
+> Explica brevemente la naturaleza del incidente o problema reportado.
+
+> Contiene recomendaciones o pasos sugeridos para la resolución del problema.
+
+* **Estado del incidente ("Status"):**
+
+> Indica el estado actual del incidente, como "Open" (Abierto), lo que significa que está pendiente de resolución.
+
+## **Creación de un nuevo incidente**
+![image](https://github.com/user-attachments/assets/49521781-871a-4a04-9f68-5de1211f425c)
+
+* **Formulario para el nuevo incidente**
+
+> **Campo "Name":** Lugar para ingresar un nombre o título que identifique brevemente el incidente (por ejemplo, "Issue 1").
+
+> **Campo "Description":** Espacio para describir en detalle el incidente que se desea reportar. El cliente debe describir la naturaleza del problema.
+
+* **Botones de acción**
+
+> **Botón "Save":** Permite guardar el nuevo incidente y registrarlo en el sistema.
+
+> **Botón "Cancel":** Permite cerrar el modal sin guardar cambios.
+
+
+
