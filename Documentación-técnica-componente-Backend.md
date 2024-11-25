@@ -5,6 +5,59 @@ El Backend del proyecto está estructurado en módulos que organizan modelos, ru
 
 ## 2. Estructura del proyecto:
 
+´Backend/
+├── app/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── extensions.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── models.py
+│   │   ├── schema.py
+│   ├── routes/
+│   │   ├── __init__.py
+│   │   ├── chat_route.py
+│   │   ├── company_routes.py
+│   │   ├── contract_routes.py
+│   │   ├── graphql_routes.py
+│   │   ├── incident_routes.py
+│   │   ├── rate_routes.py
+│   │   ├── status_routes.py
+│   │   ├── users_routes.py
+│   ├── services/
+│       ├── __init__.py
+│       ├── chat.py
+│       ├── company_service.py
+│       ├── contract_service.py
+│       ├── rate_service.py
+│       ├── users_service.py
+├── instance/
+│   └── test.db
+├── migrations/
+│   ├── README
+│   ├── alembic.ini
+│   ├── env.py
+│   ├── script.py.mako
+│   └── versions/
+│       └── 6aa26f4b676d_carga_inicial_db.py
+├── tests/
+│   ├── __init__.py
+│   ├── test_chat_routes.py
+│   ├── test_company_routes.py
+│   ├── test_contract_routes.py
+│   ├── test_graphQL_routes.py
+│   ├── test_incident_routes.py
+│   ├── test_log_incidents_routes.py
+│   ├── test_rate_routes.py
+│   ├── test_status_routes.py
+│   └── test_users_routes.py
+├── .coverage
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── run.py
+´
+
 ## 3. Instalación del proyecto en Local
 Los siguientes pasos le darán un manual para la instalación y pruebas del backend en local. Tenga en cuenta que, para hacer llamados a los diferentes endpoints, deberá contar con Postman o una herramienta similar. El proyecto cuenta con una biblioteca de llamados que pueden serle útil:
 
