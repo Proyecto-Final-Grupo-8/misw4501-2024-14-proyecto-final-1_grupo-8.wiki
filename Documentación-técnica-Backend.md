@@ -144,7 +144,7 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
 
 ## 5. Modelos y Tablas
 
-## 5.1. Modelo User
+### 5.1. Modelo User
 **Representa a los usuarios del sistema.**
 
 - **Campos:**
@@ -158,7 +158,7 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
 
 ---
 
-## 5.2. Modelo Company
+### 5.2. Modelo Company
 **Representa a las compañías registradas.**
 
 - **Campos:**
@@ -171,7 +171,7 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
 
 ---
 
-## 5.3. Modelo Contract
+### 5.3. Modelo Contract
 **Define los contratos entre compañías.**
 
 - **Campos:**
@@ -185,7 +185,7 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
 
 ---
 
-## 5.4. Modelo Incident
+### 5.4. Modelo Incident
 **Gestiona los incidentes reportados.**
 
 - **Campos:**
@@ -199,7 +199,7 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
 
 ---
 
-## 5.5. Modelo Rate
+### 5.5. Modelo Rate
 **Gestiona las tarifas aplicables.**
 
 - **Campos:**
