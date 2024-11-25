@@ -105,6 +105,32 @@ Backend_incidentes/
 ### 2.3. Backend Mails
 
 ```plaintext
+Backend_mails/
+├── .coverage
+├── docker-compose.yml
+├── Dockerfile
+├── requirements.txt
+├── run.py
+├── app/
+│   ├── config.py
+│   ├── extensions.py
+│   ├── __init__.py
+│   ├── models/
+│   │   ├── models.py
+│   │   ├── __init__.py
+│   ├── routes/
+│   │   ├── mail_routes.py
+│   │   ├── status_routes.py
+│   │   ├── __init__.py
+│   ├── services/
+│   │   ├── mail_service.py
+│   │   ├── __init__.py
+├── tests/
+│   ├── test_mail_routes.py
+│   ├── test_status_routes.py
+│   ├── __init__.py
+
+
 ```
 
 ## 3. Instalación del proyecto en Local
