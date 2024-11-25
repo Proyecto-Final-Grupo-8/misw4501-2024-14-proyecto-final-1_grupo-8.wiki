@@ -157,5 +157,79 @@ En esta pantalla de incidentes, el cliente puede observar lo siguiente:
 
 > **Botón "Cancel":** Permite cerrar el modal sin guardar cambios.
 
+## **Menú**
+![image](https://github.com/user-attachments/assets/a339474f-b5b7-4c15-a2bc-d6b46e47d17c)
+
+**Opciones disponibles en el menú**
+* **My Profile:**
+Acceder a su perfil personal para visualizar y, posiblemente, actualizar información personal como nombre, correo electrónico, teléfono, etc.
+* **My Issues:**
+Ver y gestionar los incidentes reportados, como lo que se muestra en la página principal detrás del menú.
+
+* **My Chat:**
+Acceder a una sección de chat donde el cliente puede comunicarse con soporte técnico, resolver dudas o seguir el progreso de sus incidentes.
+
+* **Cambio de idioma**
+Permite al cliente cambiar el idioma de la aplicación entre inglés y español. Esto ajusta automáticamente la interfaz, incluidos los textos de los menús y las páginas, al idioma seleccionado.
+
+## **Solución de incidentes**
+![image](https://github.com/user-attachments/assets/b2755c9e-a4b2-4f8e-8703-07fb5f087227)
+
+* **Detalles del incidente**
+> **Estado del incidente:** El estado del incidente aparece como Closed (cerrado), lo que indica que el analista o equipo de soporte considera que el problema ha sido resuelto.
+
+> **Identificador del incidente:** Un identificador único del incidente (en este caso, un UUID), que sirve para rastrear o referenciar el caso en el futuro.
+
+> **Fecha del incidente:** La fecha en la que el incidente fue registrado (en este ejemplo: 11/3/2024).
+
+> **Descripción del incidente:** Una breve descripción proporcionada por el cliente o analista al crear el incidente (en este caso: "New incident Demo").
+
+> **Historial de comunicación (Logs)** Un historial detallado de mensajes entre el cliente y el analista de soporte, mostrando:
+
+> **Mensajes del analista:** Los mensajes enviados por el analista están marcados con su nombre de usuario (por ejemplo: username2 (analyst)) y tienen un fondo de color distinto (azul claro).
+
+> **Mensajes del cliente:** Los mensajes enviados por el cliente están marcados como (you) y tienen un fondo de color diferente (gris claro).
+
+> **Tiempos de los mensajes:** Cada mensaje tiene una marca de tiempo que indica la hora exacta en la que fue enviado.
+
+## **Perfil del cliente**
+![image](https://github.com/user-attachments/assets/1484a538-3d37-4191-bd1a-c35fab7691f1)
+
+En esta pantalla, el cliente está en la sección de "My Profile" (Mi Perfil). Aquí puede ver y editar su información personal. Esto incluye:
+
+**Información visible**
+> **Username:** El nombre de usuario actual.
+
+> **Name:** El nombre del cliente.
+
+> **Last Name:** El apellido del cliente.
+
+> **Email:** La dirección de correo electrónico registrada.
+
+> **Phone:** El número de teléfono asociado al perfil.
+
+**Acciones posibles**
+> **Editar información personal:** El cliente puede modificar cualquiera de los campos mostrados (nombre, apellido, correo electrónico, número de teléfono, etc.).
+
+> **Guardar cambios:** El botón "Save" permite guardar las modificaciones realizadas en el perfil.
+
+## **Chat IA**
+![image](https://github.com/user-attachments/assets/d25f3336-970e-43dd-a5b8-a7ee7fb5b48f)
+
+En esta pantalla del chat de IA, el cliente puede realizar las siguientes acciones:
+> **Enviar mensajes:** El cliente puede escribir un mensaje en el cuadro de texto con el marcador de posición "Type your message..." y enviarlo presionando el botón "Send".
+
+> **Comunicación con IA o soporte:** Dependiendo de la implementación, el cliente puede comunicarse directamente con un sistema de asistencia automatizado basado en IA para recibir respuestas rápidas.
+
+## **Dashboard**
+![image](https://github.com/user-attachments/assets/564b244c-7247-4691-98cf-0492d4d655d6)
+
+En esta pantalla, el cliente puede visualizar la información resumida sobre el estado de sus casos o incidentes. Específicamente, el cliente puede observar:
+
+> **Gráfico de pastel (Open vs Closed Cases):** Muestra una representación visual de la proporción entre casos abiertos (Open) y casos cerrados (Closed).
+En este ejemplo:
+
+> **Gráfico de barras (Issues Grouped by Date):** Visualiza los incidentes agrupados por fecha de creación, permitiendole al cliente identificar los días con mayor cantidad de incidentes reportados.
+
 
 
