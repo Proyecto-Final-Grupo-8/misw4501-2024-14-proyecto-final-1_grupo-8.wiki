@@ -235,7 +235,7 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
  - [Link del despliegue](https://backend-emails-781163639586.us-central1.run.app)
 
 
-## 5. Base de Dato, Modelos y Tablas
+## 5. Base de Datos, Modelos y Tablas
 El proyecto tiene desplegada una base de datos en la nube de google cloud, y las credenciales se encuentran almacenadas en un archivo de secretos en google cloud:
 
  - Link base de datos: [https://backend-emails-781163639586.us-central1.run.app](https://backend-emails-781163639586.us-central1.run.app) 
