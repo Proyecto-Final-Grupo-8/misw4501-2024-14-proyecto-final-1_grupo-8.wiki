@@ -110,7 +110,7 @@ coverage run -m unittest discover
 ### 3.9. Consideraciones:
 El Proyecto emplea por seguridad un archivo de secretos donde se aloja las claves y contraseñas de las bases de datos, tokens entre otros datos sensibles para poder acceder a ellos será necesario que instale el CLI de Google y realice login con un usuario valido registrado en el proyecto.
 
-# 4. Despliegue en la nube
+## 4. Despliegue en la nube
 El proyecto se encuentra desplegado en la nube en un contenedor de google run, tambien utiliza herramientas de git Actions para el despligue
 
 ### 4.1. Paso 1: Creación de una rama feature
@@ -142,7 +142,7 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
  - [Link del despliegue](https://backend-781163639586.us-central1.run.app)
 
 
-# 5. Modelos y Tablas
+## 5. Modelos y Tablas
 
 ## 5.1. Modelo User
 **Representa a los usuarios del sistema.**
