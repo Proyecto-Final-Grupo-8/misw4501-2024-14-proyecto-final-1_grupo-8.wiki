@@ -5,7 +5,7 @@ El Backend del proyecto está estructurado en módulos que organizan modelos, ru
 
 ## 2. Estructura del proyecto:
 
-´´´plaintext
+```plaintext
 Backend/
 ├── app/
 │   ├── __init__.py
@@ -57,7 +57,8 @@ Backend/
 ├── docker-compose.yml
 ├── requirements.txt
 └── run.py
-´´´
+```
+
 
 ## 3. Instalación del proyecto en Local
 Los siguientes pasos le darán un manual para la instalación y pruebas del backend en local. Tenga en cuenta que, para hacer llamados a los diferentes endpoints, deberá contar con Postman o una herramienta similar. El proyecto cuenta con una biblioteca de llamados que pueden serle útil:
