@@ -134,7 +134,9 @@ Backend_mails/
 ```
 
 ## 3. Instalación del proyecto en Local
-Los siguientes pasos le darán un manual para la instalación y pruebas del backend en local. Tenga en cuenta que, para hacer llamados a los diferentes endpoints, deberá contar con Postman o una herramienta similar. El proyecto cuenta con una biblioteca de llamados que pueden serle útil:
+Los siguientes pasos le darán un manual para la instalación y pruebas del backend, backend_incidentes y backend_mails en local, debe tener en cuenta que debe posicionarse en el directorio que quiera ejecutar antes de proceder con el paso a paso. Tenga en cuenta que, para hacer llamados a los diferentes endpoints, deberá contar con Postman o una herramienta similar. 
+
+El proyecto cuenta con una biblioteca de llamados que pueden serle útil:
 
 - **Colección de Postman:** [https://www.postman.com/planetary-moon-476982/workspace/proyecto-final/collection/27006702-d1a6ecd0-9b0a-45e0-8297-6b5e6aa78f3e?action=share&creator=27006702](https://www.postman.com/planetary-moon-476982/workspace/proyecto-final/collection/27006702-d1a6ecd0-9b0a-45e0-8297-6b5e6aa78f3e?action=share&creator=27006702)
 
@@ -194,7 +196,10 @@ Si realiza cambios o modificaciones es necesario que genere una rama a partir de
 git branch feature_<Descripción>
 ```
 ### 4.2. Paso 2: Guardar cambios
-Una vez terminado y testeado el codigo nuevo para integrar debera guardar cambios y relizar el commit utilizando las palabras clave "Despliegue Backend"
+Una vez terminado y testeado el codigo nuevo para integrar debera guardar cambios y relizar el commit utilizando las palabras clave, dependiendo los cambios que quiera subir.
+- Las palabras clave para el backend general:  "Despliegue Backend", "Deploy Backend" o "Release Backend"
+- Las palabras clave para el backend_incidentes:  "Despliegue Incidentes MC", "Deploy  Incidents MC" o "Release  Incidents MC"
+- Las palabras clave para el backend_mails:  "Despliegue Emails MC", "Deploy Emails MC" o "Release Emails MC"
  ```git
 git add .
 git commit -m "Despliegue Backend <Descripcion>"
