@@ -28,45 +28,52 @@
     <p>La estructura del proyecto está diseñada para mantener una separación clara de responsabilidades, promoviendo la
       escalabilidad y el mantenimiento:</p>
     <pre><code class="language-plaintext">.
-├── App.js                     # Punto de entrada principal
-├── _nav.js                    # Configuración de navegación
-├── assets/                    # Recursos estáticos
-│   ├── brand/                 # Elementos relacionados con la marca
-│   └── images/                # Imágenes utilizadas en la app
-├── components/                # Componentes reutilizables
-│   ├── header/                # Encabezado de la aplicación
-│   ├── AppBreadcrumb.js       # Breadcrumb para navegación
-│   ├── AppSidebar.js          # Barra lateral
-│   └── ProtectedRoute.js      # Gestión de rutas protegidas
-├── i18n.js                    # Configuración de internacionalización
-├── index.js                   # Punto de entrada de React
-├── layout/                    # Componentes de layout principales
-│   └── DefaultLayout.js       # Estructura base
-├── local/                     # Archivos de traducción
-│   ├── en/                    # Traducción en inglés
-│   └── es/                    # Traducción en español
-├── routes.js                  # Definición de rutas
-├── scss/                      # Estilos personalizados
-│   ├── _custom.scss
-│   ├── _theme.scss
-│   └── _variables.scss
-├── store.js                   # Configuración de estados globales
-└── views/                     # Vistas principales
-    ├── base/                  # Elementos básicos (tabs, tablas, etc.)
-    ├── buttons/               # Botones personalizados
-    ├── charts/                # Componentes de gráficos
-    ├── dashboard/             # Vista principal del dashboard
-    ├── forms/                 # Formularios
-    ├── icons/                 # Iconos personalizados
-    ├── notifications/         # Notificaciones, modales, toasts
-    ├── pages/                 # Vistas clave de la aplicación
-    │   ├── DashboardAccess/   # Tableros de control
-    │   ├── issueDetail/       # Detalle de issues
-    │   ├── login/             # Inicio de sesión
-    │   ├── register/          # Registro de usuarios
-    │   └── page404/           # Página de error 404
-    ├── theme/                 # Personalización del tema
-    └── widgets/               # Widgets reutilizables
+C:.
+|   App.js
+|   app.json
+|   babel.config.js
+|   docker-compose.yml
+|   Dockerfile
+|   eas.json
+|   i18n.js
+|   package-lock.json
+|   package.json
+|   README.md
+|   yarn.lock    
++---app
+|   |   index copy.jsx
+|   |   index.jsx
+|   |   _layout.jsx
+|   +---(auth)
+|   |       sign-in.jsx
+|   |       sign-up.jsx
+|   |       TestComponent.jsx
+|   |       _layout.jsx
+|   +---(tabs)
+|   |   |   chat.jsx
+|   |   |   home.jsx
+|   |   |   issues.jsx
+|   |   |   profile.jsx
+|   |   |   _layout.jsx
+|   |   +---incident
+|   |   |       [id].jsx
+|   |   \---__tests__
+|   |           _layout-test.jsx
+|   \---search
+|           [query].jsx
++---assets
++---components
++---constants 
++---contexts
+|       AuthContext.js 
++---local
+|       en.json
+|       es.json
++---navigation
+|       AppNavigator.jsx 
+\---services
+        ApiProvider.js
+        GrapQLProvider.js
 </code></pre>
     <hr>
     <h2><strong>3. Configuración de Rutas</strong></h2>
