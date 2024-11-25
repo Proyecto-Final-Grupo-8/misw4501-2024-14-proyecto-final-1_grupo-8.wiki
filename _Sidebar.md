@@ -129,5 +129,6 @@
    - [Instructivo de usuario para el uso del producto](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Instructivo-de-usuario-para-el-uso-del-producto)
    - [Documentación Tecnica Backend](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Documentaci%C3%B3n-t%C3%A9cnica-Backend)
    - [Documentación Técnica del Frontend](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Documentaci%C3%B3n-T%C3%A9cnica-del-Frontend)
+   - [Documentación Técnica de la Aplicación movil](https://github.com/Proyecto-Final-Grupo-8/misw4501-2024-14-proyecto-final-1_grupo-8/wiki/Documentaci%C3%B3n-T%C3%A9cnica-de-la-aplicacion-mobil)
 
 </details>
