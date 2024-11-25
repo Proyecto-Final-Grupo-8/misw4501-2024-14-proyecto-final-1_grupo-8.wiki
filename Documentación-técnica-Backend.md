@@ -4,7 +4,7 @@ El Backend del proyecto está estructurado en módulos que organizan modelos, ru
 Se crean 3 carpetas principales
 1. **Backend:** Contiene el Código general y las funciones empaquetadas como fueron consideradas en la arquitectura, para la lógica y transformación de datos.
 
-2. **Backend_Incidents:** Contiene el código del microservicio para la gestion y manejo de los incidentes, separado siguiendo el modelo de arquitectura planteado con el propósito principal de reservar 3 instancias gestionadas por un balanceador de carga.
+2. **Backend_Incidentes:** Contiene el código del microservicio para la gestion y manejo de los incidentes, separado siguiendo el modelo de arquitectura planteado con el propósito principal de reservar 3 instancias gestionadas por un balanceador de carga.
 
 3. **Backend_Mails:** Contiene el código del microservicio para la lectura y manejo de correos electrónicos en una bandeja publica del proyecto, diseñado y establecido en la arquitectura para poder uso de estrategias de escalamiento vertical y horizontal
 
@@ -65,6 +65,8 @@ Backend/
 └── run.py
 ```
 
+### 2.2. Backend Incidentes
+
 ```plaintext
 Backend_incidentes/
 ├── .coverage
@@ -103,6 +105,11 @@ Backend_incidentes/
 │   ├── test_log_incidents_routes.py
 │   ├── test_status_routes.py
 ```
+### 2.3. Backend Mails
+
+```plaintext
+```
+
 ## 3. Instalación del proyecto en Local
 Los siguientes pasos le darán un manual para la instalación y pruebas del backend en local. Tenga en cuenta que, para hacer llamados a los diferentes endpoints, deberá contar con Postman o una herramienta similar. El proyecto cuenta con una biblioteca de llamados que pueden serle útil:
 
