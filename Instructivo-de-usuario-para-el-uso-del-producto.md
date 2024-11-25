@@ -107,4 +107,10 @@ Al seleccionar un incidente de la lista, los detalles aparecen en el lado derech
 **Registrar un nuevo incidente:**
 Botón "New" para registrar un incidente nuevo.
 
+## **Tableros:**
+![image](https://github.com/user-attachments/assets/400186a3-228e-4908-a831-af1935ad996b)
 
+**Interpretar métricas clave:**
+> Ver el número total de compañías, usuarios, incidentes, y logs en el sistema.
+
+> Analizar las tendencias de actividad a través de gráficos lineales y de torta.
