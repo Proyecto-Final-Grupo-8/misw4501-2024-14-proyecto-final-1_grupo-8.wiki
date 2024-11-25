@@ -1,8 +1,16 @@
 ## 1. Descripción General:
 El Backend del proyecto está estructurado en módulos que organizan modelos, rutas, servicios, pruebas y configuraciones. Utiliza Python y Flask para implementar una API RESTful, con soporte para migraciones de bases de datos y pruebas unitarias.
 
+Se crean 3 carpetas principales
+1. Backend: Contiene el Código general y las funciones empaquetadas como fueron consideradas en la arquitectura, para la lógica y transformación de datos.
+
+2. Backend_Incidents: Contiene el código del microservicio para la gestion y manejo de los incidentes, separado siguiendo el modelo de arquitectura planteado con el propósito principal de reservar 3 instancias gestionadas por un balanceador de carga.
+
+3. Backend_Mails: Contiene el código del microservicio para la lectura y manejo de correos electrónicos en una bandeja publica del proyecto, diseñado y establecido en la arquitectura para poder
+
 ## 2. Estructura del proyecto:
 
+### 2.1. Backend General
 ```plaintext
 Backend/
 ├── app/
