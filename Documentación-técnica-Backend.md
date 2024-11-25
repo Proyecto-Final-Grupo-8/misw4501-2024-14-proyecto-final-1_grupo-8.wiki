@@ -200,6 +200,8 @@ Una vez terminado y testeado el codigo nuevo para integrar debera guardar cambio
 - Las palabras clave para el backend general:  "Despliegue Backend", "Deploy Backend" o "Release Backend"
 - Las palabras clave para el backend_incidentes:  "Despliegue Incidentes MC", "Deploy  Incidents MC" o "Release  Incidents MC"
 - Las palabras clave para el backend_mails:  "Despliegue Emails MC", "Deploy Emails MC" o "Release Emails MC"
+
+Ejemplo:
  ```git
 git add .
 git commit -m "Despliegue Backend <Descripcion>"
@@ -217,6 +219,7 @@ git push
 ### 4.4. Paso 4: Validacion de la implementacion
 El proceso de despliegue crea una imagen de docker en una biblioteca que luego es utilizada por google run para realizar el despliegue, puede consutarlo en los siguientes links:
 
+#### Backend General
  - [Biblioteca de imagenes](https://console.cloud.google.com/artifacts/docker/proyecto-final-438201/us-central1/backend/backend?authuser=2&project=proyecto-final-438201)
  - [Contenedor de google run](https://console.cloud.google.com/run/detail/us-central1/backend/metrics?authuser=2&project=proyecto-final-438201)
  - [Link del despliegue](https://backend-781163639586.us-central1.run.app)
