@@ -156,8 +156,6 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
 - **Relaciones:**
   - Relación uno a muchos con `Incident` (un usuario puede crear múltiples incidentes).
 
----
-
 ### 5.2. Modelo Company
 **Representa a las compañías registradas.**
 
@@ -168,8 +166,6 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
   - `created_at`: Fecha de creación.
 - **Relaciones:**
   - Relación uno a muchos con `Contract`.
-
----
 
 ### 5.3. Modelo Contract
 **Define los contratos entre compañías.**
@@ -183,8 +179,6 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
 - **Relaciones:**
   - Relación muchos a uno con `Company`.
 
----
-
 ### 5.4. Modelo Incident
 **Gestiona los incidentes reportados.**
 
@@ -196,8 +190,6 @@ El proceso de despliegue crea una imagen de docker en una biblioteca que luego e
   - `user_id`: Clave foránea hacia `User` (usuario creador).
 - **Relaciones:**
   - Relación muchos a uno con `User`.
-
----
 
 ### 5.5. Modelo Rate
 **Gestiona las tarifas aplicables.**
