@@ -68,6 +68,21 @@ La línea verde del trabajo completado está significativamente por debajo de la
 # Releaseburndown chart 
 
 # Codecoverage chart
+![image (7)](https://github.com/user-attachments/assets/28a7fcd2-05bf-48cd-8661-e463aaa655b8)
+
+## **Cobertura General del Proyecto:**
+* 61.46% de las líneas de código están cubiertas por pruebas.
+* 45.36% de las decisiones lógicas (como if o else) están probadas.
+* 61.42% de las funciones han sido ejecutadas durante las pruebas.
+
+## **Por Archivos:**
+* **DashboardAccess:** El mejor cubierto, con 81.7% de las líneas probadas. Solo faltan algunos casos específicos.
+* **issueDetail:** Tiene menos cobertura, con solo 47.68% de las líneas probadas. Se necesitan más pruebas aquí.
+* **login:** Buen trabajo, con 85.18% de las líneas probadas y todas las funciones testeadas.
+* **register:** Cobertura aceptable, pero aún faltan algunas condiciones (if/else) por cubrir.
+
+## **En resumen:**
+El proyecto tiene buena cobertura en algunos archivos, pero hay áreas como issueDetail y las decisiones lógicas (branches) que necesitan más pruebas para mejorar la calidad.
 
 # Retrospectiva
 [Miro](https://miro.com/app/board/uXjVLQRGe4E=/?share_link_id=339425080507)
