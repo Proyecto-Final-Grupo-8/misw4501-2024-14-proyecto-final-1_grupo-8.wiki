@@ -99,11 +99,48 @@ flask db init
 flask db migrate
 flask db upgrade
 ```
-
 ### 3.7. Paso 6: Ejecutar la Aplicación
 ```bash
 Python run.py
 ```
+### 3.8. Paso 7: Ejecutar Pruebas
+```bash
+coverage run -m unittest discover
+```
+### 3.9. Consideraciones:
+El Proyecto emplea por seguridad un archivo de secretos donde se aloja las claves y contraseñas de las bases de datos, tokens entre otros datos sensibles para poder acceder a ellos será necesario que instale el CLI de Google y realice login con un usuario valido registrado en el proyecto.
+
+# 4. Despliegue en la nube
+El proyecto se encuentra desplegado en la nube en un contenedor de google run, tambien utiliza herramientas de git Actions para el despligue
+
+### 4.1. Paso 1: Creación de una rama feature
+Si realiza cambios o modificaciones es necesario que genere una rama a partir de la rama master
+ ```git
+git branch feature_<Descripción>
+```
+### 4.2. Paso 2: Guardar cambios
+Una vez terminado y testeado el codigo nuevo para integrar debera guardar cambios y relizar el commit utilizando las palabras clave "Despliegue Backend"
+ ```git
+git add .
+git commit -m "Despliegue Backend <Descripcion>"
+git push
+```
+
+### 4.3. Paso 3: Merge cambios a Main
+Ubiquese en la rama principal y haga un merge de la rama con los cambios, este proceso activara el depligue automatico siempre y cuando halla utilizado las palabras clave
+ ```git
+git checkout master
+git merge feature_<Descripción>
+git push
+```
+
+### 4.4. Paso 4: Validacion de la implementacion
+El proceso de despliegue crea una imagen de docker en una biblioteca que luego es utilizada por google run para realizar el despliegue, puede consutarlo en los siguientes links:
+
+[Biblioteca de imagenes](https://console.cloud.google.com/artifacts/docker/proyecto-final-438201/us-central1/backend/backend?authuser=2&project=proyecto-final-438201)
+[Contenedor de google run](https://console.cloud.google.com/run/detail/us-central1/backend/metrics?authuser=2&project=proyecto-final-438201)
+[Link del despliegue](https://backend-781163639586.us-central1.run.app)
+
 
 # 5. Modelos y Tablas
 
